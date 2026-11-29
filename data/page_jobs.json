@@ -63,15 +63,15 @@
   "source_url": "https://blackrockneurotech.com/careers/"
  },
  "cahira-technologies": {
-  "hash": "1e18036fcb8f1f17",
-  "checked_at": "2026-11-28T14:01:52+00:00",
+  "hash": "3c77c7d4e4d588ac",
+  "checked_at": "2026-11-29T14:03:32+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "e9c9fae41b95ac00",
-  "checked_at": "2026-11-28T14:01:48+00:00",
+  "hash": "a5bb5a2fee1529f1",
+  "checked_at": "2026-11-29T14:03:29+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -446,8 +446,8 @@
   "jobs": []
  },
  "synchron": {
-  "hash": "0f5baafebc9aed66",
-  "checked_at": "2026-11-27T14:53:43+00:00",
+  "hash": "e7c7b01d01dfdd13",
+  "checked_at": "2026-11-29T14:03:34+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -610,11 +610,11 @@
   "source_url": "https://brymapp.com/careers"
  },
  "ctrl-labs": {
-  "hash": "f2b7188686d042ee",
-  "checked_at": "2026-11-28T14:01:51+00:00",
+  "hash": "8b22ba2276cea891",
+  "checked_at": "2026-11-29T14:03:31+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
-  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUAI-f6EZvCFsmbPJEg9o8et-Wf-C_jYRZwIcWX6Y4d04TyHa5JXdGjjzfQbcZuthY_P2nRcepITggvyFkr7M-U0TJ_VU5G6q0DSnQkbbQ8bJ4YWzA"
+  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUD7Gj91Aj2I2DG3tH92PuvAD4lBS87RSYQVRgjlzh102on5mBsEJyPT9OAsMm3mQLIBQbHvAyy7PAXfuNj7rL5_le0l7A3ODrB0o7o1qcg2ViIXag"
  },
  "flectothink": {
   "hash": "96304c961c74a40e",
@@ -624,8 +624,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "7950cfd24a37a1c9",
-  "checked_at": "2026-11-28T14:01:53+00:00",
+  "hash": "e7c3b7e8fa2b5c13",
+  "checked_at": "2026-11-29T14:03:35+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -633,7 +633,7 @@
     "url": "https://www.i-brain.tech/careers",
     "location": "",
     "department": "software development",
-    "employment_type": "Full-time/ Project-based / Part-time",
+    "employment_type": "Full-time / Project-based / Part-time",
     "work_mode": "hybrid"
    },
    {
@@ -641,14 +641,14 @@
     "url": "https://www.i-brain.tech/careers",
     "location": "",
     "department": "software development",
-    "employment_type": "Full-time/ Project-based / Part-time",
+    "employment_type": "Full-time / Project-based / Part-time",
     "work_mode": "hybrid"
    },
    {
     "title": "Unity Developer",
     "url": "https://www.i-brain.tech/careers",
     "location": "",
-    "department": "",
+    "department": "software development",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -674,7 +674,7 @@
     "location": "",
     "department": "Product & Customer",
     "employment_type": "",
-    "work_mode": "unknown"
+    "work_mode": "hybrid"
    }
   ],
   "source_url": "https://www.i-brain.tech/careers"
@@ -702,15 +702,15 @@
   "jobs": []
  },
  "muse": {
-  "hash": "2c5941923cb65d73",
-  "checked_at": "2026-11-27T14:53:44+00:00",
+  "hash": "d049ae8a2ae7f1e9",
+  "checked_at": "2026-11-29T14:03:34+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
     "title": "Customer Care Team Lead",
     "url": "https://choosemuse.com/pages/careers",
     "location": "Toronto, Ontario",
-    "department": "Customer Care",
+    "department": "",
     "employment_type": "",
     "work_mode": "remote"
    }
@@ -732,8 +732,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "692ae352578c09db",
-  "checked_at": "2026-11-28T14:01:52+00:00",
+  "hash": "30573405be5ddf43",
+  "checked_at": "2026-11-29T14:03:34+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -2270,8 +2270,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "6285a9dc71d5fe2d",
-  "checked_at": "2026-11-28T14:01:53+00:00",
+  "hash": "d21d356c1cfa4647",
+  "checked_at": "2026-11-29T14:03:36+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -2595,8 +2595,8 @@
   "source_url": "https://neurobell.com/careers/"
  },
  "neurocast": {
-  "hash": "2a6ee726a5e9bbdd",
-  "checked_at": "2026-11-28T14:01:54+00:00",
+  "hash": "bb8130d3b29d5874",
+  "checked_at": "2026-11-29T14:03:37+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2642,8 +2642,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "b9387728c4e8d69f",
-  "checked_at": "2026-11-27T14:53:50+00:00",
+  "hash": "bc763b39ab3a3622",
+  "checked_at": "2026-11-29T14:03:37+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -2857,8 +2857,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "947fe1371c72a340",
-  "checked_at": "2026-11-28T14:01:55+00:00",
+  "hash": "92f49e467e89fa31",
+  "checked_at": "2026-11-29T14:03:38+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -3073,8 +3073,8 @@
   "source_url": "https://www.globusmedical.com/about/careers/"
  },
  "theta-neurotech": {
-  "hash": "3e4bf1fb7d92ff67",
-  "checked_at": "2026-11-26T14:55:49+00:00",
+  "hash": "1f553d008dcfea20",
+  "checked_at": "2026-11-29T14:03:39+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
@@ -3248,8 +3248,8 @@
   "source_url": "https://tiposi.com/careers"
  },
  "uneeg-medical": {
-  "hash": "d614475dc29cc784",
-  "checked_at": "2026-11-27T14:53:53+00:00",
+  "hash": "0bc0b0d0077aa046",
+  "checked_at": "2026-11-29T14:03:40+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3464,10 +3464,36 @@
   "source_url": "https://www.ampahealth.com/careers"
  },
  "anuevo": {
-  "hash": "a775c37ca33ffc59",
-  "checked_at": "2026-11-28T14:01:53+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "79469405bc5c42ef",
+  "checked_at": "2026-11-29T14:03:40+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Director of R&D",
+    "url": "https://aneuvo.com/careers/",
+    "location": "",
+    "department": "",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Software Developer (Full-Stack)",
+    "url": "https://aneuvo.com/careers/",
+    "location": "",
+    "department": "",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Software Developer (Back-End)",
+    "url": "https://aneuvo.com/careers/",
+    "location": "",
+    "department": "",
+    "employment_type": "",
+    "work_mode": "unknown"
+   }
+  ],
+  "source_url": "https://aneuvo.com/careers/"
  },
  "attune-neurosciences": {
   "hash": "7206fe2921e47762",
@@ -3493,8 +3519,8 @@
   "source_url": "https://bionessmedical.com/careers/"
  },
  "brainsway": {
-  "hash": "90d2ad9ab0ec41ba",
-  "checked_at": "2026-11-25T15:26:56+00:00",
+  "hash": "876776f28fb03dd6",
+  "checked_at": "2026-11-29T14:03:41+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/brainsway"
@@ -3507,8 +3533,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "bcf989887ddfc426",
-  "checked_at": "2026-11-27T14:53:53+00:00",
+  "hash": "c06ae003f8114c9a",
+  "checked_at": "2026-11-29T14:03:42+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -3561,10 +3587,11 @@
   "source_url": "https://www.coherenceneuro.com/careers"
  },
  "cordance-medical": {
-  "hash": "a775c37ca33ffc59",
-  "checked_at": "2026-11-28T14:01:53+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "05a5ba29769676b6",
+  "checked_at": "2026-11-29T14:03:42+00:00",
+  "page_kind": "not_a_careers_page",
+  "jobs": [],
+  "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
   "hash": "ce69ad978b07089c",
@@ -3620,8 +3647,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "c2ab03da6fdb6f27",
-  "checked_at": "2026-11-28T14:01:58+00:00",
+  "hash": "a3829008330cfd63",
+  "checked_at": "2026-11-29T14:03:43+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3636,8 +3663,8 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "c74e54da7456bdc3",
-  "checked_at": "2026-11-28T14:01:59+00:00",
+  "hash": "59b8a5ff68ae0c5f",
+  "checked_at": "2026-11-29T14:03:44+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
@@ -3922,8 +3949,8 @@
   "source_url": "https://neurovalens.com/careers/"
  },
  "newronika": {
-  "hash": "f7faaca384144122",
-  "checked_at": "2026-11-18T13:49:07+00:00",
+  "hash": "e6cdc8218bc43f97",
+  "checked_at": "2026-11-29T14:03:44+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3946,10 +3973,11 @@
   "source_url": "https://newronika.com/careers"
  },
  "nexstim": {
-  "hash": "a775c37ca33ffc59",
-  "checked_at": "2026-11-28T14:01:56+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "871c8669407f036d",
+  "checked_at": "2026-11-29T14:03:45+00:00",
+  "page_kind": "general_application_only",
+  "jobs": [],
+  "source_url": "https://www.nexstim.com/about-nexstim/careers-and-jobs"
  },
  "nyxoah": {
   "hash": "aa7f8165879ff414",
@@ -4076,8 +4104,8 @@
   "source_url": "https://www.salviabioelectronics.com/jobs"
  },
  "samphire-neuroscience": {
-  "hash": "7be5aa54e9301b28",
-  "checked_at": "2026-11-28T14:02:01+00:00",
+  "hash": "667cfbf5af91c4cc",
+  "checked_at": "2026-11-29T14:03:47+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4115,8 +4143,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "76e19c8e4abf7a20",
-  "checked_at": "2026-11-28T14:02:00+00:00",
+  "hash": "dd11032f26cef21f",
+  "checked_at": "2026-11-29T14:03:46+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -4161,8 +4189,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "11920e9187078b9c",
-  "checked_at": "2026-11-28T14:02:04+00:00",
+  "hash": "3dd1a0967091684f",
+  "checked_at": "2026-11-29T14:03:50+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4486,8 +4514,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "33a887d955603fbd",
-  "checked_at": "2026-11-28T14:02:04+00:00",
+  "hash": "8566acc9c88cc330",
+  "checked_at": "2026-11-29T14:03:48+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://careers.hanger.com/us/en"
@@ -4541,10 +4569,11 @@
   "source_url": "https://www.cogweartech.com/careers-1"
  },
  "control-bionics": {
-  "hash": "a775c37ca33ffc59",
-  "checked_at": "2026-11-28T14:02:00+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "452dc054f4f50720",
+  "checked_at": "2026-11-29T14:03:49+00:00",
+  "page_kind": "no_open_roles",
+  "jobs": [],
+  "source_url": "https://controlbionics.com/careers/"
  },
  "cortical-labs": {
   "hash": "8831614d33f45ebd",
@@ -4861,10 +4890,36 @@
   "source_url": "https://www.nubrain.com/"
  },
  "openbci": {
-  "hash": "a775c37ca33ffc59",
-  "checked_at": "2026-11-28T14:02:01+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "49427cd7494477bb",
+  "checked_at": "2026-11-29T14:03:50+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Hardware Engineering Technician (part-time)",
+    "url": "https://openbci.com/careers/",
+    "location": "Brooklyn, NY - USA",
+    "department": "Hardware",
+    "employment_type": "part-time",
+    "work_mode": "onsite"
+   },
+   {
+    "title": "Senior Electrical Engineer",
+    "url": "https://openbci.com/careers/",
+    "location": "Brooklyn, NY - USA",
+    "department": "Hardware",
+    "employment_type": "",
+    "work_mode": "onsite"
+   },
+   {
+    "title": "Senior Embedded Systems Engineer",
+    "url": "https://openbci.com/careers/",
+    "location": "Brooklyn, NY - USA",
+    "department": "Firmware",
+    "employment_type": "",
+    "work_mode": "onsite"
+   }
+  ],
+  "source_url": "https://openbci.com/careers/"
  },
  "oymotion-technology": {
   "hash": "b18e1bf884de7eee",
@@ -4901,8 +4956,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "46c75c578ccb5427",
-  "checked_at": "2026-11-28T14:02:03+00:00",
+  "hash": "50f98d389214ff06",
+  "checked_at": "2026-11-29T14:03:51+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"

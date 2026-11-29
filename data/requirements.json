@@ -22947,5 +22947,68 @@
   "text_hash": "8009ea2cb5b6",
   "extracted_at": "2026-11-28T14:02:12+00:00",
   "model": "claude-haiku-5-5"
+ },
+ "openbci:page:b55bd48a07f9": {
+  "status": "no_text",
+  "extracted_at": "2026-11-29T14:03:54+00:00"
+ },
+ "openbci:page:540d98ece264": {
+  "status": "no_text",
+  "extracted_at": "2026-11-29T14:03:54+00:00"
+ },
+ "openbci:page:c71dded8f791": {
+  "status": "no_text",
+  "extracted_at": "2026-11-29T14:03:54+00:00"
+ },
+ "anuevo:page:e373c7dcd1c8": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "software_engineering",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Apply full-stack software expertise to develop new medical devices and neuromodulation technologies at ANEUVO; the posting gives no detailed responsibilities or requirements.",
+  "text_hash": "fe89ba08dac0",
+  "extracted_at": "2026-11-29T14:03:57+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "anuevo:page:27ba2f9e4ee9": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "software_engineering",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Develop back-end software for ANEUVO's neuromodulation medical devices and technologies, working across all phases of medical technology development with a multidisciplinary team.",
+  "text_hash": "fe89ba08dac0",
+  "extracted_at": "2026-11-29T14:03:57+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "anuevo:page:3d85e9248512": {
+  "seniority": "director",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "hardware_engineering",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "Lead ANEUVO's engineering team in developing new breakthrough neuromodulation devices, such as the ExaStim spinal stimulation system.",
+  "text_hash": "fe89ba08dac0",
+  "extracted_at": "2026-11-29T14:03:58+00:00",
+  "model": "claude-haiku-5-5"
  }
 }
