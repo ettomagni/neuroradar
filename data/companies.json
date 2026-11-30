@@ -28882,7 +28882,7 @@
    "FinalSpark",
    "MaxWell Biosystems"
   ],
-  "careers_status": "site_http_0",
+  "careers_status": "not_found",
   "llm_checked_at": "2026-11-17T15:19:08+00:00",
   "profile": {
    "hq_city": "",
@@ -33043,6 +33043,95 @@
    "linkedin_url": "",
    "source": "company website",
    "updated_at": "2026-11-18T09:35:53+00:00",
+   "model": "claude-haiku-5-5",
+   "people_linkedin": {}
+  }
+ },
+ {
+  "id": "ozlo",
+  "name": "Ozlo",
+  "category": "consumer",
+  "country": "United States",
+  "description": "Consumer Neurotech",
+  "neurofounders_slug": "ozlo",
+  "status": "active",
+  "parent": null,
+  "website": "https://www.ozlosleep.com",
+  "city": null,
+  "added_at": "2026-11-30",
+  "founded": "2022",
+  "funding_stage": "Series A",
+  "modality": "Light/sound",
+  "form_factor": "Earbud/headphone",
+  "interface_depth": "Non-invasive",
+  "indication": "Sleep",
+  "target_user": "Consumers",
+  "regulatory_stage": "Non-medical",
+  "related": [
+   "Somnee",
+   "IDUN Technologies",
+   "Elemind",
+   "NextSense",
+   "Neurable"
+  ],
+  "location_precision": "country",
+  "careers_status": "not_found",
+  "llm_checked_at": "2026-11-30T16:45:18+00:00",
+  "profile": {
+   "hq_city": "",
+   "hq_country": "",
+   "ceo": "",
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Dr. Meredith Broderick",
+     "role": "Neurologist and Sleep Medicine Physician, Ozlo Medical Advisory Board Member"
+    },
+    {
+     "name": "Dr. Rebecca Robbins, PhD",
+     "role": "Associate Sleep Scientist at Brigham and Women's Hospital, Ozlo Medical Advisory Board member"
+    },
+    {
+     "name": "Dr. Michael Gervais",
+     "role": "Performance Psychologist, Ozlo Medical Advisory Board Member"
+    }
+   ],
+   "technology": "Ozlo Sleepbuds are small, low-profile earbuds that block disruptive noise with soft, consistent masking sounds rather than active noise cancellation. A passive seal in the ear covers sounds such as snoring, traffic, or voices. The companion app lets users stream built-in sounds and track sleep stages, noise, light, and temperature over time.",
+   "products": [
+    {
+     "name": "Sleepbuds 2",
+     "description": "Ultra-small, pressure-free earbuds for side sleepers that mask nighttime noise, with up to 14 hours of battery life per the site."
+    },
+    {
+     "name": "Ozlo app",
+     "description": "Companion app for streaming sleep sounds and viewing sleep patterns and environment insights such as noise, light, and temperature."
+    },
+    {
+     "name": "Ozlo Care",
+     "description": "Optional device protection plan for Sleepbuds 2, powered by AKKO, listed at $40 per year."
+    },
+    {
+     "name": "Ozlo 3D Sleep Mask",
+     "description": "Sleep mask sold in the Ozlo shop; the pages give no further details about it."
+    }
+   ],
+   "conditions": [
+    "Sleep disruption from snoring (partner or own)",
+    "Noise from traffic, noisy neighbors, and stormy weather",
+    "Disruption from restless pets, voices, and sudden noise",
+    "Travel-related unfamiliar sounds",
+    "Comfort for side sleepers"
+   ],
+   "team_size": "",
+   "milestones": [
+    "Sleepbuds 2 launched as the new model with up to 14 hours of battery life (Ozlo testing, per site footnote)",
+    "Listed as HSA/FSA Approved and purchasable with pre-tax HSA/FSA funds via Flex",
+    "Ozlo Medical Advisory Board includes Dr. Meredith Broderick, Dr. Rebecca Robbins, and Dr. Michael Gervais",
+    "Offers a 1-year warranty and 30-day money-back policy"
+   ],
+   "linkedin_url": "",
+   "source": "company website",
+   "updated_at": "2026-11-30T16:46:03+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
   }
