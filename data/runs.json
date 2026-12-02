@@ -1151,5 +1151,32 @@
    },
    "equivalent_api_cost_usd": 0.0421
   }
+ },
+ {
+  "at": "2026-12-02T03:22:17+00:00",
+  "kind": "profiles",
+  "profiles": 0,
+  "no_pages": 16,
+  "errors": 0,
+  "mode": "direct",
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 0,
+   "refusals": 0,
+   "tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0
+  }
  }
 ]
