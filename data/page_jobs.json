@@ -70,8 +70,8 @@
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "9205d09ac7edbd14",
-  "checked_at": "2026-12-01T23:40:07+00:00",
+  "hash": "b2b1ffbe9067578d",
+  "checked_at": "2026-12-03T04:47:40+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -90,8 +90,8 @@
   "source_url": "https://fluentbci.com/careers/"
  },
  "gestala": {
-  "hash": "2ea7f3255fa6c1f7",
-  "checked_at": "2026-11-25T15:26:35+00:00",
+  "hash": "124401ae75f769f5",
+  "checked_at": "2026-12-03T04:47:46+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -107,14 +107,6 @@
     "url": "https://www.gestala.com/joinus",
     "location": "Chengdu/Shanghai",
     "department": "NeuroAI",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "BCI / Machine Learning Engineer Lead",
-    "url": "https://www.gestala.com/joinus",
-    "location": "Chengdu",
-    "department": "Science",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -135,39 +127,47 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Director / Principal Scientist of CNS Drug Delivery & Blood-Brain Barrier",
-    "url": "https://www.gestala.com/joinus",
-    "location": "Shanghai / Chengdu",
-    "department": "Molecular Therapeutics",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Clinical Science Manager",
+    "title": "BCI / Machine Learning Engineer Lead",
     "url": "https://www.gestala.com/joinus",
     "location": "Chengdu",
-    "department": "Clinical",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Clinical Project Manager",
-    "url": "https://www.gestala.com/joinus",
-    "location": "Chengdu",
-    "department": "Clinical",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Clinical Field Engineer",
-    "url": "https://www.gestala.com/joinus",
-    "location": "Chengdu",
-    "department": "Clinical",
+    "department": "Science",
     "employment_type": "",
     "work_mode": "unknown"
    },
    {
     "title": "MRI Physicist",
+    "url": "https://www.gestala.com/joinus",
+    "location": "Chengdu",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Ultrasound Imaging Scientist",
+    "url": "https://www.gestala.com/joinus",
+    "location": "Chengdu",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "BCI / Machine Learning Engineer",
+    "url": "https://www.gestala.com/joinus",
+    "location": "Chengdu",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Neuroengineer",
+    "url": "https://www.gestala.com/joinus",
+    "location": "Chengdu",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Non-Human Primate Scientist",
     "url": "https://www.gestala.com/joinus",
     "location": "Chengdu",
     "department": "Science",
@@ -464,8 +464,8 @@
   "source_url": "https://science.xyz/careers/"
  },
  "stairmed": {
-  "hash": "c89fd4c80eb33762",
-  "checked_at": "2026-11-25T15:26:31+00:00",
+  "hash": "5aa148ba795e89c5",
+  "checked_at": "2026-12-03T04:47:40+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -588,8 +588,8 @@
   "source_url": "https://apolloneuro.applytojob.com/"
  },
  "bia-neuroscience": {
-  "hash": "d69c9873b39736f8",
-  "checked_at": "2026-12-01T23:40:13+00:00",
+  "hash": "f6a5c9ae4a8a79ae",
+  "checked_at": "2026-12-03T04:47:44+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://getbia.com/careers"
@@ -634,11 +634,11 @@
   "source_url": "https://brymapp.com/careers"
  },
  "ctrl-labs": {
-  "hash": "dd7750e2b18f1892",
-  "checked_at": "2026-12-01T23:40:17+00:00",
+  "hash": "da2349babc30276f",
+  "checked_at": "2026-12-03T04:47:43+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
-  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUBzknVfdwXZK43eDQI1RXX4WS_t8svAfeXwznT4C_LKgeHD2-rLmUZSNgOB6YQGjpJDa71MK1NFNhkEJCe2vfiY_el_eMo7G7OJQdiSS3Sl_MMyXw"
+  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUARcOx0sGMLzVyM1y5ZFFGqN-om5iuIp9T85UWDactP3ZO0xlfpwlbZSIadRvGTaEPxSlqJvqmNCa9WRiSOjo4NlAfrqDfWS-_utYDmTIhzr66KDA"
  },
  "flectothink": {
   "hash": "96304c961c74a40e",
@@ -648,8 +648,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "80e8f0573fec5e05",
-  "checked_at": "2026-12-01T23:40:17+00:00",
+  "hash": "7950cfd24a37a1c9",
+  "checked_at": "2026-12-03T04:47:45+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -672,7 +672,7 @@
     "title": "Unity Developer",
     "url": "https://www.i-brain.tech/careers",
     "location": "",
-    "department": "software development",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -725,22 +725,6 @@
   "page_kind": "empty_page",
   "jobs": []
  },
- "muse": {
-  "hash": "92da3a0ddb53e2b6",
-  "checked_at": "2026-12-01T23:40:16+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Customer Care Team Lead",
-    "url": "https://choosemuse.com/pages/careers",
-    "location": "Toronto, Ontario",
-    "department": "Customer Care",
-    "employment_type": "",
-    "work_mode": "remote"
-   }
-  ],
-  "source_url": "https://choosemuse.com/pages/careers"
- },
  "neurable": {
   "hash": "1db18f4299c7236d",
   "checked_at": "2026-11-24T15:41:57+00:00",
@@ -756,15 +740,15 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "1304ea9fea493099",
-  "checked_at": "2026-12-01T23:40:16+00:00",
+  "hash": "a081b894c908a6f1",
+  "checked_at": "2026-12-03T04:47:46+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
  },
  "nextmind": {
-  "hash": "86e7ed73b47e3c3c",
-  "checked_at": "2026-12-01T23:41:16+00:00",
+  "hash": "0cd6528de5fc2e82",
+  "checked_at": "2026-12-03T04:48:30+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1040,14 +1024,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Machine Learning Engineer, Revenue+, Level 5",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "New York",
-    "department": "Engineering",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Manager, Machine Learning Engineering, Advertiser Experience",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Los Angeles; Sunnyvale",
@@ -1275,7 +1251,7 @@
     "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Toronto",
-    "department": "Engineering",
+    "department": "Bitmoji",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1291,7 +1267,7 @@
     "title": "Software Engineer, C++, Level 4",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Engineering",
+    "department": "Other",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1299,7 +1275,7 @@
     "title": "Software Engineer, C++, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Engineering",
+    "department": "Other",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1344,9 +1320,9 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Software Engineer, ML Infrastructure, ML Data, Level 5",
+    "title": "Software Engineer, ML Infrastructure, Core Inference, Level 3",
     "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Los Angeles; Seattle; Sunnyvale",
+    "location": "Bellevue; Sunnyvale",
     "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1371,7 +1347,7 @@
     "title": "Software Engineer, Specs Lenses C++, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Los Angeles; San Francisco; Sunnyvale",
-    "department": "Engineering",
+    "department": "Other",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1416,9 +1392,9 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Staff Software Engineer, Android, Content",
+    "title": "Staff Software Engineer, Android, Level 6",
     "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Bellevue; Los Angeles; New York; San Francisco; Sunnyvale",
+    "location": "Bellevue; Los Angeles; New York; Palo Alto; San Francisco",
     "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1520,6 +1496,14 @@
     "work_mode": "unknown"
    },
    {
+    "title": "Counsel II, Litigation & Safety",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "Chicago",
+    "department": "Legal",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
     "title": "Director, Integrity and Compliance",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
@@ -1568,14 +1552,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Creative Lead, SPECS, Social Marketing",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Los Angeles; New York",
-    "department": "Marketing",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Creative Marketing Lead, SPECS",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York",
@@ -1587,14 +1563,14 @@
     "title": "Creative Producer",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Beijing; Shenzhen",
-    "department": "Marketing",
+    "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
    {
-    "title": "Director, Americas Marketing",
+    "title": "Executive Assistant to Senior Director of Marketing",
     "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Los Angeles; New York",
+    "location": "London",
     "department": "Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1611,7 +1587,7 @@
     "title": "Manager, SMC Marketing (B2B)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Austin; Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Marketing",
+    "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1627,7 +1603,7 @@
     "title": "Producer",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York",
-    "department": "Marketing",
+    "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1643,7 +1619,7 @@
     "title": "Senior SMC Marketing Specialist (Paid Media)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York; San Francisco; Sunnyvale",
-    "department": "Marketing",
+    "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1656,7 +1632,7 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Global Industry Lead, Retail SPECS",
+    "title": "Global Industry Lead, Retail",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Boulder; Chandler; New York; Santa Monica; Sunnyvale",
     "department": "Partnerships",
@@ -1667,7 +1643,7 @@
     "title": "Manager, Ad Partnerships",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York",
-    "department": "Partnerships",
+    "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1723,7 +1699,7 @@
     "title": "Lead, Product Marketing Manager - Brand",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Product",
+    "department": "Product Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1731,7 +1707,7 @@
     "title": "Lead, Product Marketing Manager - Measurement",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product",
+    "department": "Product Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1739,7 +1715,15 @@
     "title": "Lead, SMC Advertiser Growth",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Austin; Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Product",
+    "department": "Sales",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Principal Marketing Scientist",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "London",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1760,10 +1744,18 @@
     "work_mode": "unknown"
    },
    {
+    "title": "Product Manager, Signals & Measurement",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
+    "department": "Engineering",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
     "title": "Product Marketing Manager",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Beijing",
-    "department": "Product",
+    "department": "Product Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1771,7 +1763,7 @@
     "title": "Product Marketing Manager - Brand",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
-    "department": "Product",
+    "department": "Product Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1779,7 +1771,7 @@
     "title": "Senior Manager, Product Marketing - Performance Growth (12-Month Fixed-term Contract)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product",
+    "department": "Product Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1787,7 +1779,7 @@
     "title": "Senior Marketing Scientist, Level 4",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1795,7 +1787,7 @@
     "title": "Senior Product Researcher",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1803,7 +1795,7 @@
     "title": "Staff Marketing Scientist",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1811,7 +1803,7 @@
     "title": "Staff Marketing Scientist, In Market, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1819,7 +1811,7 @@
     "title": "Staff Marketing Scientist, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1827,7 +1819,7 @@
     "title": "Staff Product Manager, Ad Marketplace",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Los Angeles; San Francisco; Sunnyvale",
-    "department": "Product",
+    "department": "Growth",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1835,7 +1827,7 @@
     "title": "Staff Product Manager, Ad Tech",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1843,7 +1835,7 @@
     "title": "Staff Product Manager, Ads Measurement",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1851,7 +1843,7 @@
     "title": "Lead, Strategy & Operations",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Program/Project Management",
+    "department": "Operations",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1979,6 +1971,14 @@
     "title": "Client Partner - Mid-Market",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Copenhagen",
+    "department": "Sales",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Client Partner (Russian and/or Ukrainian language)",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "London",
     "department": "Sales",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -2184,6 +2184,14 @@
     "work_mode": "unknown"
    },
    {
+    "title": "Manager, Regional Security Operations",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "Sydney",
+    "department": "Security - PSA Risk Management Services Inc.",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
     "title": "Senior Security Program Specialist, Operations",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
@@ -2258,8 +2266,8 @@
   "source_url": "https://hiring.nomadneuro.com/"
  },
  "nuromova-technology": {
-  "hash": "6cfbb0a91b83f764",
-  "checked_at": "2026-11-30T16:48:43+00:00",
+  "hash": "3d8b42ecd24b1171",
+  "checked_at": "2026-12-03T04:47:48+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.nuromova.com/careers"
@@ -2334,8 +2342,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "3855d96844252d90",
-  "checked_at": "2026-12-01T23:40:19+00:00",
+  "hash": "6bd5d274c69cc66d",
+  "checked_at": "2026-12-03T04:47:48+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -2706,8 +2714,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "7f66340b301cbc83",
-  "checked_at": "2026-12-01T23:40:21+00:00",
+  "hash": "e3413eb70fcbe45b",
+  "checked_at": "2026-12-03T04:47:49+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -2851,8 +2859,8 @@
   "source_url": "https://zeto-inc.com/careers/"
  },
  "brainkey": {
-  "hash": "5e69d001deda0508",
-  "checked_at": "2026-12-01T23:40:22+00:00",
+  "hash": "f2e35dd2639aa3e0",
+  "checked_at": "2026-12-03T04:47:50+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.brainkey.ai/careers"
@@ -2890,8 +2898,8 @@
   "source_url": "https://brainscan.ai/careers/"
  },
  "brainsightai": {
-  "hash": "419032c178b8f6e2",
-  "checked_at": "2026-11-18T13:48:24+00:00",
+  "hash": "eb2c417a054c99a8",
+  "checked_at": "2026-12-03T04:47:51+00:00",
   "page_kind": "general_application_only",
   "jobs": [],
   "source_url": "https://www.brainsightai.com/careers"
@@ -2921,8 +2929,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "6441f2cffe6f1f49",
-  "checked_at": "2026-12-01T23:40:24+00:00",
+  "hash": "b21458cb3ddbc4ec",
+  "checked_at": "2026-12-03T04:47:52+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -3312,8 +3320,8 @@
   "source_url": "https://tiposi.com/careers"
  },
  "uneeg-medical": {
-  "hash": "ca2922b8f86f5939",
-  "checked_at": "2026-11-30T16:48:53+00:00",
+  "hash": "d614475dc29cc784",
+  "checked_at": "2026-12-03T04:47:54+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3597,8 +3605,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "bcf989887ddfc426",
-  "checked_at": "2026-12-01T23:40:26+00:00",
+  "hash": "303c2f4de343aa7a",
+  "checked_at": "2026-12-03T04:47:54+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -3611,25 +3619,17 @@
   "source_url": "https://careers.cionic.com/"
  },
  "coherence-neuro": {
-  "hash": "e386786b170b2d80",
-  "checked_at": "2026-11-25T15:26:59+00:00",
+  "hash": "033839deb825ba31",
+  "checked_at": "2026-12-03T04:47:57+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
-    "title": "Global Operations Lead",
+    "title": "Principal Electrical Engineer, Implant Electronics",
     "url": "https://www.coherenceneuro.com/careers",
     "location": "San Francisco",
     "department": "",
     "employment_type": "Full Time",
     "work_mode": "unknown"
-   },
-   {
-    "title": "Principal Electrical Engineer, Implant Electronics",
-    "url": "https://www.coherenceneuro.com/careers",
-    "location": "San Francisco",
-    "department": "Product Development",
-    "employment_type": "Full Time",
-    "work_mode": "onsite"
    },
    {
     "title": "Senior Design Assurance Engineer",
@@ -3658,15 +3658,15 @@
   "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
-  "hash": "d6f18e8f0057d91d",
-  "checked_at": "2026-12-01T23:40:30+00:00",
+  "hash": "ce69ad978b07089c",
+  "checked_at": "2026-12-03T04:47:57+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
  },
  "dandelion-science": {
-  "hash": "18e9d95bc432b542",
-  "checked_at": "2026-11-28T14:01:56+00:00",
+  "hash": "62a30910462fe18d",
+  "checked_at": "2026-12-03T04:47:57+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/readwritelabs"
@@ -3736,8 +3736,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "993fb23124898095",
-  "checked_at": "2026-12-01T23:40:36+00:00",
+  "hash": "c3a75fec1ca33d57",
+  "checked_at": "2026-12-03T04:48:00+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3752,9 +3752,9 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "71ea147f873fea0e",
-  "checked_at": "2026-12-01T23:40:35+00:00",
-  "page_kind": "jobs_on_external_site",
+  "hash": "59b8a5ff68ae0c5f",
+  "checked_at": "2026-12-03T04:48:00+00:00",
+  "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
  },
@@ -3773,8 +3773,8 @@
   "source_url": "https://mainstaymedical.com/careers/"
  },
  "mobia-medical": {
-  "hash": "8d01f43843073ac9",
-  "checked_at": "2026-12-01T23:40:43+00:00",
+  "hash": "214f4ca3ad20eea3",
+  "checked_at": "2026-12-03T04:48:05+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3861,14 +3861,6 @@
     "title": "Therapy Development Specialist (Dallas)",
     "url": "https://www.mobia.com/careers/",
     "location": "Dallas, TX",
-    "department": "Sales",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Therapy Development Specialist (FL, Panhandle)",
-    "url": "https://www.mobia.com/careers/",
-    "location": "FL",
     "department": "Sales",
     "employment_type": "",
     "work_mode": "unknown"
@@ -4038,8 +4030,8 @@
   "source_url": "https://neurovalens.com/careers/"
  },
  "newronika": {
-  "hash": "f7faaca384144122",
-  "checked_at": "2026-11-30T16:49:00+00:00",
+  "hash": "e6cdc8218bc43f97",
+  "checked_at": "2026-12-03T04:48:02+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4240,8 +4232,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "dd11032f26cef21f",
-  "checked_at": "2026-12-01T23:40:44+00:00",
+  "hash": "5885db4a444d486e",
+  "checked_at": "2026-12-03T04:48:03+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -4286,8 +4278,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "07aac7f6aec13bf6",
-  "checked_at": "2026-12-01T23:40:44+00:00",
+  "hash": "b41958533a2289ee",
+  "checked_at": "2026-12-03T04:48:07+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4418,8 +4410,8 @@
   "source_url": "https://www.stimcardio.com/careers"
  },
  "surf-therapeutics": {
-  "hash": "9f52135d5cd632c9",
-  "checked_at": "2026-11-21T13:21:58+00:00",
+  "hash": "09d35b191e3701c4",
+  "checked_at": "2026-12-03T04:48:06+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/surf-therapeutics"
@@ -4556,17 +4548,26 @@
   "source_url": "https://www.axitetech.com/vacancies"
  },
  "bios-health": {
-  "hash": "a0b284aec9a9871f",
-  "checked_at": "2026-11-18T13:49:29+00:00",
+  "hash": "168b0f90750b3e33",
+  "checked_at": "2026-12-03T04:48:08+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.bios.health/careers"
  },
  "bitbrain": {
-  "hash": "38598f4a88538c00",
-  "checked_at": "2026-11-18T13:49:29+00:00",
-  "page_kind": "roles_not_visible",
-  "jobs": [],
+  "hash": "205c1a50d5d95fe7",
+  "checked_at": "2026-12-03T04:48:10+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Business Developer (Ref. 001)",
+    "url": "https://www.bitbrain.com/careers",
+    "location": "Zaragoza, España",
+    "department": "Business Development",
+    "employment_type": "",
+    "work_mode": "onsite"
+   }
+  ],
   "source_url": "https://www.bitbrain.com/careers"
  },
  "brain-q": {
@@ -4594,8 +4595,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "fd41b9cbe05814b0",
-  "checked_at": "2026-12-01T23:40:47+00:00",
+  "hash": "4f00c17c79885e6d",
+  "checked_at": "2026-12-03T04:48:11+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://careers.hanger.com/us/en"
@@ -4649,8 +4650,8 @@
   "source_url": "https://www.cogweartech.com/careers-1"
  },
  "control-bionics": {
-  "hash": "452dc054f4f50720",
-  "checked_at": "2026-11-29T14:03:49+00:00",
+  "hash": "47966736aeb0a475",
+  "checked_at": "2026-12-03T04:48:10+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://controlbionics.com/careers/"
@@ -4749,8 +4750,8 @@
   "source_url": "https://www.glneurotech.com/about/careers/"
  },
  "g-tec": {
-  "hash": "6b80abfe1789a7f2",
-  "checked_at": "2026-11-27T14:54:02+00:00",
+  "hash": "ed7629aa8251db5d",
+  "checked_at": "2026-12-03T04:48:12+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.gtec.at/2024/09/06/career-with-brain-computer-interfaces/"
@@ -5000,8 +5001,8 @@
   "jobs": []
  },
  "pieeg": {
-  "hash": "f5eb892ddf627544",
-  "checked_at": "2026-12-01T23:40:50+00:00",
+  "hash": "4a784e843aa956ca",
+  "checked_at": "2026-12-03T04:48:12+00:00",
   "page_kind": "general_application_only",
   "jobs": [],
   "source_url": "https://www.pieeg.com/job"
@@ -5035,9 +5036,9 @@
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
  },
  "wearable-devices": {
-  "hash": "9baef200c90837d1",
-  "checked_at": "2026-11-18T13:49:50+00:00",
-  "page_kind": "not_a_careers_page",
+  "hash": "919bf1024e8e5010",
+  "checked_at": "2026-12-03T04:48:14+00:00",
+  "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.wearabledevices.co.il/about/careers"
  },
