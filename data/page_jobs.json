@@ -7,8 +7,8 @@
   "source_url": "https://abilityneuro.com/careers/"
  },
  "blackrock-neurotech": {
-  "hash": "162989a656b1ed68",
-  "checked_at": "2026-11-25T15:26:32+00:00",
+  "hash": "dcef826297ab78f4",
+  "checked_at": "2026-12-04T05:50:51+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -32,6 +32,14 @@
     "url": "https://blackrockneurotech.com/careers/",
     "location": "Salt Lake City, UT",
     "department": "BCI",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Electrode Manufacturing Technician",
+    "url": "https://blackrockneurotech.com/careers/",
+    "location": "Salt Lake City, UT",
+    "department": "BCI Neuralace",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -63,15 +71,15 @@
   "source_url": "https://blackrockneurotech.com/careers/"
  },
  "cahira-technologies": {
-  "hash": "3bd88f57b3178d9f",
-  "checked_at": "2026-12-01T23:40:09+00:00",
+  "hash": "ecf37f16d14cbd1a",
+  "checked_at": "2026-12-04T05:50:50+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "b2b1ffbe9067578d",
-  "checked_at": "2026-12-03T04:47:40+00:00",
+  "hash": "051d900f5cc7d46a",
+  "checked_at": "2026-12-04T05:50:47+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -464,113 +472,16 @@
   "source_url": "https://science.xyz/careers/"
  },
  "stairmed": {
-  "hash": "5aa148ba795e89c5",
-  "checked_at": "2026-12-03T04:47:40+00:00",
+  "hash": "c89fd4c80eb33762",
+  "checked_at": "2026-12-04T05:50:47+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
  "synchron": {
-  "hash": "0f5baafebc9aed66",
-  "checked_at": "2026-12-01T23:40:12+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Mechanical & Implant Principal Packaging Engineer",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "ASIC Design & Development Director",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Manufacturing Technician - Lead Assembly",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Mechanical Engineer, Adv Neural Interface",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Mechanical Engineering Manager - Advanced Medical Devices",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Microfabrication Engineering Manager",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior R&D Engineer, RF & Implant Power",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior Director, Quality Assurance-CA",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior R&D Engineer, Electrical & FPGA Design",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior Accountant",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior Quality Engineer-New Product Dev- CA",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior Director, Regulatory Affairs-CA",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   }
-  ],
+  "hash": "94c7446daedacfb6",
+  "checked_at": "2026-12-04T05:50:49+00:00",
+  "page_kind": "no_open_roles",
+  "jobs": [],
   "source_url": "https://synchron.com/careers"
  },
  "affectable-sleep": {
@@ -634,11 +545,11 @@
   "source_url": "https://brymapp.com/careers"
  },
  "ctrl-labs": {
-  "hash": "da2349babc30276f",
-  "checked_at": "2026-12-03T04:47:43+00:00",
+  "hash": "c919da440ec1e256",
+  "checked_at": "2026-12-04T05:50:50+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
-  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUARcOx0sGMLzVyM1y5ZFFGqN-om5iuIp9T85UWDactP3ZO0xlfpwlbZSIadRvGTaEPxSlqJvqmNCa9WRiSOjo4NlAfrqDfWS-_utYDmTIhzr66KDA"
+  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUAP4bWpYBJY7SSX8RiNiDD1F4GvYZqe2xdXWZXx9yVipXrgdHusY-HKwhx6AcviiTQ4rR8J34Ux5i0f-yFopUs32yoVoP0Ok_Vxmyrne_-xMiVI7Q"
  },
  "flectothink": {
   "hash": "96304c961c74a40e",
@@ -648,8 +559,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "7950cfd24a37a1c9",
-  "checked_at": "2026-12-03T04:47:45+00:00",
+  "hash": "e7c3b7e8fa2b5c13",
+  "checked_at": "2026-12-04T05:50:55+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -740,15 +651,15 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "a081b894c908a6f1",
-  "checked_at": "2026-12-03T04:47:46+00:00",
+  "hash": "f3461bf8bc964c46",
+  "checked_at": "2026-12-04T05:50:52+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
  },
  "nextmind": {
-  "hash": "0cd6528de5fc2e82",
-  "checked_at": "2026-12-03T04:48:30+00:00",
+  "hash": "87a4220849153cd9",
+  "checked_at": "2026-12-04T05:51:50+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -763,14 +674,6 @@
     "title": "Manager, Policy Communications & Public Affairs",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Washington",
-    "department": "Communications",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Senior Manager, Advertising",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "New York",
     "department": "Communications",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1251,7 +1154,7 @@
     "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Toronto",
-    "department": "Bitmoji",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1267,7 +1170,7 @@
     "title": "Software Engineer, C++, Level 4",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Other",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1275,7 +1178,7 @@
     "title": "Software Engineer, C++, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Other",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1283,14 +1186,6 @@
     "title": "Software Engineer, Embedded",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Vienna",
-    "department": "Engineering",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Software Engineer, Full Stack, Level 4",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Bellevue; Los Angeles; New York; San Francisco; Sunnyvale",
     "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1307,14 +1202,6 @@
     "title": "Software Engineer, Graphics",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Vienna",
-    "department": "Engineering",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Software Engineer, iOS, Level 5",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Bellevue; Los Angeles; New York; San Francisco; Sunnyvale",
     "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
@@ -1347,7 +1234,7 @@
     "title": "Software Engineer, Specs Lenses C++, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Los Angeles; San Francisco; Sunnyvale",
-    "department": "Other",
+    "department": "Engineering",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1563,7 +1450,7 @@
     "title": "Creative Producer",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Beijing; Shenzhen",
-    "department": "Sales",
+    "department": "Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1587,7 +1474,7 @@
     "title": "Manager, SMC Marketing (B2B)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Austin; Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Sales",
+    "department": "Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1603,7 +1490,7 @@
     "title": "Producer",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York",
-    "department": "Sales",
+    "department": "Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1619,7 +1506,7 @@
     "title": "Senior SMC Marketing Specialist (Paid Media)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York; San Francisco; Sunnyvale",
-    "department": "Sales",
+    "department": "Marketing",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1643,7 +1530,7 @@
     "title": "Manager, Ad Partnerships",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York",
-    "department": "Sales",
+    "department": "Partnerships",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1699,7 +1586,7 @@
     "title": "Lead, Product Marketing Manager - Brand",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Product Marketing",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1707,7 +1594,7 @@
     "title": "Lead, Product Marketing Manager - Measurement",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product Marketing",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1715,7 +1602,7 @@
     "title": "Lead, SMC Advertiser Growth",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Austin; Los Angeles; New York; San Francisco; Seattle; Sunnyvale",
-    "department": "Sales",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1723,7 +1610,7 @@
     "title": "Principal Marketing Scientist",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1747,7 +1634,7 @@
     "title": "Product Manager, Signals & Measurement",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Engineering",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1755,7 +1642,7 @@
     "title": "Product Marketing Manager",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Beijing",
-    "department": "Product Marketing",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1763,7 +1650,7 @@
     "title": "Product Marketing Manager - Brand",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
-    "department": "Product Marketing",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1771,7 +1658,7 @@
     "title": "Senior Manager, Product Marketing - Performance Growth (12-Month Fixed-term Contract)",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Product Marketing",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1779,7 +1666,7 @@
     "title": "Senior Marketing Scientist, Level 4",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1787,7 +1674,7 @@
     "title": "Senior Product Researcher",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1795,7 +1682,7 @@
     "title": "Staff Marketing Scientist",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1803,7 +1690,7 @@
     "title": "Staff Marketing Scientist, In Market, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1811,7 +1698,7 @@
     "title": "Staff Marketing Scientist, Level 5",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; New York; San Francisco",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1819,7 +1706,7 @@
     "title": "Staff Product Manager, Ad Marketplace",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Los Angeles; San Francisco; Sunnyvale",
-    "department": "Growth",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1827,7 +1714,7 @@
     "title": "Staff Product Manager, Ad Tech",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Engineering",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1835,7 +1722,7 @@
     "title": "Staff Product Manager, Ads Measurement",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
-    "department": "Engineering",
+    "department": "Product",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1843,7 +1730,7 @@
     "title": "Lead, Strategy & Operations",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
-    "department": "Operations",
+    "department": "Program/Project Management",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -1921,6 +1808,14 @@
    },
    {
     "title": "Agency Lead",
+    "url": "https://careers.snap.com/jobs?lang=en-US",
+    "location": "New York",
+    "department": "Sales",
+    "employment_type": "Regular",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Associate Agency Partner",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "New York",
     "department": "Sales",
@@ -2342,8 +2237,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "6bd5d274c69cc66d",
-  "checked_at": "2026-12-03T04:47:48+00:00",
+  "hash": "10a2cdb21527739b",
+  "checked_at": "2026-12-04T05:50:53+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -2714,8 +2609,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "e3413eb70fcbe45b",
-  "checked_at": "2026-12-03T04:47:49+00:00",
+  "hash": "7f66340b301cbc83",
+  "checked_at": "2026-12-04T05:50:55+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -2959,8 +2854,8 @@
   "source_url": "https://www.elda-tech.com/about/careers"
  },
  "emotiv": {
-  "hash": "21f06008dc54561e",
-  "checked_at": "2026-12-01T23:40:26+00:00",
+  "hash": "2dd4daafa71b85a5",
+  "checked_at": "2026-12-04T05:50:56+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3145,8 +3040,8 @@
   "source_url": "https://www.globusmedical.com/about/careers/"
  },
  "theta-neurotech": {
-  "hash": "3bd88f57b3178d9f",
-  "checked_at": "2026-12-01T23:40:28+00:00",
+  "hash": "ecf37f16d14cbd1a",
+  "checked_at": "2026-12-04T05:50:58+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
@@ -3536,36 +3431,10 @@
   "source_url": "https://www.ampahealth.com/careers"
  },
  "anuevo": {
-  "hash": "67a77482ceafad0b",
-  "checked_at": "2026-11-30T16:48:54+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Director of R&D",
-    "url": "https://aneuvo.com/careers/",
-    "location": "",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Software Developer (Full-Stack)",
-    "url": "https://aneuvo.com/careers/",
-    "location": "",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Software Developer (Back-End)",
-    "url": "https://aneuvo.com/careers/",
-    "location": "",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   }
-  ],
-  "source_url": "https://aneuvo.com/careers/"
+  "hash": "a775c37ca33ffc59",
+  "checked_at": "2026-12-04T05:50:55+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "attune-neurosciences": {
   "hash": "7206fe2921e47762",
@@ -3591,8 +3460,8 @@
   "source_url": "https://bionessmedical.com/careers/"
  },
  "brainsway": {
-  "hash": "d452e98d6915634d",
-  "checked_at": "2026-11-30T16:48:57+00:00",
+  "hash": "876776f28fb03dd6",
+  "checked_at": "2026-12-04T05:50:59+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/brainsway"
@@ -3605,8 +3474,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "303c2f4de343aa7a",
-  "checked_at": "2026-12-03T04:47:54+00:00",
+  "hash": "61b7af6b111d74f8",
+  "checked_at": "2026-12-04T05:50:59+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -3619,10 +3488,42 @@
   "source_url": "https://careers.cionic.com/"
  },
  "coherence-neuro": {
-  "hash": "033839deb825ba31",
-  "checked_at": "2026-12-03T04:47:57+00:00",
+  "hash": "a5252b769fb9b687",
+  "checked_at": "2026-12-04T05:51:02+00:00",
   "page_kind": "job_listings",
   "jobs": [
+   {
+    "title": "Senior/Research Associate",
+    "url": "https://www.coherenceneuro.com/careers",
+    "location": "San Francisco",
+    "department": "",
+    "employment_type": "Full Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist - Neurophysiologist",
+    "url": "https://www.coherenceneuro.com/careers",
+    "location": "San Francisco",
+    "department": "",
+    "employment_type": "Full Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Head of Frontier Research",
+    "url": "https://www.coherenceneuro.com/careers",
+    "location": "San Francisco",
+    "department": "",
+    "employment_type": "Full Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist - Cancer Biology",
+    "url": "https://www.coherenceneuro.com/careers",
+    "location": "San Francisco",
+    "department": "",
+    "employment_type": "Full Time",
+    "work_mode": "unknown"
+   },
    {
     "title": "Principal Electrical Engineer, Implant Electronics",
     "url": "https://www.coherenceneuro.com/careers",
@@ -3651,15 +3552,14 @@
   "source_url": "https://www.coherenceneuro.com/careers"
  },
  "cordance-medical": {
-  "hash": "05a5ba29769676b6",
-  "checked_at": "2026-11-29T14:03:42+00:00",
-  "page_kind": "not_a_careers_page",
-  "jobs": [],
-  "source_url": "https://cordancemedical.com/our-culture/"
+  "hash": "a775c37ca33ffc59",
+  "checked_at": "2026-12-04T05:50:59+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "curonix": {
-  "hash": "ce69ad978b07089c",
-  "checked_at": "2026-12-03T04:47:57+00:00",
+  "hash": "eb1462019a5c682e",
+  "checked_at": "2026-12-04T05:51:02+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
@@ -3736,8 +3636,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "c3a75fec1ca33d57",
-  "checked_at": "2026-12-03T04:48:00+00:00",
+  "hash": "b1b4c10e78019f60",
+  "checked_at": "2026-12-04T05:51:02+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3752,8 +3652,8 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "59b8a5ff68ae0c5f",
-  "checked_at": "2026-12-03T04:48:00+00:00",
+  "hash": "509ae92e875b401c",
+  "checked_at": "2026-12-04T05:51:05+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
@@ -4030,8 +3930,8 @@
   "source_url": "https://neurovalens.com/careers/"
  },
  "newronika": {
-  "hash": "e6cdc8218bc43f97",
-  "checked_at": "2026-12-03T04:48:02+00:00",
+  "hash": "f7faaca384144122",
+  "checked_at": "2026-12-04T05:51:05+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4054,11 +3954,10 @@
   "source_url": "https://newronika.com/careers"
  },
  "nexstim": {
-  "hash": "871c8669407f036d",
-  "checked_at": "2026-11-29T14:03:45+00:00",
-  "page_kind": "general_application_only",
-  "jobs": [],
-  "source_url": "https://www.nexstim.com/about-nexstim/careers-and-jobs"
+  "hash": "a775c37ca33ffc59",
+  "checked_at": "2026-12-04T05:51:02+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "nyxoah": {
   "hash": "aa7f8165879ff414",
@@ -4193,33 +4092,25 @@
   "source_url": "https://www.salviabioelectronics.com/jobs"
  },
  "samphire-neuroscience": {
-  "hash": "93562912472e8e40",
-  "checked_at": "2026-12-01T23:40:39+00:00",
+  "hash": "1f3b187202cbe185",
+  "checked_at": "2026-12-04T05:51:06+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
-    "title": "Clinical Partnerships & Commercial Associate",
+    "title": "Quality Systems & Operations Associate",
     "url": "https://www.samphireneuro.com/about#open-roles",
-    "location": "Los Angeles / Southern California",
+    "location": "UK or US",
     "department": "",
-    "employment_type": "Full Time / Part Time",
+    "employment_type": "Full Time",
     "work_mode": "unknown"
    },
    {
-    "title": "Clinical Commercial / BD Lead",
+    "title": "Founder’s Associate, Growth & Community",
     "url": "https://www.samphireneuro.com/about#open-roles",
     "location": "United States",
     "department": "",
-    "employment_type": "Full Time / Part Time",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Medical Science Liaison (EU/UK)",
-    "url": "https://www.samphireneuro.com/about#open-roles",
-    "location": "United Kingdom",
-    "department": "",
-    "employment_type": "Full Time / Part Time",
-    "work_mode": "unknown"
+    "employment_type": "Full Time",
+    "work_mode": "remote"
    }
   ],
   "source_url": "https://www.samphireneuro.com/about#open-roles"
@@ -4232,8 +4123,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "5885db4a444d486e",
-  "checked_at": "2026-12-03T04:48:03+00:00",
+  "hash": "1f60c0acc0e8a82f",
+  "checked_at": "2026-12-04T05:51:07+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -4278,8 +4169,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "b41958533a2289ee",
-  "checked_at": "2026-12-03T04:48:07+00:00",
+  "hash": "bc8aad1888329774",
+  "checked_at": "2026-12-04T05:51:10+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4595,8 +4486,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "4f00c17c79885e6d",
-  "checked_at": "2026-12-03T04:48:11+00:00",
+  "hash": "8ffeae7ba0d25056",
+  "checked_at": "2026-12-04T05:51:10+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://careers.hanger.com/us/en"
@@ -4650,11 +4541,10 @@
   "source_url": "https://www.cogweartech.com/careers-1"
  },
  "control-bionics": {
-  "hash": "47966736aeb0a475",
-  "checked_at": "2026-12-03T04:48:10+00:00",
-  "page_kind": "no_open_roles",
-  "jobs": [],
-  "source_url": "https://controlbionics.com/careers/"
+  "hash": "a775c37ca33ffc59",
+  "checked_at": "2026-12-04T05:51:07+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "cortical-labs": {
   "hash": "8831614d33f45ebd",
@@ -4963,36 +4853,10 @@
   "source_url": "https://www.nubrain.com/"
  },
  "openbci": {
-  "hash": "49427cd7494477bb",
-  "checked_at": "2026-11-29T14:03:50+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Hardware Engineering Technician (part-time)",
-    "url": "https://openbci.com/careers/",
-    "location": "Brooklyn, NY - USA",
-    "department": "Hardware",
-    "employment_type": "part-time",
-    "work_mode": "onsite"
-   },
-   {
-    "title": "Senior Electrical Engineer",
-    "url": "https://openbci.com/careers/",
-    "location": "Brooklyn, NY - USA",
-    "department": "Hardware",
-    "employment_type": "",
-    "work_mode": "onsite"
-   },
-   {
-    "title": "Senior Embedded Systems Engineer",
-    "url": "https://openbci.com/careers/",
-    "location": "Brooklyn, NY - USA",
-    "department": "Firmware",
-    "employment_type": "",
-    "work_mode": "onsite"
-   }
-  ],
-  "source_url": "https://openbci.com/careers/"
+  "hash": "a775c37ca33ffc59",
+  "checked_at": "2026-12-04T05:51:07+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "oymotion-technology": {
   "hash": "b18e1bf884de7eee",
@@ -5029,8 +4893,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "4afbe879578343d5",
-  "checked_at": "2026-12-01T23:40:52+00:00",
+  "hash": "942cf45bb5bb2064",
+  "checked_at": "2026-12-04T05:51:10+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
