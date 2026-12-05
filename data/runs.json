@@ -1314,5 +1314,73 @@
    },
    "equivalent_api_cost_usd": 0.0105
   }
+ },
+ {
+  "at": "2026-12-05T14:06:35+00:00",
+  "kind": "careers_llm",
+  "read": 34,
+  "unchanged": 130,
+  "errors": 6,
+  "switched_to_ats": 0,
+  "roles": 264,
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 33,
+   "refusals": 0,
+   "tokens": {
+    "input": 66,
+    "output": 37771,
+    "cache_read": 31030,
+    "cache_write": 124344
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0347
+  }
+ },
+ {
+  "at": "2026-12-05T14:09:45+00:00",
+  "kind": "careers",
+  "baseline": false,
+  "companies_checked": 213,
+  "companies_ok": 212,
+  "errors": {
+   "altoida": "RuntimeError: lever: HTTP 404"
+  },
+  "jobs_open": 943,
+  "jobs_new": 31,
+  "jobs_closed": 18
+ },
+ {
+  "at": "2026-12-05T14:09:47+00:00",
+  "kind": "requirements",
+  "extracted": 28,
+  "no_text": 3,
+  "errors": 0,
+  "mode": "direct",
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 28,
+   "refusals": 0,
+   "tokens": {
+    "input": 56,
+    "output": 21527,
+    "cache_read": 32904,
+    "cache_write": 128544
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0272
+  }
  }
 ]
