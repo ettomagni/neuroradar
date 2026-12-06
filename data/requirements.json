@@ -7392,36 +7392,6 @@
   "extracted_at": "2026-11-19T14:21:05+00:00",
   "model": "claude-haiku-5-5"
  },
- "nudge:ashby:54fbd79c-ff00-48fc-9346-133ba980e6f1": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "onsite",
-  "degree_required": "unknown",
-  "degree_fields": [
-   "Computer Science",
-   "similar engineering discipline"
-  ],
-  "min_years_experience": -1,
-  "required_skills": [
-   "Full-stack web development",
-   "Python",
-   "TypeScript",
-   "Kubernetes",
-   "AWS",
-   "Terraform",
-   "Site reliability engineering",
-   "Infrastructure engineering",
-   "Software design and deployment"
-  ],
-  "preferred_skills": [],
-  "domain": "software_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Build and ship full-stack software end to end, from database migrations to front-end features, including internal tools for engineers and neuroscientists, data pipelines, and deployment infrastructure.",
-  "text_hash": "2aa488f1368b",
-  "extracted_at": "2026-11-19T14:21:08+00:00",
-  "model": "claude-haiku-5-5"
- },
  "nudge:ashby:a3567b38-87c2-4861-9ab3-28ef95c6d277": {
   "seniority": "unknown",
   "employment_type": "unknown",
@@ -15002,31 +14972,6 @@
   "salary": "",
   "summary": "Develop state-of-the-art deep learning models for decoding human brain activity from large-scale neural data (EEG).",
   "text_hash": "d9bbfd36bd87",
-  "extracted_at": "2026-11-20T14:00:46+00:00",
-  "model": "claude-haiku-5-5"
- },
- "hemispheric:greenhouse:4998306101": {
-  "seniority": "lead",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [
-   "Clinical recruitment",
-   "Participant recruitment",
-   "Clinical operations",
-   "Relationship building",
-   "Communication",
-   "Execution",
-   "Recruitment goal attainment"
-  ],
-  "preferred_skills": [],
-  "domain": "clinical",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Build and lead participant recruitment for mental health clinical research, owning the recruitment strategy and participant journey from lead generation through enrollment while scaling a new function from the ground up.",
-  "text_hash": "dd487e895522",
   "extracted_at": "2026-11-20T14:00:46+00:00",
   "model": "claude-haiku-5-5"
  },
@@ -22935,23 +22880,6 @@
   "extracted_at": "2026-12-05T14:10:16+00:00",
   "model": "claude-haiku-5-5"
  },
- "empatica:page:0733a06baf40": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "sales_marketing",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "The posting is only a website page with the title \"Sales Manager Neurology\" in Boston and no duties or requirements; the title suggests sales leadership for Empatica's neurology products, but this is not stated in the posting.",
-  "text_hash": "8f986d821974",
-  "extracted_at": "2026-12-05T14:10:20+00:00",
-  "model": "claude-haiku-5-5"
- },
  "coherence-neuro:page:e354d38f1a8a": {
   "seniority": "unknown",
   "employment_type": "full-time",
@@ -23044,6 +22972,52 @@
   "summary": "Leads data management for Alto Neuroscience's psychiatry biomarker and diagnostics work, based in Mountain View, CA; the posting provides no duties or requirements beyond the title and location.",
   "text_hash": "f8a1becc00de",
   "extracted_at": "2026-12-05T14:10:24+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "empatica:page:1c3adc4240c6": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "hybrid",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "sales_marketing",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "The posting is a Sales Manager opening in Boston, but it contains no role description, responsibilities, or requirements; it is mostly general Empatica company content.",
+  "text_hash": "dddb17758010",
+  "extracted_at": "2026-12-06T14:19:53+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "brain-q:page:1178071786bc": {
+  "seniority": "intern",
+  "employment_type": "part-time",
+  "work_mode": "onsite",
+  "degree_required": "unknown",
+  "degree_fields": [
+   "Physiotherapy"
+  ],
+  "min_years_experience": -1,
+  "required_skills": [
+   "Physiotherapy student (3rd year or above)",
+   "Interest in neurological rehabilitation",
+   "Patience and empathy",
+   "Flexible availability",
+   "Mobility within area of residence or studies",
+   "Hebrew"
+  ],
+  "preferred_skills": [
+   "Clinical placement in neurology or rehabilitation",
+   "Driver's license and car"
+  ],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "Accompany neurological patients on home visits under licensed-physiotherapist supervision, guide them through their exercise program, and document visits for the clinical team.",
+  "text_hash": "953516485565",
+  "extracted_at": "2026-12-06T14:19:55+00:00",
   "model": "claude-haiku-5-5"
  }
 }
