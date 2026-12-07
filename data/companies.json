@@ -14934,7 +14934,7 @@
    "CortiVision",
    "Gowerlabs"
   ],
-  "careers_status": "not_found",
+  "careers_status": "custom_page",
   "llm_checked_at": "2026-11-17T15:18:17+00:00",
   "profile": {
    "hq_city": "",
@@ -14975,7 +14975,9 @@
    "updated_at": "2026-11-18T09:21:37+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "careers_url": "https://www.kernel.com/careers",
+  "ats": null
  },
  {
   "id": "myndspan",
@@ -28887,7 +28889,7 @@
    "FinalSpark",
    "MaxWell Biosystems"
   ],
-  "careers_status": "not_found",
+  "careers_status": "custom_page",
   "llm_checked_at": "2026-11-17T15:19:08+00:00",
   "profile": {
    "hq_city": "",
@@ -28923,7 +28925,9 @@
    "updated_at": "2026-11-18T09:34:20+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "careers_url": "https://www.flourish.ai/careers",
+  "ats": null
  },
  {
   "id": "frontier-computing",

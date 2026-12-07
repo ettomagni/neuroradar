@@ -7,8 +7,8 @@
   "source_url": "https://abilityneuro.com/careers/"
  },
  "blackrock-neurotech": {
-  "hash": "dcef826297ab78f4",
-  "checked_at": "2026-12-04T05:50:51+00:00",
+  "hash": "32d988cc73b33736",
+  "checked_at": "2026-12-07T16:51:11+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -60,6 +60,14 @@
     "work_mode": "unknown"
    },
    {
+    "title": "Senior Electrode R&D Engineer",
+    "url": "https://blackrockneurotech.com/careers/",
+    "location": "Salt Lake City, UT",
+    "department": "BCI Neuralace",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
     "title": "VP Quality Assurance, Regulatory and Clinical Affairs",
     "url": "https://blackrockneurotech.com/careers/",
     "location": "Salt Lake City, UT",
@@ -78,8 +86,8 @@
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "3f711a10bac5b10a",
-  "checked_at": "2026-12-06T14:19:26+00:00",
+  "hash": "38c69f6886a18f6c",
+  "checked_at": "2026-12-07T16:51:07+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -486,8 +494,8 @@
   "jobs": []
  },
  "synchron": {
-  "hash": "0f5baafebc9aed66",
-  "checked_at": "2026-12-06T14:19:31+00:00",
+  "hash": "e7c7b01d01dfdd13",
+  "checked_at": "2026-12-07T16:51:12+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -650,11 +658,11 @@
   "source_url": "https://brymapp.com/careers"
  },
  "ctrl-labs": {
-  "hash": "e8e82629f5cce189",
-  "checked_at": "2026-12-06T14:19:28+00:00",
+  "hash": "eea11c7120be2787",
+  "checked_at": "2026-12-07T16:51:09+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
-  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUAVsAqUazJ539Pg1Wrk49jg-Yg4Dva9N2AynVDWKtskdOmqZnb_MieM56eGgNpDt5-9r6YScTJmf-QDhB8I7Bw-cbN_wTLhy7RD7lmvP8aVvFULSw"
+  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUCTrZTVLUI5N8Uipjyy_2tWCzXI_7is_ijMs-MpnfYa3MuCc31bR-82iM-e3hbbqdHr0yhU2TwEthxTPofzD9pVfHMnDilPFTqqofeph7W1xd0gcQ"
  },
  "flectothink": {
   "hash": "96304c961c74a40e",
@@ -664,8 +672,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "80e8f0573fec5e05",
-  "checked_at": "2026-12-06T14:19:31+00:00",
+  "hash": "3c45b381e43cabe7",
+  "checked_at": "2026-12-07T16:51:13+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -714,7 +722,7 @@
     "location": "",
     "department": "Product & Customer",
     "employment_type": "",
-    "work_mode": "unknown"
+    "work_mode": "hybrid"
    }
   ],
   "source_url": "https://www.i-brain.tech/careers"
@@ -756,15 +764,15 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "c1f976b8427c5c17",
-  "checked_at": "2026-12-06T14:19:29+00:00",
+  "hash": "07eec48a84d4dc34",
+  "checked_at": "2026-12-07T16:51:13+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
  },
  "nextmind": {
-  "hash": "4342d0c24070d24b",
-  "checked_at": "2026-12-05T14:09:45+00:00",
+  "hash": "81b883b75d6ad943",
+  "checked_at": "2026-12-07T16:52:14+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -848,14 +856,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Cloud Software Engineer",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Zurich",
-    "department": "Engineering",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Computer Vision & Machine Learning Engineer, Photon-Efficient Event-Driven Imaging",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "London",
@@ -872,7 +872,7 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Design Engineer, Core",
+    "title": "Design Engineer, Core Snapchat",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles",
     "department": "Engineering",
@@ -1504,14 +1504,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Manager, Global Brand Experience",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Stockholm",
-    "department": "Global Brand Experience",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Application Engineer, CRM Technology, Level 4",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Los Angeles; Sunnyvale",
@@ -1656,7 +1648,7 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Global Industry Lead, Retail",
+    "title": "Global Industry Lead, Retail SPECS",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Boulder; Chandler; New York; Santa Monica; Sunnyvale",
     "department": "Partnerships",
@@ -1680,7 +1672,7 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Technical Partner Manager, Enterprise Solutions",
+    "title": "Technical Partner Manager, Enterprise Solutions SPECS",
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Sunnyvale",
     "department": "Partnerships",
@@ -1868,14 +1860,6 @@
     "url": "https://careers.snap.com/jobs?lang=en-US",
     "location": "Bellevue; Chicago; Los Angeles; New York; San Francisco; Sunnyvale",
     "department": "Product",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Lead, Strategy & Operations",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Los Angeles",
-    "department": "Program/Project Management",
     "employment_type": "Regular",
     "work_mode": "unknown"
    },
@@ -2286,14 +2270,6 @@
     "department": "Technical Program Manager",
     "employment_type": "Regular",
     "work_mode": "unknown"
-   },
-   {
-    "title": "Technical Program Manager, Monetization",
-    "url": "https://careers.snap.com/jobs?lang=en-US",
-    "location": "Bellevue; New York; Santa Monica; Sunnyvale",
-    "department": "Technical Program Manager",
-    "employment_type": "Regular",
-    "work_mode": "unknown"
    }
   ],
   "source_url": "https://careers.snap.com/jobs?lang=en-US"
@@ -2382,8 +2358,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "303c20c6f64658b0",
-  "checked_at": "2026-12-06T14:19:31+00:00",
+  "hash": "48e72cb86aa241a2",
+  "checked_at": "2026-12-07T16:51:17+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -2707,8 +2683,8 @@
   "source_url": "https://neurobell.com/careers/"
  },
  "neurocast": {
-  "hash": "2a6ee726a5e9bbdd",
-  "checked_at": "2026-12-01T23:40:19+00:00",
+  "hash": "04fc5c0cd3b10103",
+  "checked_at": "2026-12-07T16:51:16+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2892,15 +2868,15 @@
   "source_url": "https://winterlightlabs.com/careers/"
  },
  "zeto": {
-  "hash": "0d9c0eadd0c019ee",
-  "checked_at": "2026-11-18T13:48:20+00:00",
+  "hash": "2013c6f6d38c675b",
+  "checked_at": "2026-12-07T16:51:16+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://zeto-inc.com/careers/"
  },
  "brainkey": {
-  "hash": "f2e35dd2639aa3e0",
-  "checked_at": "2026-12-06T14:19:34+00:00",
+  "hash": "5e69d001deda0508",
+  "checked_at": "2026-12-07T16:51:18+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.brainkey.ai/careers"
@@ -2961,8 +2937,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "eb730e0f425fb5e5",
-  "checked_at": "2026-12-06T14:19:35+00:00",
+  "hash": "92f49e467e89fa31",
+  "checked_at": "2026-12-07T16:51:23+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -2991,8 +2967,8 @@
   "source_url": "https://www.elda-tech.com/about/careers"
  },
  "emotiv": {
-  "hash": "2dd4daafa71b85a5",
-  "checked_at": "2026-12-04T05:50:56+00:00",
+  "hash": "b7a1eb52b84999fa",
+  "checked_at": "2026-12-07T16:51:20+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3352,8 +3328,8 @@
   "source_url": "https://tiposi.com/careers"
  },
  "uneeg-medical": {
-  "hash": "ca2922b8f86f5939",
-  "checked_at": "2026-12-05T14:08:58+00:00",
+  "hash": "d614475dc29cc784",
+  "checked_at": "2026-12-07T16:51:26+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3496,8 +3472,8 @@
   "source_url": "https://www.wellumio.com/careers"
  },
  "ampa-health": {
-  "hash": "d42f32751a3e359f",
-  "checked_at": "2026-11-24T15:42:07+00:00",
+  "hash": "4c19371e7f187e57",
+  "checked_at": "2026-12-07T16:51:26+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3623,8 +3599,8 @@
   "source_url": "https://bionessmedical.com/careers/"
  },
  "brainsway": {
-  "hash": "9863729214d42c9b",
-  "checked_at": "2026-12-05T14:09:01+00:00",
+  "hash": "49652fbb39471fa3",
+  "checked_at": "2026-12-07T16:51:27+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/brainsway"
@@ -3730,8 +3706,8 @@
   "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
-  "hash": "d6f18e8f0057d91d",
-  "checked_at": "2026-12-05T14:09:04+00:00",
+  "hash": "ce69ad978b07089c",
+  "checked_at": "2026-12-07T16:51:30+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
@@ -3808,8 +3784,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "9f2db50b8820a61b",
-  "checked_at": "2026-12-06T14:19:37+00:00",
+  "hash": "73d96392cc1adcc6",
+  "checked_at": "2026-12-07T16:51:30+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3824,8 +3800,8 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "509ae92e875b401c",
-  "checked_at": "2026-12-06T14:19:38+00:00",
+  "hash": "59b8a5ff68ae0c5f",
+  "checked_at": "2026-12-07T16:51:30+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
@@ -3838,8 +3814,8 @@
   "source_url": "https://www.magnetictides.com/joinus"
  },
  "mainstay-medical": {
-  "hash": "0abc44b53cf78fd5",
-  "checked_at": "2026-11-25T15:27:01+00:00",
+  "hash": "bdf8d2b6a64f1802",
+  "checked_at": "2026-12-07T16:51:32+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://mainstaymedical.com/careers/"
@@ -4140,8 +4116,8 @@
   "source_url": "https://www.nyxoah.com/careers"
  },
  "onward-medical": {
-  "hash": "c969b36a10535e5d",
-  "checked_at": "2026-11-26T14:55:58+00:00",
+  "hash": "b56e265cfc9ef366",
+  "checked_at": "2026-12-07T16:51:34+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://onwardmedical.careers.hibob.com/"
@@ -4296,8 +4272,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "5885db4a444d486e",
-  "checked_at": "2026-12-06T14:19:38+00:00",
+  "hash": "76e19c8e4abf7a20",
+  "checked_at": "2026-12-07T16:51:33+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -4342,8 +4318,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "bcbadbc4ef45c94e",
-  "checked_at": "2026-12-06T14:19:41+00:00",
+  "hash": "ecf452016f6e2f2e",
+  "checked_at": "2026-12-07T16:51:38+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4667,8 +4643,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "1f0709adaf6c0626",
-  "checked_at": "2026-12-06T14:19:43+00:00",
+  "hash": "86f7d0ac25112bb5",
+  "checked_at": "2026-12-07T16:51:37+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://careers.hanger.com/us/en"
@@ -5073,8 +5049,8 @@
   "jobs": []
  },
  "pieeg": {
-  "hash": "4a784e843aa956ca",
-  "checked_at": "2026-12-03T04:48:12+00:00",
+  "hash": "2c08bab4f12dfd35",
+  "checked_at": "2026-12-07T16:51:37+00:00",
   "page_kind": "general_application_only",
   "jobs": [],
   "source_url": "https://www.pieeg.com/job"
@@ -5101,16 +5077,16 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "85e55b85d53151a7",
-  "checked_at": "2026-12-05T14:09:13+00:00",
+  "hash": "bcd12e9109951e45",
+  "checked_at": "2026-12-07T16:51:39+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
  },
  "wearable-devices": {
-  "hash": "919bf1024e8e5010",
-  "checked_at": "2026-12-03T04:48:14+00:00",
-  "page_kind": "no_open_roles",
+  "hash": "6e2bd9aaf55a18de",
+  "checked_at": "2026-12-07T16:51:41+00:00",
+  "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.wearabledevices.co.il/about/careers"
  },
@@ -5191,5 +5167,59 @@
    }
   ],
   "source_url": "https://www.linkedin.com/company/fareon"
+ },
+ "kernel": {
+  "hash": "3c5dc4b8e0cd74d6",
+  "checked_at": "2026-12-07T16:51:22+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Senior AI Research Scientist",
+    "url": "https://www.kernel.com/careers",
+    "location": "Culver City, CA or remote",
+    "department": "",
+    "employment_type": "Full-time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "AI Research Scientist",
+    "url": "https://www.kernel.com/careers",
+    "location": "Culver City, CA or remote",
+    "department": "",
+    "employment_type": "Full-time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Neurotech Operator",
+    "url": "https://www.kernel.com/careers",
+    "location": "Culver City, CA",
+    "department": "",
+    "employment_type": "Part-time",
+    "work_mode": "onsite"
+   },
+   {
+    "title": "Director of Finance",
+    "url": "https://www.kernel.com/careers",
+    "location": "Culver City, CA",
+    "department": "",
+    "employment_type": "Full-time",
+    "work_mode": "onsite"
+   },
+   {
+    "title": "Production Planning & Purchasing Coordinator",
+    "url": "https://www.kernel.com/careers",
+    "location": "Culver City, CA",
+    "department": "",
+    "employment_type": "Full-time",
+    "work_mode": "onsite"
+   }
+  ],
+  "source_url": "https://www.kernel.com/careers"
+ },
+ "flourish": {
+  "hash": "4fc525bfe397454a",
+  "checked_at": "2026-12-07T16:51:34+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  }
 }

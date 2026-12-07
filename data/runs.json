@@ -1450,5 +1450,100 @@
    },
    "equivalent_api_cost_usd": 0.0025
   }
+ },
+ {
+  "at": "2026-12-07T16:48:39+00:00",
+  "kind": "profiles",
+  "profiles": 0,
+  "no_pages": 16,
+  "errors": 0,
+  "mode": "direct",
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 0,
+   "refusals": 0,
+   "tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0
+  }
+ },
+ {
+  "at": "2026-12-07T16:48:52+00:00",
+  "kind": "careers_llm",
+  "read": 29,
+  "unchanged": 135,
+  "errors": 8,
+  "switched_to_ats": 0,
+  "roles": 243,
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 27,
+   "refusals": 0,
+   "tokens": {
+    "input": 54,
+    "output": 34226,
+    "cache_read": 24610,
+    "cache_write": 98371
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0297
+  }
+ },
+ {
+  "at": "2026-12-07T16:52:14+00:00",
+  "kind": "careers",
+  "baseline": false,
+  "companies_checked": 215,
+  "companies_ok": 214,
+  "errors": {
+   "altoida": "RuntimeError: lever: HTTP 404"
+  },
+  "jobs_open": 945,
+  "jobs_new": 6,
+  "jobs_closed": 8
+ },
+ {
+  "at": "2026-12-07T16:52:17+00:00",
+  "kind": "requirements",
+  "extracted": 11,
+  "no_text": 0,
+  "errors": 0,
+  "mode": "direct",
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 11,
+   "refusals": 0,
+   "tokens": {
+    "input": 24,
+    "output": 8871,
+    "cache_read": 12951,
+    "cache_write": 48341
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0106
+  }
  }
 ]
