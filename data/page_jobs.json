@@ -86,8 +86,8 @@
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "53474e6a5a687af3",
-  "checked_at": "2026-12-12T20:33:48+00:00",
+  "hash": "a979bb0e42b7745c",
+  "checked_at": "2026-12-13T19:50:53+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -579,8 +579,8 @@
   "jobs": []
  },
  "bia-neuroscience": {
-  "hash": "f6a5c9ae4a8a79ae",
-  "checked_at": "2026-12-03T04:47:44+00:00",
+  "hash": "a2e45664ca48aad8",
+  "checked_at": "2026-12-13T19:50:56+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://getbia.com/careers"
@@ -625,11 +625,11 @@
   "source_url": "https://brymapp.com/careers"
  },
  "ctrl-labs": {
-  "hash": "a56d32b3be22d9c0",
-  "checked_at": "2026-12-12T20:33:50+00:00",
+  "hash": "53a87fe7ce147018",
+  "checked_at": "2026-12-13T19:50:55+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
-  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUDtHzoxGHLcX-sCmCnnh8WnQWuxowaihYxljl9WcOpJC2ctnirSIaHHTEUrlAl7458SjoMQFQvH_IFItIMZbBPbkNfyWw1Vkio5PBigNyXNiVfOug"
+  "source_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflx%2Fwarn%2F%3Fu%3Dhttps%253A%252F%252Fwww.metacareers.com%252F%26h%3DAUBvWASsmtJ0bI_Ab8h4HyYcKMO7d8zTUVikr2eFosQPdsTw4CmZ54hZHWc7taQCahGGwFF4cWCMcBgt33kCj24o3LZwXCQjxaVfVcvsLwbfi1fqpw"
  },
  "flectothink": {
   "hash": "96304c961c74a40e",
@@ -639,8 +639,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "3c45b381e43cabe7",
-  "checked_at": "2026-12-12T20:33:54+00:00",
+  "hash": "80e8f0573fec5e05",
+  "checked_at": "2026-12-13T19:50:58+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -663,7 +663,7 @@
     "title": "Unity Developer",
     "url": "https://www.i-brain.tech/careers",
     "location": "",
-    "department": "",
+    "department": "software development",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -695,8 +695,8 @@
   "source_url": "https://www.i-brain.tech/careers"
  },
  "lyeons-neurotech": {
-  "hash": "a7c71dba6d34eaca",
-  "checked_at": "2026-12-12T20:33:52+00:00",
+  "hash": "0d17c48324e9ede5",
+  "checked_at": "2026-12-13T19:50:55+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -731,8 +731,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "1839249696875ff6",
-  "checked_at": "2026-12-12T20:33:54+00:00",
+  "hash": "5b36ed5f4cfd1603",
+  "checked_at": "2026-12-13T19:50:58+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -2317,8 +2317,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "895c511408401fac",
-  "checked_at": "2026-12-12T20:33:55+00:00",
+  "hash": "ea093d6ce09882c4",
+  "checked_at": "2026-12-13T19:50:57+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -2522,8 +2522,8 @@
   "source_url": "https://careers.cambridgecognition.com/"
  },
  "cortechs-ai": {
-  "hash": "ffbe5b68fd21a285",
-  "checked_at": "2026-11-19T14:16:18+00:00",
+  "hash": "a2cfaea3e22eecdd",
+  "checked_at": "2026-12-13T19:50:58+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.cortechs.ai/careers/"
@@ -2897,8 +2897,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "92f49e467e89fa31",
-  "checked_at": "2026-12-12T20:33:57+00:00",
+  "hash": "8b7542c62568ffc0",
+  "checked_at": "2026-12-13T19:51:00+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -3035,8 +3035,8 @@
   "source_url": "https://optohive.com/careers/"
  },
  "qmenta": {
-  "hash": "56896953e795634b",
-  "checked_at": "2026-12-05T14:08:57+00:00",
+  "hash": "69d0e3ed4ac9badc",
+  "checked_at": "2026-12-13T19:51:00+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3272,8 +3272,8 @@
   "source_url": "https://tiposi.com/careers"
  },
  "uneeg-medical": {
-  "hash": "d614475dc29cc784",
-  "checked_at": "2026-12-12T20:33:58+00:00",
+  "hash": "ca2922b8f86f5939",
+  "checked_at": "2026-12-13T19:51:00+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3549,8 +3549,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "791664f04acf54a1",
-  "checked_at": "2026-12-12T20:33:59+00:00",
+  "hash": "fa5dbf7b1e80d230",
+  "checked_at": "2026-12-13T19:51:00+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -3642,8 +3642,8 @@
   "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
-  "hash": "ce69ad978b07089c",
-  "checked_at": "2026-12-12T20:33:59+00:00",
+  "hash": "d6f18e8f0057d91d",
+  "checked_at": "2026-12-13T19:51:03+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
@@ -3720,8 +3720,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "c42cf1bf2c5475d0",
-  "checked_at": "2026-12-12T20:34:01+00:00",
+  "hash": "afe94b542d937e64",
+  "checked_at": "2026-12-13T19:51:03+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4169,8 +4169,8 @@
   "source_url": "https://www.salviabioelectronics.com/jobs"
  },
  "samphire-neuroscience": {
-  "hash": "cb0213a174f0acc2",
-  "checked_at": "2026-12-11T21:52:14+00:00",
+  "hash": "a65743bbee843e25",
+  "checked_at": "2026-12-13T19:51:04+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4182,7 +4182,7 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Founder's Associate, Growth & Community",
+    "title": "Founder’s Associate, Growth & Community",
     "url": "https://www.samphireneuro.com/about#open-roles",
     "location": "United States",
     "department": "",
@@ -4200,8 +4200,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "dd11032f26cef21f",
-  "checked_at": "2026-12-12T20:34:01+00:00",
+  "hash": "6d2ea0ad996e25f7",
+  "checked_at": "2026-12-13T19:51:05+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -4246,8 +4246,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "d00b992288d0a9a0",
-  "checked_at": "2026-12-12T20:34:06+00:00",
+  "hash": "d0362e6f7e899e12",
+  "checked_at": "2026-12-13T19:51:09+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -4334,7 +4334,7 @@
     "title": "Technical Writer (Contract)",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Manufacturing Engineering and Operations",
+    "department": "",
     "employment_type": "Contract",
     "work_mode": "unknown"
    },
@@ -4587,31 +4587,31 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "65050682e482e759",
-  "checked_at": "2026-12-12T20:34:06+00:00",
+  "hash": "cb8aace4c4030535",
+  "checked_at": "2026-12-13T19:51:07+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
-    "title": "HFN: Manufacturing Engineer II",
+    "title": "Clinical Aide",
     "url": "https://careers.hanger.com/us/en",
-    "location": "Phoenix, Arizona",
-    "department": "More Key Contributors",
+    "location": "Albuquerque, New Mexico",
+    "department": "Clinicians | Clinical Extenders",
     "employment_type": "",
     "work_mode": "unknown"
    },
    {
-    "title": "Senior Account Executive (Healthcare) - Boston",
+    "title": "Clinical Assistant",
     "url": "https://careers.hanger.com/us/en",
-    "location": "Boston, Massachusetts",
-    "department": "Sales | Marketing | Communications",
+    "location": "Houston, Texas",
+    "department": "Clinicians | Clinical Extenders",
     "employment_type": "",
     "work_mode": "unknown"
    },
    {
-    "title": "Senior Account Executive (Healthcare) - Greater Philly and Lehigh Valley",
+    "title": "Clinical Assistant / Certified Orthotic Fitter",
     "url": "https://careers.hanger.com/us/en",
-    "location": "",
-    "department": "Sales | Marketing | Communications",
+    "location": "White Plains, New York",
+    "department": "Clinicians | Clinical Extenders",
     "employment_type": "",
     "work_mode": "unknown"
    }
@@ -5034,8 +5034,8 @@
   "jobs": []
  },
  "pieeg": {
-  "hash": "2f52a64c1d260351",
-  "checked_at": "2026-12-11T21:52:20+00:00",
+  "hash": "4e04caa6067557ff",
+  "checked_at": "2026-12-13T19:51:07+00:00",
   "page_kind": "general_application_only",
   "jobs": [],
   "source_url": "https://www.pieeg.com/job"
@@ -5062,8 +5062,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "f4bdf96fc73c13dd",
-  "checked_at": "2026-12-12T20:34:06+00:00",
+  "hash": "de2d3807cabc0126",
+  "checked_at": "2026-12-13T19:51:07+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
@@ -5122,17 +5122,17 @@
   "jobs": []
  },
  "fareon": {
-  "hash": "3695dd605572ef93",
-  "checked_at": "2026-12-08T16:29:03+00:00",
+  "hash": "36d4df79c4858680",
+  "checked_at": "2026-12-13T19:51:05+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
-    "title": "Systems Engineer, Medical Devices",
+    "title": "VP Clinical Research",
     "url": "https://www.linkedin.com/company/fareon",
-    "location": "San Francisco, CA",
+    "location": "San Francisco",
     "department": "",
     "employment_type": "",
-    "work_mode": "onsite"
+    "work_mode": "unknown"
    },
    {
     "title": "Technical Program Manager",
@@ -5143,7 +5143,7 @@
     "work_mode": "onsite"
    },
    {
-    "title": "Senior Technical Program Manager",
+    "title": "Systems Engineer, Medical Devices",
     "url": "https://www.linkedin.com/company/fareon",
     "location": "San Francisco, CA",
     "department": "",

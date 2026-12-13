@@ -19629,25 +19629,6 @@
   "extracted_at": "2026-12-01T23:42:02+00:00",
   "model": "claude-haiku-5-5"
  },
- "fareon:page:c42656698ac3": {
-  "seniority": "senior",
-  "employment_type": "unknown",
-  "work_mode": "onsite",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [
-   "Medical device development"
-  ],
-  "preferred_skills": [],
-  "domain": "business_operations",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Senior Technical Program Manager at a small neurotech company, working with the Chief Product Officer to run hands-on programs spanning mechanical, software, and electrical engineering, design, manufacturing, and quality for medical devices.",
-  "text_hash": "897671566932",
-  "extracted_at": "2026-12-01T23:42:02+00:00",
-  "model": "claude-haiku-5-5"
- },
  "deep-sleep-technologies:page:fc18e4ef9805": {
   "seniority": "unknown",
   "employment_type": "unknown",
@@ -22081,23 +22062,6 @@
   "extracted_at": "2026-12-11T21:53:11+00:00",
   "model": "claude-haiku-5-5"
  },
- "samphire-neuroscience:page:ded04eeb81da": {
-  "seniority": "unknown",
-  "employment_type": "full-time",
-  "work_mode": "remote",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "sales_marketing",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Support the founders in driving growth and building community for Samphire Neuroscience's brain-based neuromodulation products for women; the posting lists no specific requirements.",
-  "text_hash": "a8a069dae113",
-  "extracted_at": "2026-12-11T21:53:11+00:00",
-  "model": "claude-haiku-5-5"
- },
  "noctrix-health:greenhouse:5508334008": {
   "seniority": "junior",
   "employment_type": "full-time",
@@ -22658,10 +22622,10 @@
   "extracted_at": "2026-12-12T20:35:54+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:991b90c03b41": {
-  "seniority": "senior",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
+ "samphire-neuroscience:page:380f9a22722b": {
+  "seniority": "unknown",
+  "employment_type": "full-time",
+  "work_mode": "remote",
   "degree_required": "unknown",
   "degree_fields": [],
   "min_years_experience": -1,
@@ -22670,30 +22634,37 @@
   "domain": "sales_marketing",
   "visa_sponsorship": "not_stated",
   "salary": "\"\"",
-  "summary": "Senior Account Executive role in the Greater Philadelphia and Lehigh Valley region for healthcare sales; the posting itself contains only Hanger corporate careers-page text and no role-specific duties or requirements.",
-  "text_hash": "85ee9b61aa2b",
-  "extracted_at": "2026-12-12T20:35:56+00:00",
+  "summary": "Growth and community support role at Samphire Neuroscience, a full-time remote position open in the United States; the posting lists no duties, requirements, or pay details beyond the title.",
+  "text_hash": "a8a069dae113",
+  "extracted_at": "2026-12-13T19:51:17+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:be0e6447ffba": {
-  "seniority": "senior",
+ "fareon:page:5abb436b5760": {
+  "seniority": "executive",
   "employment_type": "unknown",
   "work_mode": "unknown",
   "degree_required": "unknown",
   "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
+  "min_years_experience": 10,
+  "required_skills": [
+   "Clinical development",
+   "Clinical strategy",
+   "Regulatory submission experience (device or therapeutic studies)",
+   "CRO oversight",
+   "Pivotal trial execution",
+   "Evidence generation for regulatory approval and reimbursement"
+  ],
   "preferred_skills": [],
-  "domain": "sales_marketing",
+  "domain": "clinical",
   "visa_sponsorship": "not_stated",
   "salary": "",
-  "summary": "Senior Account Executive (Healthcare) role in Boston, MA per the title, but the pasted posting is a generic Hanger, Inc. careers-site page with no role-specific duties or requirements, so the job's responsibilities are not stated.",
-  "text_hash": "0a8873ab6d5c",
-  "extracted_at": "2026-12-12T20:35:56+00:00",
+  "summary": "Serve as Fareon's clinical lead, reporting to the CEO, to set clinical strategy across the RECLAIM pivotal trial and earlier-stage studies, oversee CRO partners, and build evidence for regulatory approval and reimbursement.",
+  "text_hash": "57bb55f33252",
+  "extracted_at": "2026-12-13T19:51:17+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:8cf6ebe3cc61": {
-  "seniority": "mid",
+ "coapt:page:48524277631b": {
+  "seniority": "unknown",
   "employment_type": "unknown",
   "work_mode": "unknown",
   "degree_required": "unknown",
@@ -22701,12 +22672,46 @@
   "min_years_experience": -1,
   "required_skills": [],
   "preferred_skills": [],
-  "domain": "manufacturing_operations",
+  "domain": "clinical",
   "visa_sponsorship": "not_stated",
   "salary": "\"\"",
-  "summary": "Manufacturing Engineer II role in Phoenix, Arizona, for Coapt (EMG and tools) within Hanger's Hanger Fabrication Network; the posting contains only generic Hanger careers boilerplate and no role-specific duties or requirements.",
-  "text_hash": "a5875258759c",
-  "extracted_at": "2026-12-12T20:36:00+00:00",
+  "summary": "The posting provided is Hanger, Inc.'s generic careers-site page and does not contain the requirements for the Clinical Assistant / Certified Orthotic Fitter role (White Plains, NY, listed under Coapt); the title suggests supporting orthotic fitting in a clinical setting, but the actual duties and qualifications are not stated.",
+  "text_hash": "c3649bbc5a9d",
+  "extracted_at": "2026-12-13T19:51:17+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:fa2bcf32de7f": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "The posting does not describe the Clinical Assistant role's duties; it is generic Hanger, Inc. careers-site content (Houston location and Coapt named in the header only), so the role's responsibilities cannot be determined from this text.",
+  "text_hash": "5a5fe4128072",
+  "extracted_at": "2026-12-13T19:51:17+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:2fdca272abc6": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "The posting does not describe the Clinical Aide duties; it is a generic Hanger, Inc. careers page for a Coapt (EMG tools) Clinical Aide role in Albuquerque, New Mexico, with no requirements listed.",
+  "text_hash": "dffce00d1691",
+  "extracted_at": "2026-12-13T19:51:21+00:00",
   "model": "claude-haiku-5-5"
  }
 }
