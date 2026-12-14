@@ -199,10 +199,6 @@
   "status": "no_text",
   "extracted_at": "2026-11-18T13:50:37+00:00"
  },
- "arbor-neurotech:lever:27eb6f06-826e-4d36-8099-4b590c6807a4": {
-  "status": "no_text",
-  "extracted_at": "2026-11-18T13:50:37+00:00"
- },
  "arbor-neurotech:lever:42d50bb1-6bf8-40fd-9e3b-e99f2c7d3cb3": {
   "status": "no_text",
   "extracted_at": "2026-11-18T13:50:37+00:00"
@@ -1283,23 +1279,6 @@
   "extracted_at": "2026-11-18T13:52:08+00:00",
   "model": "claude-haiku-5-5"
  },
- "paradromics:page:28edc6ec7e8e": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "manufacturing_operations",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Coordinate manufacturing activities for Paradromics' brain-computer interface products in Austin, TX (the posting lists only the title and location; no duties or requirements are given).",
-  "text_hash": "62b2c0df535a",
-  "extracted_at": "2026-11-18T13:52:08+00:00",
-  "model": "claude-haiku-5-5"
- },
  "paradromics:page:91fccd85c171": {
   "seniority": "unknown",
   "employment_type": "unknown",
@@ -1780,23 +1759,6 @@
   "summary": "Quality Engineer (Level 4) on Snap's Engineering team in Los Angeles, supporting quality for NextMind's EEG neurotechnology products; the posting itself lists only the title, team, type and location, with no duties or requirements.",
   "text_hash": "10f68ab1e358",
   "extracted_at": "2026-11-18T13:54:00+00:00",
-  "model": "claude-haiku-5-5"
- },
- "nextmind:page:82190b467336": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "regulatory_quality",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Quality Engineer role in Vienna on the SPECS team (listed as Regular); the posting is only a careers-directory listing with no responsibilities or requirements, so the day-to-day work is not described.",
-  "text_hash": "10f68ab1e358",
-  "extracted_at": "2026-11-18T13:54:01+00:00",
   "model": "claude-haiku-5-5"
  },
  "nextmind:page:27df46f1dbee": {
@@ -3919,23 +3881,6 @@
   "summary": "Full-stack Engineer role in Paris at Karavela, a neuroscience research company building brain decoding models; the posting gives no detailed duties, requirements, or work mode.",
   "text_hash": "5389b8e9ec3e",
   "extracted_at": "2026-11-19T14:18:34+00:00",
-  "model": "claude-haiku-5-5"
- },
- "karavela-ai:page:904a82933c6b": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "other",
-  "visa_sponsorship": "not_stated",
-  "salary": "€50,000 – €80,000 / year",
-  "summary": "Karavela AI, a Paris neuroscience research company building brain decoding models, is hiring a Data Acquisition Engineer; the listing gives no duties, requirements, or work mode beyond the title, location, and salary.",
-  "text_hash": "5389b8e9ec3e",
-  "extracted_at": "2026-11-19T14:18:36+00:00",
   "model": "claude-haiku-5-5"
  },
  "inbrain-neuroelectronics:personio:2890720": {
@@ -6947,40 +6892,6 @@
   "extracted_at": "2026-11-19T14:21:16+00:00",
   "model": "claude-haiku-5-5"
  },
- "nudge:ashby:2e3108e8-3155-4eb8-a41f-660c58257a5f": {
-  "seniority": "lead",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "bachelor",
-  "degree_fields": [
-   "Computer Science",
-   "similar engineering discipline"
-  ],
-  "min_years_experience": 3,
-  "required_skills": [
-   "Python",
-   "Production-level software development",
-   "Signal processing",
-   "Physics and first-principles engineering",
-   "Machine learning",
-   "Real-world sensor data"
-  ],
-  "preferred_skills": [
-   "Ultrasound imaging",
-   "Acoustic simulation",
-   "Computer vision",
-   "Real-time inference systems",
-   "Motion tracking",
-   "Technical leadership and mentoring"
-  ],
-  "domain": "ml_ai",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Lead technical direction for ML and imaging systems that combine ultrasound hardware, acoustic simulation, and real-time computer vision to image and target the brain, while staying hands-on in architecture, modeling, and deployment.",
-  "text_hash": "c7d8109f9a43",
-  "extracted_at": "2026-11-19T14:21:19+00:00",
-  "model": "claude-haiku-5-5"
- },
  "nudge:ashby:bacc2921-dfd4-43ec-b7b9-2a4278ad3670": {
   "seniority": "mid",
   "employment_type": "unknown",
@@ -8262,40 +8173,6 @@
   "summary": "Sell and educate epilepsy clinicians on the RNS System in the Chicago territory, build physician champions and referral pipelines, and support surgical cases and patient education.",
   "text_hash": "0f1ab3633af4",
   "extracted_at": "2026-11-19T14:22:08+00:00",
-  "model": "claude-haiku-5-5"
- },
- "neuropace:greenhouse:6255858004": {
-  "seniority": "junior",
-  "employment_type": "unknown",
-  "work_mode": "remote",
-  "degree_required": "bachelor",
-  "degree_fields": [
-   "Life Sciences",
-   "Business"
-  ],
-  "min_years_experience": 1,
-  "required_skills": [
-   "Medical device sales",
-   "Clinical workflow knowledge",
-   "Verbal and written communication",
-   "Presentation skills",
-   "Consultative / solution-need selling",
-   "Field-based sales travel (~80%)",
-   "Valid driver's license"
-  ],
-  "preferred_skills": [
-   "Class III implantable device experience",
-   "Neurology, neuromodulation, or surgical specialty exposure",
-   "Salesforce CRM",
-   "Caspio",
-   "Epilepsy care / physician relationship building"
-  ],
-  "domain": "sales_marketing",
-  "visa_sponsorship": "not_stated",
-  "salary": "$156K at Plan - $90K Base",
-  "summary": "Build and grow RNS System business in the Carolinas territory by developing physician champions and referral relationships with epileptologists, neurologists, and neurosurgeons, while educating clinicians and patients and supporting surgical and in-clinic cases.",
-  "text_hash": "575dc2b2d016",
-  "extracted_at": "2026-11-19T14:22:09+00:00",
   "model": "claude-haiku-5-5"
  },
  "neuropace:greenhouse:6191635004": {
@@ -14434,53 +14311,6 @@
   "extracted_at": "2026-11-20T14:01:22+00:00",
   "model": "claude-haiku-5-5"
  },
- "cognito-therapeutics:ashby:5f4bab27-729d-4ae0-8c95-e665694788a5": {
-  "seniority": "mid",
-  "employment_type": "unknown",
-  "work_mode": "hybrid",
-  "degree_required": "bachelor",
-  "degree_fields": [
-   "Electrical Engineering"
-  ],
-  "min_years_experience": 4,
-  "required_skills": [
-   "Analog circuit design",
-   "Digital circuit design",
-   "Power electronics design",
-   "EDA software (schematic capture, PCB layout)",
-   "Circuit simulation",
-   "EMC design",
-   "Lab instrumentation (oscilloscopes, spectrum/network/logic analyzers)",
-   "Verification testing and debugging",
-   "Root cause analysis",
-   "Experience in a highly regulated industry"
-  ],
-  "preferred_skills": [
-   "Battery management",
-   "Low-power design",
-   "Wearables / portable battery-operated devices",
-   "HDI and flex circuit technology",
-   "Display integration and switch design",
-   "IEC 60601-1",
-   "ISO 13485",
-   "21 CFR Part 820",
-   "Design controls and design history file",
-   "I2C",
-   "SPI",
-   "USB",
-   "UART",
-   "Audio and optics",
-   "RF design",
-   "Mentoring junior engineers or technicians"
-  ],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Design, test, debug, and release complex electro-optical wearable electronics for the Spectris AD neurotherapy platform, from component selection and prototyping through production, while coordinating with cross-functional engineering teams and leading technicians on verification work.",
-  "text_hash": "bd0e4494ed49",
-  "extracted_at": "2026-11-20T14:01:22+00:00",
-  "model": "claude-haiku-5-5"
- },
  "cognito-therapeutics:ashby:408f4f3c-fe18-4c07-b55e-8a9f4b17864c": {
   "seniority": "senior",
   "employment_type": "unknown",
@@ -15729,45 +15559,6 @@
   "salary": "\"\"",
   "summary": "Guide new patients through insurance verification, prior authorization, and reimbursement so they can obtain Cala Health's neuromodulation therapy, while coordinating with physicians and field sales.",
   "text_hash": "6570cffecd0e",
-  "extracted_at": "2026-11-20T14:02:05+00:00",
-  "model": "claude-haiku-5-5"
- },
- "cala-health:greenhouse:6176096004": {
-  "seniority": "senior",
-  "employment_type": "full-time",
-  "work_mode": "hybrid",
-  "degree_required": "bachelor",
-  "degree_fields": [
-   "Computer Science",
-   "Computer Engineering",
-   "Electrical Engineering",
-   "related field"
-  ],
-  "min_years_experience": 5,
-  "required_skills": [
-   "Embedded firmware development (C)",
-   "Python",
-   "Bare metal microcontroller firmware (ARM preferred)",
-   "ARM Cortex M0/M3/M4",
-   "BLE (debugging connection and throughput issues)",
-   "Low-power and small-footprint design",
-   "Sensor signal processing / data logging / on-device algorithms",
-   "Hardware debugging (logic analyzers, oscilloscopes, power supplies, current measurement)",
-   "AI development tools for firmware work"
-  ],
-  "preferred_skills": [
-   "ISO 13485 medical device quality system",
-   "Human clinical study device support",
-   "Desktop or mobile app prototyping for sensor data",
-   "RTOS (Zephyr, FreeRTOS, Linux)",
-   "Research prototype to released product experience",
-   "LTE or WiFi"
-  ],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "$125,000 - $175,000",
-  "summary": "Own and release firmware for Cala clinical studies, build fast prototypes to evaluate new sensing/stimulation/algorithm concepts, support study field issues, and hand off research firmware to the commercial team.",
-  "text_hash": "bb4c2a18034e",
   "extracted_at": "2026-11-20T14:02:05+00:00",
   "model": "claude-haiku-5-5"
  },
@@ -19781,69 +19572,6 @@
   "extracted_at": "2026-12-01T23:42:13+00:00",
   "model": "claude-haiku-5-5"
  },
- "beacon-biosignals:greenhouse:4529583009": {
-  "seniority": "junior",
-  "employment_type": "full-time",
-  "work_mode": "remote",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": 2,
-  "required_skills": [
-   "Clinical project management or clinical operations",
-   "Good Clinical Practice (GCP)",
-   "ICH guidelines",
-   "Clinical research regulatory requirements",
-   "Organizational and project management",
-   "Written and verbal communication in English",
-   "Attention to detail"
-  ],
-  "preferred_skills": [
-   "Additional languages",
-   "Zendesk",
-   "Asana",
-   "Analytics, statistics, or machine learning interest",
-   "Clinical trial site training"
-  ],
-  "domain": "research_science",
-  "visa_sponsorship": "not_stated",
-  "salary": "$65,000 – $85,000",
-  "summary": "Support study startup, act as primary contact for clinical research sites, train sites on Beacon's EEG devices and protocols, and monitor live-study progress and GCP/ICH compliance for at-home EEG clinical studies.",
-  "text_hash": "579d26574dbf",
-  "extracted_at": "2026-12-01T23:42:13+00:00",
-  "model": "claude-haiku-5-5"
- },
- "beacon-biosignals:greenhouse:4529590009": {
-  "seniority": "junior",
-  "employment_type": "full-time",
-  "work_mode": "remote",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": 2,
-  "required_skills": [
-   "Clinical project management or clinical operations",
-   "Good Clinical Practice (GCP)",
-   "ICH guidelines",
-   "Clinical research regulatory requirements",
-   "Project management",
-   "Written and verbal communication in English",
-   "Attention to detail"
-  ],
-  "preferred_skills": [
-   "Additional languages",
-   "Zendesk",
-   "Asana",
-   "Analytics and statistics interest",
-   "Machine learning interest",
-   "Clinical trials interest"
-  ],
-  "domain": "research_science",
-  "visa_sponsorship": "not_stated",
-  "salary": "$65,000 – $85,000",
-  "summary": "Support clinical research sites and project teams through study startup, site management, device training, and live-study monitoring for Beacon's EEG devices, ensuring GCP and regulatory compliance.",
-  "text_hash": "62574a21b21c",
-  "extracted_at": "2026-12-01T23:42:15+00:00",
-  "model": "claude-haiku-5-5"
- },
  "nudge:ashby:bb61e277-e8f3-4010-9543-ab8e05360e94": {
   "seniority": "senior",
   "employment_type": "unknown",
@@ -20122,23 +19850,6 @@
   "summary": "Drive B2B revenue growth for Bitbrain's neurotechnology products across direct customers, international distributors and strategic partners from the Zaragoza office.",
   "text_hash": "fa46171a7627",
   "extracted_at": "2026-12-03T04:49:00+00:00",
-  "model": "claude-haiku-5-5"
- },
- "samphire-neuroscience:page:96a936e93fd6": {
-  "seniority": "junior",
-  "employment_type": "full-time",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "regulatory_quality",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Supports quality systems and operations at Samphire Neuroscience, a neuromodulation medical device company; the posting gives no detailed duties or requirements beyond the title, full-time status, and UK or US location.",
-  "text_hash": "d3126be82a27",
-  "extracted_at": "2026-12-04T05:51:59+00:00",
   "model": "claude-haiku-5-5"
  },
  "nextmind:page:41230faf0ee3": {
@@ -20442,23 +20153,6 @@
   "summary": "Leads quality assurance for Synchron's San Diego endovascular BCI work; the posting gives only the title and location, with no duties or qualifications listed.",
   "text_hash": "8291eea8f1ad",
   "extracted_at": "2026-12-05T14:09:59+00:00",
-  "model": "claude-haiku-5-5"
- },
- "synchron:page:f1c882a3de10": {
-  "seniority": "lead",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Manage the microfabrication engineering function supporting Synchron's endovascular brain-computer interface hardware in San Diego; the posting gives only the title and location, with no detailed responsibilities or requirements.",
-  "text_hash": "8291eea8f1ad",
-  "extracted_at": "2026-12-05T14:10:02+00:00",
   "model": "claude-haiku-5-5"
  },
  "synchron:page:e33a637d6724": {
@@ -20870,23 +20564,6 @@
   "salary": "\"\"",
   "summary": "Lead mechanical design, prototyping, and documentation of an implantable component for a brain-computer interface system, coordinating with electronics, quality, regulatory, and external partners under ISO 13485/14971 design control.",
   "text_hash": "3a70c26ddd04",
-  "extracted_at": "2026-12-07T16:52:33+00:00",
-  "model": "claude-haiku-5-5"
- },
- "blackrock-neurotech:page:265c0e510f8b": {
-  "seniority": "senior",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Senior R&D role focused on electrode engineering for intracortical brain-computer interface devices in Salt Lake City, UT; the posting has no role description, so duties and requirements are not stated.",
-  "text_hash": "7645d19c0f12",
   "extracted_at": "2026-12-07T16:52:33+00:00",
   "model": "claude-haiku-5-5"
  },
@@ -21405,40 +21082,6 @@
   "summary": "Quality Assurance Engineer role in Paradromics' Quality and Regulatory Affairs department in Austin, TX; the posting lists only the title and no duties or requirements.",
   "text_hash": "db83eac8b66b",
   "extracted_at": "2026-12-09T18:50:06+00:00",
-  "model": "claude-haiku-5-5"
- },
- "paradromics:page:189dc2794614": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Product Development Engineer role in Paradromics' Hardware engineering department in Austin, TX for its intracortical brain-computer interface; the posting gives no duties or requirements beyond the title, location, and department.",
-  "text_hash": "db83eac8b66b",
-  "extracted_at": "2026-12-09T18:50:06+00:00",
-  "model": "claude-haiku-5-5"
- },
- "paradromics:page:a40507defedc": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Mechanical Design Engineer role on Paradromics' Hardware engineering team in Austin, TX; the posting is only a listing title with no description, so duties and requirements are not stated.",
-  "text_hash": "db83eac8b66b",
-  "extracted_at": "2026-12-09T18:50:09+00:00",
   "model": "claude-haiku-5-5"
  },
  "nextmind:page:7fbb4bf88d92": {
@@ -22012,36 +21655,6 @@
   "extracted_at": "2026-12-10T20:46:12+00:00",
   "model": "claude-haiku-5-5"
  },
- "beacon-biosignals:greenhouse:4517793009": {
-  "seniority": "junior",
-  "employment_type": "full-time",
-  "work_mode": "hybrid",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": 2,
-  "required_skills": [
-   "Cross-functional project management",
-   "Stakeholder management",
-   "Deadline and calendar management",
-   "Request intake and triage",
-   "Written communication",
-   "Project management tools",
-   "Vendor management",
-   "Meeting coordination and follow-up"
-  ],
-  "preferred_skills": [
-   "CRM tools",
-   "Life sciences or healthcare experience",
-   "Regulated industry experience"
-  ],
-  "domain": "business_operations",
-  "visa_sponsorship": "not_stated",
-  "salary": "$75,000 – $95,000",
-  "summary": "Coordinate marketing's cross-functional requests, deadlines, vendors, and stakeholder syncs so that marketing strategy and creative work ship on time at a neurotechnology company.",
-  "text_hash": "484939986475",
-  "extracted_at": "2026-12-10T20:46:12+00:00",
-  "model": "claude-haiku-5-5"
- },
  "synchron:page:fcab3b5bfb5f": {
   "seniority": "senior",
   "employment_type": "unknown",
@@ -22523,23 +22136,6 @@
   "extracted_at": "2026-12-12T20:35:52+00:00",
   "model": "claude-haiku-5-5"
  },
- "nextmind:page:808bc8a41457": {
-  "seniority": "mid",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "software_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Build and maintain Android software for Snap's Bitmoji product in Toronto; the posting is a listing only and gives no responsibilities or qualifications. \"Level 4\" is Snap's job-level code, and the title is the only seniority signal, so \"mid\" is an inference.",
-  "text_hash": "da413691a32e",
-  "extracted_at": "2026-12-12T20:35:52+00:00",
-  "model": "claude-haiku-5-5"
- },
  "nextmind:page:56d5dda3ecde": {
   "seniority": "unknown",
   "employment_type": "unknown",
@@ -22622,23 +22218,6 @@
   "extracted_at": "2026-12-12T20:35:54+00:00",
   "model": "claude-haiku-5-5"
  },
- "samphire-neuroscience:page:380f9a22722b": {
-  "seniority": "unknown",
-  "employment_type": "full-time",
-  "work_mode": "remote",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "sales_marketing",
-  "visa_sponsorship": "not_stated",
-  "salary": "\"\"",
-  "summary": "Growth and community support role at Samphire Neuroscience, a full-time remote position open in the United States; the posting lists no duties, requirements, or pay details beyond the title.",
-  "text_hash": "a8a069dae113",
-  "extracted_at": "2026-12-13T19:51:17+00:00",
-  "model": "claude-haiku-5-5"
- },
  "fareon:page:5abb436b5760": {
   "seniority": "executive",
   "employment_type": "unknown",
@@ -22663,8 +22242,8 @@
   "extracted_at": "2026-12-13T19:51:17+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:48524277631b": {
-  "seniority": "unknown",
+ "nextmind:page:095bb636a338": {
+  "seniority": "lead",
   "employment_type": "unknown",
   "work_mode": "unknown",
   "degree_required": "unknown",
@@ -22672,46 +22251,261 @@
   "min_years_experience": -1,
   "required_skills": [],
   "preferred_skills": [],
-  "domain": "clinical",
+  "domain": "software_engineering",
   "visa_sponsorship": "not_stated",
   "salary": "\"\"",
-  "summary": "The posting provided is Hanger, Inc.'s generic careers-site page and does not contain the requirements for the Clinical Assistant / Certified Orthotic Fitter role (White Plains, NY, listed under Coapt); the title suggests supporting orthotic fitting in a clinical setting, but the actual duties and qualifications are not stated.",
-  "text_hash": "c3649bbc5a9d",
-  "extracted_at": "2026-12-13T19:51:17+00:00",
+  "summary": "Staff-level (Level 6) software engineering role on the ML Infra Data team at Snap, based in Bellevue, Los Angeles, or Sunnyvale; the posting itself contains only the title, team listing, and locations, with no duties or requirements described.",
+  "text_hash": "387eede1f9b1",
+  "extracted_at": "2026-12-14T22:15:34+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:fa2bcf32de7f": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
+ "neuralink:greenhouse:7983992003": {
+  "seniority": "junior",
+  "employment_type": "full-time",
+  "work_mode": "onsite",
+  "degree_required": "none",
   "degree_fields": [],
   "min_years_experience": -1,
-  "required_skills": [],
+  "required_skills": [
+   "Equipment calibration",
+   "Preventive maintenance",
+   "Equipment troubleshooting and repair",
+   "Technical manual and schematic interpretation",
+   "Verification and validation (V&V)",
+   "cGxP",
+   "Good documentation practices",
+   "Cross-functional communication"
+  ],
+  "preferred_skills": [
+   "Biomedical equipment calibration",
+   "IQ/OQ/PQ qualification",
+   "GMP",
+   "GCP",
+   "GLP",
+   "ISO 13485",
+   "Root-cause analysis",
+   "Change control",
+   "Test protocol execution",
+   "Metrology"
+  ],
+  "domain": "regulatory_quality",
+  "visa_sponsorship": "not_stated",
+  "salary": "$26 — $44/Hr USD",
+  "summary": "Calibrate, maintain, troubleshoot, and qualify quality-program equipment and execute V&V and IQ/OQ/PQ activities across R&D, preclinical, and manufacturing under cGxP.",
+  "text_hash": "a89aab3e5bb3",
+  "extracted_at": "2026-12-14T22:15:35+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coherence-neuro:page:683f59b7b50d": {
+  "seniority": "senior",
+  "employment_type": "full-time",
+  "work_mode": "unknown",
+  "degree_required": "bachelor",
+  "degree_fields": [],
+  "min_years_experience": 4,
+  "required_skills": [
+   "Implantable neural interfaces",
+   "Flexible materials",
+   "Brain electrodes",
+   "Peripheral nerve cuffs",
+   "Electrophysiology",
+   "Hardware prototyping",
+   "Rodent in vivo studies"
+  ],
   "preferred_skills": [],
-  "domain": "clinical",
+  "domain": "hardware_engineering",
   "visa_sponsorship": "not_stated",
   "salary": "\"\"",
-  "summary": "The posting does not describe the Clinical Assistant role's duties; it is generic Hanger, Inc. careers-site content (Houston location and Coapt named in the header only), so the role's responsibilities cannot be determined from this text.",
-  "text_hash": "5a5fe4128072",
-  "extracted_at": "2026-12-13T19:51:17+00:00",
+  "summary": "Design, iterate, prototype and test research neural interfaces and hardware systems for rodent studies in close collaboration with research scientists, device engineers and the translational team.",
+  "text_hash": "d3030700cdb1",
+  "extracted_at": "2026-12-14T22:15:35+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:2fdca272abc6": {
+ "coherence-neuro:page:95f980ba0620": {
+  "seniority": "unknown",
+  "employment_type": "full-time",
+  "work_mode": "onsite",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [
+   "Circuit design",
+   "Firmware development",
+   "Mechanical design",
+   "Test fixture design",
+   "Bench hardware prototyping",
+   "Test rig development"
+  ],
+  "preferred_skills": [
+   "Test automation",
+   "Translational hardware",
+   "Preclinical study support"
+  ],
+  "domain": "hardware_engineering",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Design circuits, firmware, fixtures and mechanisms, and build bench test rigs to characterise devices and support preclinical studies in an early-stage, hands-on role.",
+  "text_hash": "d3030700cdb1",
+  "extracted_at": "2026-12-14T22:15:35+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:b2be07aa1d0a": {
   "seniority": "unknown",
   "employment_type": "unknown",
   "work_mode": "unknown",
   "degree_required": "unknown",
   "degree_fields": [],
   "min_years_experience": -1,
-  "required_skills": [],
+  "required_skills": [
+   "Certified Prosthetist/Orthotist (CPO) credential or board eligibility"
+  ],
   "preferred_skills": [],
   "domain": "clinical",
   "visa_sponsorship": "not_stated",
   "salary": "",
-  "summary": "The posting does not describe the Clinical Aide duties; it is a generic Hanger, Inc. careers page for a Coapt (EMG tools) Clinical Aide role in Albuquerque, New Mexico, with no requirements listed.",
-  "text_hash": "dffce00d1691",
-  "extracted_at": "2026-12-13T19:51:21+00:00",
+  "summary": "Provide clinical prosthetic and/or orthotic patient care in Ft. Smith, Arkansas; the posting body does not describe specific duties, and the pasted text is Hanger, Inc.'s general careers-site content rather than a role-specific description (the header's \"Coapt (EMG, tools)\" does not match the posting, which is from Hanger).",
+  "text_hash": "15dc0888ab27",
+  "extracted_at": "2026-12-14T22:15:39+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:16f33656f32d": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [
+   "Prosthetist and/or Orthotist certification (CPO, CO, CP) or board eligibility"
+  ],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "Provide orthotic and prosthetic clinical care to patients in Lawrence, Kansas, as a certified or board-eligible CPO/CO/CP clinician; the posting itself is a generic Hanger, Inc. careers page with no role-specific duties, and it does not match the Coapt (EMG tools) company named in the request.",
+  "text_hash": "89ec62d563da",
+  "extracted_at": "2026-12-14T22:15:40+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:2da9afc08f04": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [
+   "Certified Prosthetist Orthotist (CPO) credential, board eligible"
+  ],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Provide orthotic and prosthetic clinical care as a board-eligible CPO in Spring, Texas; the posting text is Hanger, Inc.'s general careers page and gives no role-specific duties, requirements, or pay, and it names Hanger rather than Coapt.",
+  "text_hash": "9c173b2abd2f",
+  "extracted_at": "2026-12-14T22:15:40+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "ceribell:greenhouse:6292039004": {
+  "seniority": "senior",
+  "employment_type": "full-time",
+  "work_mode": "onsite",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": 5,
+  "required_skills": [
+   "Medical device sales",
+   "Hospital sales cycle management",
+   "C-suite selling and contract negotiation",
+   "Clinical stakeholder discovery",
+   "Cold calling",
+   "Pipeline management",
+   "Quota attainment"
+  ],
+  "preferred_skills": [
+   "Selling disruptive technologies into hospitals",
+   "Critical Care / ED / Cath Lab / Neuro / Point of Care experience",
+   "ROI-based selling",
+   "Clinical champion development",
+   "Multi-department hospital engagement"
+  ],
+  "domain": "sales_marketing",
+  "visa_sponsorship": "not_stated",
+  "salary": "$115,000 Base, $250,000 On-Target Earnings (OTE)",
+  "summary": "Own hospital sales in the Cincinnati/Dayton/Northern KY territory by engaging ED, ICU, neurology, and administration stakeholders to close Ceribell EEG deals and meet revenue targets.",
+  "text_hash": "aa339430e037",
+  "extracted_at": "2026-12-14T22:15:40+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "beacon-biosignals:greenhouse:4552177009": {
+  "seniority": "mid",
+  "employment_type": "full-time",
+  "work_mode": "remote",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": 3,
+  "required_skills": [
+   "Direct customer-facing technical support",
+   "Software and connected-device troubleshooting",
+   "Windows environments",
+   "SQL",
+   "Technical investigation and log review",
+   "High-volume support operations",
+   "Customer-facing written and verbal communication",
+   "Escalation and documentation"
+  ],
+  "preferred_skills": [
+   "Allied-health credential (RPSGT, CPSGT, RRT, CRT, EEG/neurodiagnostic, nursing)",
+   "Sleep medicine or neurodiagnostics experience",
+   "Hospital or customer IT support experience",
+   "Medical device support",
+   "Windows Device Manager, drivers, USB/serial hardware",
+   "CRM or ticketing platforms",
+   "SaaS/cloud application support",
+   "QMS or regulated healthcare environment",
+   "EHR/EMR and healthcare integrations",
+   "APIs and networking concepts"
+  ],
+  "domain": "other",
+  "visa_sponsorship": "not_stated",
+  "salary": "$33.65 per hour base",
+  "summary": "Serve as a primary customer-facing technical support contact for clinicians, sleep labs, and customer IT teams, troubleshooting Beacon's diagnostic platform and devices, escalating issues, and keeping diagnostic studies on track.",
+  "text_hash": "7bc008ef3efc",
+  "extracted_at": "2026-12-14T22:15:42+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "ampa-health:page:9567cbe1a7ca": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "remote",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "business_operations",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Support and implement TMS neuromodulation clients as a Client Support & Implementation Manager at Ampa Health; the posting itself contains no role details beyond the title and remote location.",
+  "text_hash": "762971836d21",
+  "extracted_at": "2026-12-14T22:15:43+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "alto-neuroscience:page:7e17d5b64308": {
+  "seniority": "director",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "business_operations",
+  "visa_sponsorship": "not_stated",
+  "salary": "\"\"",
+  "summary": "Lead financial planning and analysis (FP&A) for Alto Neuroscience, a psychiatry biomarkers and diagnostics company in Mountain View, CA; the posting itself gives no duties or requirements.",
+  "text_hash": "f8a1becc00de",
+  "extracted_at": "2026-12-14T22:15:44+00:00",
   "model": "claude-haiku-5-5"
  }
 }
