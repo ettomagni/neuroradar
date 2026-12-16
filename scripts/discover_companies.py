@@ -27,6 +27,12 @@ MAP = "https://www.neurofounders.co/resources/start-up-map"
 ITEM = re.compile(r'role="listitem" class="collection-item-7 w-dyn-item">(.*?)Read more', re.S)
 
 
+# the map sometimes spells countries out; keep the short names used everywhere else
+COUNTRY_ALIASES = {"United States": "USA", "United States of America": "USA", "US": "USA",
+                   "United Kingdom": "UK", "Great Britain": "UK", "England": "UK", "Scotland": "UK",
+                   "Korea": "South Korea", "Republic of Korea": "South Korea"}
+
+
 def clean(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
@@ -51,7 +57,7 @@ def map_entries(throttle: Throttle) -> list[dict]:
             # the card's one-liner is Neurofounders' own text: describe the company by its tags instead
             out.append({"slug": slug.group(1), "name": field(block, "heading-44"),
                         "description": " · ".join(t for t in tags if t) or field(block, "heading-46"),
-                        "country": field(block, "heading-45"), "category": field(block, "heading-46")})
+                        "country": COUNTRY_ALIASES.get(field(block, "heading-45"), field(block, "heading-45")), "category": field(block, "heading-46")})
         nxt = re.search(r'<a[^>]*href="(\?[0-9a-f]+_page=\d+)"[^>]*class="[^"]*w-pagination-next', page) \
             or re.search(r'<a[^>]*class="[^"]*w-pagination-next[^"]*"[^>]*href="(\?[0-9a-f]+_page=\d+)"', page)
         url = MAP + nxt.group(1) if nxt else None
