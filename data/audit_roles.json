@@ -38,5 +38,570 @@
   ],
   "added": [],
   "fixes": {}
+ },
+ "emotiv": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "bd45aaef81e9": {
+    "url": "https://www.emotiv.com/careers/css-internal-sales-lead"
+   },
+   "0428a07743a1": {
+    "url": "https://www.emotiv.com/careers/customer-support-(english-chinese-speaking)"
+   }
+  }
+ },
+ "karavela-ai": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "d6faa8a0e232": {
+    "url": "https://jobs.karavela.ai/tec"
+   },
+   "286d5219f322": {
+    "url": "https://jobs.karavela.ai/post-training-rs"
+   },
+   "93fdf59e82d3": {
+    "url": "https://jobs.karavela.ai/clinical-applications-lead"
+   },
+   "2f34c84dbf4a": {
+    "url": "https://jobs.karavela.ai/research-scientist-engineer-intern"
+   },
+   "afb6391d4c50": {
+    "url": "https://jobs.karavela.ai/people-and-operations-manager"
+   },
+   "edb6e76b555f": {
+    "url": "https://jobs.karavela.ai/mri-technician"
+   },
+   "3c1828be55e1": {
+    "url": "https://jobs.karavela.ai/lead-developer"
+   },
+   "86c988a8c44b": {
+    "url": "https://jobs.karavela.ai/fullstack-engineer-intern"
+   },
+   "e58c2791f949": {
+    "url": "https://jobs.karavela.ai/fullstack-engineer"
+   }
+  }
+ },
+ "pathmaker-neurosystems": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [
+   "178388bd17f4"
+  ],
+  "added": [
+   {
+    "title": "R&D Manager – France",
+    "location": "Paris, France (ICM Brain and Spine Institute, Pitié-Salpêtrière Hospital)",
+    "url": "https://pmneuro.com/about-us/careers/rd-manager-france/"
+   }
+  ],
+  "fixes": {}
+ },
+ "precision-neuroscience": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "d82d9a029f62": {
+    "url": "https://careers.kula.ai/precision-neuroscience/70862-assembly-process-technician"
+   },
+   "9cfc507520f9": {
+    "url": "https://careers.kula.ai/precision-neuroscience/54852-staff-neuroscientist"
+   },
+   "3a66e412d79c": {
+    "url": "https://careers.kula.ai/precision-neuroscience/70312-director-test-engineering"
+   },
+   "1f45bf77361a": {
+    "url": "https://careers.kula.ai/precision-neuroscience/37910-senior-quality-reliability-engineer"
+   },
+   "2ec73affc088": {
+    "url": "https://careers.kula.ai/precision-neuroscience/69470-ml-intern"
+   },
+   "2c63874e8f70": {
+    "url": "https://careers.kula.ai/precision-neuroscience/54810-director-business-development"
+   },
+   "22b6c2aea186": {
+    "url": "https://careers.kula.ai/precision-neuroscience/52020-vice-president-of-brand-communications"
+   },
+   "de62e4e17955": {
+    "url": "https://careers.kula.ai/precision-neuroscience/29337-senior-mechanical-engineer"
+   },
+   "92fe7c4bdc10": {
+    "url": "https://careers.kula.ai/precision-neuroscience/60122-senior-director-mechanical-engineering-and-surgical"
+   },
+   "9a706dea840d": {
+    "url": "https://careers.kula.ai/precision-neuroscience/64326-firmware-engineer-intern"
+   }
+  }
+ },
+ "qmenta": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [
+   "58148df09155",
+   "05a4d961c4f0"
+  ],
+  "added": [],
+  "fixes": {}
+ },
+ "synchron": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "fcab3b5bfb5f": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201679924538_3"
+   },
+   "9ff3ebfb4e0e": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935827_51"
+   },
+   "eee215fc9171": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935827_15"
+   },
+   "e33a637d6724": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935781_2"
+   },
+   "edd08cf04523": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201674653500_1"
+   },
+   "65eae574233e": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201609769879_1"
+   },
+   "156a09a6e153": {
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201592489640_1"
+   }
+  }
+ },
+ "bitbrain": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "44fdf4be1183": {
+    "url": "https://www.bitbrain.com/neurotechnology-rrhh?ref=001"
+   }
+  }
+ },
+ "great-lakes-neurotech": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "d13ffe428c0c": {
+    "url": "https://www.glneurotech.com/about/careers/#test"
+   },
+   "ec5c70e1dcae": {
+    "url": "https://www.glneurotech.com/about/careers/#bme"
+   },
+   "6c654a33b3d1": {
+    "url": "https://www.glneurotech.com/about/careers/#web"
+   },
+   "53e34df98e7b": {
+    "url": "https://www.glneurotech.com/about/careers/#ofc"
+   }
+  }
+ },
+ "kernel": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "100d3c05c913": {
+    "url": "https://www.kernel.com/careers/senior-ai-research-scientist"
+   },
+   "abeecad541ba": {
+    "url": "https://www.kernel.com/careers/production-planning-purchasing-coordinator"
+   },
+   "cc2bf4f1327d": {
+    "url": "https://www.kernel.com/careers/neurotech-operator"
+   },
+   "f4028e97fafc": {
+    "url": "https://www.kernel.com/careers/director-of-finance"
+   },
+   "85af059efb3a": {
+    "url": "https://www.kernel.com/careers/ai-research-scientist"
+   }
+  }
+ },
+ "maxwell-biosystems": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "59a9dbda27da": {
+    "url": "https://www.mxwbio.com/open-position/process-engineer-intern"
+   },
+   "525f6bf9238f": {
+    "url": "https://www.mxwbio.com/open-position/field-application-scientist---north-america"
+   },
+   "c916a5eb349e": {
+    "url": "https://www.mxwbio.com/open-position/computational-neuroscientist-electrophysiology-data-analysis-engineer"
+   }
+  }
+ },
+ "neurocast": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "eb3dbb0051ed": {
+    "url": "https://www.neurocast.ai/jobs/ml-engineer-(medior)"
+   },
+   "10b61eec28b6": {
+    "url": "https://www.neurocast.ai/jobs/data-engineer-(medior)"
+   }
+  }
+ },
+ "precisis": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "cb1fb1b93fbf": {
+    "location": "Remote (Germany), hybrid possible",
+    "url": "https://www.karriere-precisis.de/senior-clinical-trial-manager"
+   },
+   "005b57bca2f0": {
+    "location": "Switzerland (remote)",
+    "url": "https://www.karriere-precisis.de/field-clinical-engineer"
+   },
+   "eecd49b9d29d": {
+    "location": "Heidelberg, Germany",
+    "url": "https://www.karriere-precisis.de/test-engineer"
+   },
+   "63434896353f": {
+    "location": "Heidelberg, Germany (remote possible)",
+    "url": "https://www.karriere-precisis.de/expert-clinical-evaluation"
+   },
+   "2d595e4e55e0": {
+    "location": "Heidelberg, Germany",
+    "url": "https://www.karriere-precisis.de/hr-specialist"
+   },
+   "01b67222be32": {
+    "location": "Heidelberg, Germany",
+    "url": "https://www.karriere-precisis.de/accountant"
+   }
+  }
+ },
+ "purple-gaze": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "7afb96af84e6": {
+    "location": "Remote",
+    "url": "https://purplegaze.io/careers/neuraldatascientist"
+   },
+   "ca58ddb0589c": {
+    "location": "Remote",
+    "url": "https://purplegaze.io/careers/cvresearcher"
+   },
+   "7fcfe0f27ec9": {
+    "location": "Remote",
+    "url": "https://purplegaze.io/careers/embeddedelectronicsengineer"
+   },
+   "0d9fe5308b9c": {
+    "location": "Remote",
+    "url": "https://purplegaze.io/careers/contentmarketingintern"
+   },
+   "5a860c9f21d5": {
+    "location": "Remote",
+    "url": "https://purplegaze.io/careers/embeddedsoftwareengineer"
+   }
+  }
+ },
+ "uneeg-medical": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "0d8ed0d99835": {
+    "url": "https://career.uneeg.com/jobs/8522312-cyber-security-engineer"
+   },
+   "fb2c18778f28": {
+    "url": "https://career.uneeg.com/jobs/8529863-application-it-supporter"
+   }
+  }
+ },
+ "wellumio": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [
+   "5ed6e6f80ace",
+   "83f46ac16581",
+   "87b8f5ae974d",
+   "ff8d4920bf94",
+   "6d79af5a3245",
+   "17155901a9c2",
+   "a2e7239eea34",
+   "4d7f59bfff61",
+   "3ebc4e176369",
+   "1ae722bba181",
+   "9d7476af2e15",
+   "b88aef585b03"
+  ],
+  "added": [],
+  "fixes": {
+   "35709ac4b909": {
+    "url": "https://www.wellumio.com/blank-6-1-1-1"
+   },
+   "a2baa0bc9076": {
+    "url": "https://www.wellumio.com/blank-6-1-2"
+   }
+  }
+ },
+ "ampa-health": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "1f612d558c30": {
+    "url": "https://builtin.com/job/electrical-systems-engineer/13434436"
+   },
+   "15838b6c6756": {
+    "url": "https://builtin.com/job/backend-engineer-apis-data-systems/7581560"
+   },
+   "3398bb9120e3": {
+    "url": "https://builtin.com/job/qa-automation-engineer/7581562"
+   },
+   "9567cbe1a7ca": {
+    "url": "https://builtin.com/job/client-support-implementation-manager/13330675"
+   },
+   "bc817d188e49": {
+    "url": "https://builtin.com/job/client-onboarding-events-coordinator/12153936"
+   },
+   "0063875b2009": {
+    "url": "https://builtin.com/job/fullstack-software-engineer-frontend-focused/12013524"
+   }
+  }
+ },
+ "brain-q": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "53c7061e0404": {
+    "url": "https://wkf.ms/4AnSuUq"
+   }
+  }
+ },
+ "cerca-magnetics": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [
+   "9871299d0b96"
+  ],
+  "added": [],
+  "fixes": {}
+ },
+ "coherence-neuro": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "683f59b7b50d": {
+    "url": "https://coherenceneuro.notion.site/Senior-Neural-Interface-Engineer-e9e61535438a8276954201c3eb3831f3"
+   },
+   "95f980ba0620": {
+    "url": "https://coherenceneuro.notion.site/Mechatronics-Engineer-92761535438a82d2bc0881e4a9f5b231"
+   },
+   "e354d38f1a8a": {
+    "url": "https://coherenceneuro.notion.site/Test-Development-Engineer-Electronics-d0e61535438a820eb26b81f7c91536e6"
+   },
+   "ee9919a98e6b": {
+    "url": "https://coherenceneuro.notion.site/Senior-Research-Associate-d5f61535438a82698e92016c556d63ea"
+   },
+   "f2b7b93409fd": {
+    "url": "https://coherenceneuro.notion.site/Research-Scientist-Neurophysiologist-2fe61535438a825bb18081ab3a3b10f4"
+   },
+   "9e4a486b5999": {
+    "url": "https://coherenceneuro.notion.site/Research-Scientist-Cancer-Biologist-88561535438a83d88ae281c8ee00c357"
+   },
+   "55ca4e74324d": {
+    "url": "https://coherenceneuro.notion.site/Head-of-Frontier-Research-21961535438a82138f5001e2a8a40bb3"
+   },
+   "aa235587173b": {
+    "url": "https://coherenceneuro.notion.site/surgical-development-and-human-factors-lead-"
+   },
+   "f851e19fd7dc": {
+    "url": "https://coherenceneuro.notion.site/Senior-Design-Assurance-Engineer-23f61535438a836994ab815de753e866"
+   },
+   "7da6997d7d44": {
+    "url": "https://coherenceneuro.notion.site/Principal-Electrical-Engineer-Implant-Electronics-3e761535438a8265886c0160e00bbc37"
+   }
+  }
+ },
+ "lyeons-neurotech": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "da183b040a7b": {
+    "location": "Cambridge, UK / Hybrid",
+    "url": "https://lyeons.com/role/clinical-research-evidence-associate/"
+   }
+  }
+ },
+ "mobia-medical": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "d448a9606276": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/27a4df7a-d031-4797-9165-97c8a9dd079b"
+   },
+   "31a3a3bd0601": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/ef54c64a-5b91-4713-8513-47e0bba70750"
+   },
+   "c255df83978a": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/3db13cd8-fabe-403b-afbd-bc6a974765e9"
+   },
+   "a8ef13e6c16e": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/9271528c-a76f-4fb7-8877-5f28c4ee7dc5"
+   },
+   "711e2a55828f": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/ff360fd4-9b29-4d05-b382-c3dde0da585d"
+   },
+   "0f2b4d4399e3": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/912dbf38-bda3-4169-8c22-fd50f3542648"
+   },
+   "145d6a9c1821": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/c792f1da-ec0f-40c7-82e1-49205e2e30c0"
+   },
+   "3466a6bb7429": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/70ff1e9d-673b-4adc-b4a5-a66ea672254d"
+   },
+   "389b39222a1f": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/fdd929c0-34b7-4d12-927c-277a1575b02d"
+   },
+   "193ad46970c0": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/dbc89eeb-ce14-4647-8dc1-5771724e84b3"
+   },
+   "dcddb74f7aea": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/69a24f34-0f9c-46a2-afca-9dd3c7d08a21"
+   },
+   "c9869ad2eb89": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/56eee479-c9d7-4706-8a9f-29641e2eba8b"
+   },
+   "f9cc0a4a3f20": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/9ebfbe2b-1b62-4841-b2ec-574785a1fc09"
+   },
+   "78b45040f8bb": {
+    "url": "https://ats.rippling.com/mobiamedical/jobs/ca5920f6-daae-4313-8858-fcda1f60fc55"
+   }
+  }
+ },
+ "subtle-medical": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "a4293e964169": {
+    "url": "https://subtlemedical.com/careers/senior-platform-engineer"
+   },
+   "a792433166d7": {
+    "url": "https://subtlemedical.com/careers/machine-learning-software-engineer"
+   }
+  }
+ },
+ "x-trodes": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "5f21d6bccba7": {
+    "url": "https://xtrodes.applytojob.com/apply/8a34iHhU2d/Clinical-Application-Specialist"
+   }
+  }
+ },
+ "alto-neuroscience": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "7e17d5b64308": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/4c863ae9-a92a-4209-b495-55d42db665a1"
+   },
+   "671b0573062d": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/6b4c64d4-9755-472c-bcbe-c26bc372b455"
+   },
+   "552175cf147d": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/89346d40-a16f-45e4-95dd-9a3287faab1d"
+   },
+   "cdc908c432ac": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/bf437149-eafb-4d17-9aef-434f48b67f88"
+   },
+   "698677b22027": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/00e08d5d-e410-40ec-b22c-bc797712dde6"
+   },
+   "1062726a6f24": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/aec80759-717c-4587-808f-6dea288bb2b3"
+   },
+   "d7932ab26b40": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/7f10296d-d1ef-43c7-9828-f2a46cae21c5"
+   },
+   "9e70795538ed": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/c113957b-855d-4702-88e0-684b8a69d1f4"
+   },
+   "ae78729e3a24": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/9e08f8a7-ddbc-4ba1-aaa7-69eb4d2536d3"
+   },
+   "289ce95fd068": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/9554402f-8b0b-4690-a97f-c84592d5a5b0"
+   },
+   "2d2a52e12352": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/1eaff53d-80a4-4f80-9057-cf69c9f6b6ca"
+   },
+   "992dba4966d8": {
+    "url": "https://ats.rippling.com/alto-neuroscience-inc/jobs/94df9483-5a4e-4482-b9c4-0b841361e15d"
+   }
+  }
+ },
+ "brym": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "05a1f735fa35": {
+    "url": "https://brymapp.com/careers/thesis-student"
+   },
+   "5fcad2e60427": {
+    "url": "https://brymapp.com/careers/game-developer"
+   },
+   "fde0b393e4d1": {
+    "url": "https://brymapp.com/careers/marketing-content-intern"
+   }
+  }
+ },
+ "braincheck": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "32a5e68b945f": {
+    "url": "https://braincheckinc.applytojob.com/apply/133cOyTVF2/Practice-Manager"
+   }
+  }
+ },
+ "brainscan": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [
+   "66aac3dde789",
+   "b0222188d664",
+   "040f9ae9b0b0"
+  ],
+  "added": [],
+  "fixes": {}
+ },
+ "cerebriu": {
+  "at": "2026-12-16T10:43:42+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "57b845b96586": {
+    "location": "EMEA (regular travel; Cerebriu A/S, Copenhagen, Denmark)",
+    "url": "https://www.cerebriu.com/join-us/clinical-solutions-specialist/"
+   }
+  }
  }
 }

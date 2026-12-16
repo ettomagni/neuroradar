@@ -392,9 +392,9 @@
   "status": "active",
   "parent": null,
   "website": "https://blackrockneurotech.com/",
-  "lat": 41.9673,
-  "lng": -96.1769,
-  "location_precision": "country",
+  "lat": 40.7704,
+  "lng": -111.8948,
+  "location_precision": "city",
   "founded": "2008",
   "funding_stage": "Series B",
   "modality": "Intracortical",
@@ -414,8 +414,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Salt Lake City",
+   "hq_country": "USA",
    "ceo": "Marcus Gerhardt",
    "founders": [
     "Marcus Gerhardt",
@@ -428,7 +428,7 @@
     },
     {
      "name": "Florian Solzbacher",
-     "role": "Co-Founder & CSO (described as co-founder and Chairman)"
+     "role": "Co-Founder & CSO"
     },
     {
      "name": "Christian Angermayer",
@@ -437,6 +437,10 @@
     {
      "name": "Tim Sievers",
      "role": "Co-Chairman"
+    },
+    {
+     "name": "Thomas Thiele",
+     "role": "CFO"
     }
    ],
    "technology": "Blackrock's brain-computer interface hardware uses small electrode arrays, such as the Utah Array, that are placed in or on the brain to pick up neural signals. Software decodes those signals into intended actions, which can drive robotic arms, cursors, or communication tools. Some systems also deliver electrical stimulation back to the brain to produce sensations such as touch or artificial vision.",
@@ -477,8 +481,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:16:18+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Marcus Gerhardt": "https://blackrockneurotech.com/team/",
+    "Florian Solzbacher": "https://blackrockneurotech.com/team/",
+    "Thomas Thiele": "https://blackrockneurotech.com/team/",
+    "Christian Angermayer": "https://blackrockneurotech.com/team/",
+    "Tim Sievers": "https://blackrockneurotech.com/team/"
+   }
+  },
+  "city": "Salt Lake City",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "cahira-technologies",
@@ -1236,8 +1249,40 @@
    "hq_city": "",
    "hq_country": "",
    "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "founders": [
+    "Sam Altman",
+    "Alex Blania",
+    "Sandro Herbig",
+    "Tyson Aflalo",
+    "Sumner Norman",
+    "Mikhail Shapiro"
+   ],
+   "leadership": [
+    {
+     "name": "Sam Altman",
+     "role": "Co-founder & Board Member"
+    },
+    {
+     "name": "Alex Blania",
+     "role": "Co-founder & Board Member"
+    },
+    {
+     "name": "Sandro Herbig",
+     "role": "Co-founder & Board Member"
+    },
+    {
+     "name": "Tyson Aflalo",
+     "role": "Co-founder & Board Member"
+    },
+    {
+     "name": "Sumner Norman",
+     "role": "Co-founder & Board Member"
+    },
+    {
+     "name": "Mikhail Shapiro",
+     "role": "Co-founder"
+    }
+   ],
    "technology": "Merge Labs is developing brain-computer interfaces that connect with neurons using molecules rather than electrodes. The approach uses deep-reaching modalities such as ultrasound to transmit and receive information, so no implants go into brain tissue. The stated aim is high bandwidth and broad brain coverage that integrate with advanced AI.",
    "products": [],
    "conditions": [
@@ -1254,8 +1299,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:16:36+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Sam Altman": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "Alex Blania": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "Sandro Herbig": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "Tyson Aflalo": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "Sumner Norman": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "Mikhail Shapiro": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "morph-labs",
@@ -1467,9 +1521,9 @@
   "status": "active",
   "parent": null,
   "website": "https://neuralink.com/",
-  "lat": 45.2481,
-  "lng": -95.0407,
-  "location_precision": "country",
+  "lat": 37.5455,
+  "lng": -121.9934,
+  "location_precision": "city",
   "founded": "2016",
   "funding_stage": "Series C+",
   "modality": "Intracortical",
@@ -1494,11 +1548,22 @@
   "open_jobs_at_detection": 75,
   "ats_found_by": "probe",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "Fremont",
+   "hq_country": "USA",
+   "ceo": "Elon Musk",
+   "founders": [
+    "Elon Musk"
+   ],
+   "leadership": [
+    {
+     "name": "Elon Musk",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "David McMullen",
+     "role": "Head of Medical Affairs"
+    }
+   ],
    "technology": "The company's brain-computer interface reads neural signals from the brain and translates them into actions. In its clinical trials, participants use Neuralink devices to control computers and robotic arms with their thoughts. The company describes the goal as restoring autonomy, control, speech and vision for people with unmet medical needs.",
    "products": [
     {
@@ -1522,8 +1587,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:16:40+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Elon Musk": "https://en.wikipedia.org/wiki/Neuralink",
+    "David McMullen": "https://boardstewardship.com/fdas-david-mcmullen-joins-neuralink-as-head-of-medical-affairs/"
+   }
+  },
+  "city": "Fremont",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "neurosoft-bioelectronics",
@@ -1664,15 +1735,8 @@
    "hq_city": "Shanghai",
    "hq_country": "China",
    "ceo": "",
-   "founders": [
-    "Dr. Tiger H. Tao"
-   ],
-   "leadership": [
-    {
-     "name": "Dr. Tiger H. Tao",
-     "role": "Founder (described as a scientist)"
-    }
-   ],
+   "founders": [],
+   "leadership": [],
    "technology": "NeuroXess develops implantable flexible brain-computer interfaces that sit in or on the brain and read neural signals. Its in-house hardware chips and AI decoding algorithms translate a patient's motor and speech intent into cursor movements and synthesized Mandarin speech, with a full-link latency the company puts at under 50 ms. The company's XessOS BCI operating system then lets patients control computers, browse the web, operate smart home devices and use AI assistants by thought.",
    "products": [
     {
@@ -1709,8 +1773,10 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:16:44+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {}
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "paradromics",
@@ -1919,9 +1985,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.precisionneuro.io/",
-  "lat": 38.5342,
-  "lng": -105.7555,
-  "location_precision": "country",
+  "lat": 40.7159,
+  "lng": -74.0024,
+  "location_precision": "city",
   "founded": "2016",
   "funding_stage": "Series C+",
   "modality": "ECoG",
@@ -1937,15 +2003,64 @@
    "Kandu",
    "BRAIN.Q"
   ],
-  "careers_url": "https://www.precisionneuro.io/careers",
+  "careers_url": "https://careers.kula.ai/precision-neuroscience",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "New York",
+   "hq_country": "USA",
+   "ceo": "Michael Mager",
+   "founders": [
+    "Michael Mager",
+    "Benjamin Rapoport",
+    "Mark Hettick"
+   ],
+   "leadership": [
+    {
+     "name": "Michael Mager",
+     "role": "Co-Founder & Chief Executive Officer"
+    },
+    {
+     "name": "Benjamin Rapoport",
+     "role": "Co-Founder & Chief Science Officer"
+    },
+    {
+     "name": "Mark Hettick",
+     "role": "Co-Founder & VP of Engineering"
+    },
+    {
+     "name": "Konstantinos Alataris",
+     "role": "President"
+    },
+    {
+     "name": "Nate Pletcher",
+     "role": "Chief Technology Officer"
+    },
+    {
+     "name": "Craig Mermel",
+     "role": "Chief AI and Data Officer"
+    },
+    {
+     "name": "Mike Kaswan",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Jayme Strauss",
+     "role": "Chief Clinical Officer"
+    },
+    {
+     "name": "Joel Greengrass",
+     "role": "Chief People Officer"
+    },
+    {
+     "name": "Vanessa Tolosa",
+     "role": "Senior Vice President, R&D Operations"
+    },
+    {
+     "name": "Katherine Neuenfeldt",
+     "role": "Senior Vice President, Commercial Strategies"
+    }
+   ],
    "technology": "The company develops a brain-computer interface, a thin implant that sits on the surface of the brain and reads its electrical activity. It is described as a high-bandwidth digital connection with the brain that is designed to be removable and upgradable without damaging brain tissue. The system is used so people with paralysis can operate digital devices using only their thoughts, and the site says it will later expand to more regions of the brain.",
    "products": [
     {
@@ -1967,8 +2082,24 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:16:50+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Michael Mager": "https://www.precisionneuro.io/our-vision",
+    "Benjamin Rapoport": "https://www.precisionneuro.io/our-vision",
+    "Mark Hettick": "https://www.precisionneuro.io/our-vision",
+    "Konstantinos Alataris": "https://www.biospace.com/press-releases/precision-neuroscience-appoints-nevro-founder-konstantinos-alataris-as-president-and-katherine-neuenfeldt-as-senior-vice-president-commercial-strategies",
+    "Nate Pletcher": "https://www.precisionneuro.io/our-vision",
+    "Craig Mermel": "https://www.precisionneuro.io/our-vision",
+    "Mike Kaswan": "https://www.precisionneuro.io/our-vision",
+    "Jayme Strauss": "https://www.precisionneuro.io/our-vision",
+    "Joel Greengrass": "https://www.precisionneuro.io/our-vision",
+    "Vanessa Tolosa": "https://www.precisionneuro.io/our-vision",
+    "Katherine Neuenfeldt": "https://www.biospace.com/press-releases/precision-neuroscience-appoints-nevro-founder-konstantinos-alataris-as-president-and-katherine-neuenfeldt-as-senior-vice-president-commercial-strategies"
+   }
+  },
+  "careers_found_by": "audit",
+  "city": "New York",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "revision-implant",
@@ -2501,9 +2632,26 @@
   "profile": {
    "hq_city": "New York City",
    "hq_country": "USA",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Aryan Govil",
+   "founders": [
+    "Aryan Govil",
+    "Eric Yao",
+    "Raghav Katoch"
+   ],
+   "leadership": [
+    {
+     "name": "Aryan Govil",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Eric Yao",
+     "role": "Co-founder & CTO"
+    },
+    {
+     "name": "Raghav Katoch",
+     "role": "Co-founder"
+    }
+   ],
    "technology": "Synaptrix builds non-invasive brain-computer interfaces by combining EEG hardware, large neural datasets, and deep learning models designed for brain signals. Its software models try to reconstruct high-resolution neural activity from scalp EEG recordings, aiming to recover more information than conventional EEG captures. The company's stated goal is to close the gap between non-invasive systems and implants, with the aim of controlling devices such as a powered wheelchair from brain signals.",
    "products": [
     {
@@ -2538,8 +2686,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:17:03+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Aryan Govil": "https://entrepreneur.nyu.edu/blog/2024/07/11/meet-24-summer-launchpad-teams-synaptrix-labs/",
+    "Eric Yao": "https://entrepreneur.nyu.edu/blog/2024/07/11/meet-24-summer-launchpad-teams-synaptrix-labs/",
+    "Raghav Katoch": "https://markcubancompanies.com/companies/synaptrix-labs/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "synchron",
@@ -2551,9 +2705,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.synchron.com/",
-  "lat": 32.2655,
-  "lng": -102.9396,
-  "location_precision": "country",
+  "lat": 40.7023,
+  "lng": -74.0172,
+  "location_precision": "city",
   "founded": "2016",
   "funding_stage": "Series C+",
   "modality": "Endovascular",
@@ -2573,11 +2727,31 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "New York",
+   "hq_country": "USA",
+   "ceo": "Tom Oxley",
+   "founders": [
+    "Tom Oxley",
+    "Nick Opie"
+   ],
+   "leadership": [
+    {
+     "name": "Tom Oxley",
+     "role": "CEO & Founder"
+    },
+    {
+     "name": "Riki Banerjee",
+     "role": "Chief Technology Officer"
+    },
+    {
+     "name": "Mark Brister",
+     "role": "VP R&D"
+    },
+    {
+     "name": "Nick Opie",
+     "role": "Co-founder, Board member (former founding CTO)"
+    }
+   ],
    "technology": "Synchron builds implantable brain-computer interfaces that are delivered through blood vessels rather than open brain surgery. The device is guided through the jugular vein like a stent, so no cutting through the skull is needed. The company says this catheter-based approach is meant to let neural interfaces scale the way cardiac stents and pacemakers already do.",
    "products": [
     {
@@ -2605,8 +2779,16 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:17:03+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Tom Oxley": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-8-19-synchron-expands-executive-team-with-appointment-of-andy-rasdal-as-chief-of-staff-and-mark-brister-as-vp-r-and-d",
+    "Riki Banerjee": "https://www.biospace.com/synchron-appoints-riki-banerjee-as-chief-technology-officer",
+    "Mark Brister": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-8-19-synchron-expands-executive-team-with-appointment-of-andy-rasdal-as-chief-of-staff-and-mark-brister-as-vp-r-and-d",
+    "Nick Opie": "https://www.biospace.com/synchron-appoints-riki-banerjee-as-chief-technology-officer"
+   }
+  },
+  "city": "New York",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "zhiran-medical",
@@ -3645,8 +3827,17 @@
     "Per Utterbäack": "https://www.linkedin.com/in/per-utterb%C3%A4ck-ab022410",
     "Johan Agorelius, PhD": "https://www.linkedin.com/in/johan-agorelius-0baa171",
     "Peter Stahl": "https://www.linkedin.com/in/stahlpeter"
+   },
+   "people_sources": {
+    "Charlie Ohlén": "https://brymapp.com/company",
+    "Nils Hagberg": "https://brymapp.com/company",
+    "Tomas Ward": "https://brymapp.com/company",
+    "Per Utterbäack": "https://brymapp.com/company",
+    "Johan Agorelius, PhD": "https://brymapp.com/company",
+    "Peter Stahl": "https://brymapp.com/company"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "connectome-health",
@@ -4192,20 +4383,16 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "Dr. Konstantin Sonkin",
+   "ceo": "",
    "founders": [],
    "leadership": [
     {
-     "name": "Dr. Konstantin Sonkin",
-     "role": "CEO, PhD, MBA"
-    },
-    {
      "name": "Yoav Zamir",
-     "role": "CTO, MSc"
+     "role": "CTO"
     },
     {
      "name": "Dr. Brian Forsythe",
-     "role": "Medical Advisor, MD"
+     "role": "Medical Advisor"
     },
     {
      "name": "Sheran Yeini",
@@ -4213,11 +4400,15 @@
     },
     {
      "name": "Yoel Feldman",
-     "role": "Business Development, MBA"
+     "role": "Business Development"
     },
     {
      "name": "Dr. Ryan Alexander",
-     "role": "Sports Science Advisor, PhD"
+     "role": "Sports Science Advisor"
+    },
+    {
+     "name": "Dr. Konstantin Sonkin",
+     "role": "CEO (Founder)"
     }
    ],
    "technology": "i-BrainTech uses neurofeedback and visualization: the user plays a video game controlled by brain signals alone, with no physical movement required. The system is designed to engage the mental process behind a motor task, so athletes can rehearse skills while the platform reads their brain data. The company says its analytics use this brain data to personalize training and assess cognitive traits.",
@@ -4253,14 +4444,22 @@
    "updated_at": "2026-11-18T09:17:44+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {
-    "Dr. Konstantin Sonkin": "https://www.linkedin.com/in/konstantin-sonkin",
     "Yoav Zamir": "https://www.linkedin.com/in/yoavzamir",
     "Dr. Brian Forsythe": "https://www.linkedin.com/in/brianforsythemd",
     "Sheran Yeini": "https://www.linkedin.com/in/sheran-yeini-652a5019a",
     "Yoel Feldman": "https://www.linkedin.com/in/yoel-feldman-entrepreneur-founder-and-business-development-39420b15",
     "Dr. Ryan Alexander": "https://www.linkedin.com/in/ryan-alexander-5a353452"
+   },
+   "people_sources": {
+    "Dr. Konstantin Sonkin": "https://www.i-brain.tech/about",
+    "Yoav Zamir": "https://www.i-brain.tech/about",
+    "Dr. Brian Forsythe": "https://www.i-brain.tech/about",
+    "Sheran Yeini": "https://www.i-brain.tech/about",
+    "Yoel Feldman": "https://www.i-brain.tech/about",
+    "Dr. Ryan Alexander": "https://www.i-brain.tech/about"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "lyeons-neurotech",
@@ -4272,9 +4471,9 @@
   "status": "active",
   "parent": null,
   "website": "https://lyeons.com/",
-  "lat": 40.0831,
-  "lng": -88.5585,
-  "location_precision": "country",
+  "lat": 52.2104,
+  "lng": 0.1244,
+  "location_precision": "city",
   "founded": "2020",
   "funding_stage": "Pre-seed",
   "modality": "EEG",
@@ -4294,8 +4493,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Cambridge",
+   "hq_country": "United Kingdom",
    "ceo": "Lucy Jung",
    "founders": [
     "Lucy Jung"
@@ -4303,7 +4502,7 @@
    "leadership": [
     {
      "name": "Lucy Jung",
-     "role": "Founder I CEO"
+     "role": "Founder & CEO"
     },
     {
      "name": "Govind Pindoria",
@@ -4350,8 +4549,18 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:17:47+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Lucy Jung": "https://lyeons.com/team/",
+    "Govind Pindoria": "https://lyeons.com/team/",
+    "Jatty Jung": "https://lyeons.com/team/",
+    "Nick Choi": "https://lyeons.com/team/",
+    "Professor David J. Park": "https://lyeons.com/team/",
+    "Lucas Sole Escobar": "https://lyeons.com/team/"
+   }
+  },
+  "city": "Cambridge",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "mave-health",
@@ -5494,9 +5703,9 @@
   "status": "active",
   "parent": null,
   "website": "https://nudge.com/",
-  "lat": 35.7652,
-  "lng": -87.6806,
-  "location_precision": "country",
+  "lat": 37.7759,
+  "lng": -122.4155,
+  "location_precision": "city",
   "founded": "2024",
   "funding_stage": "Series A",
   "modality": "Ultrasound",
@@ -5520,11 +5729,27 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 24,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "San Francisco",
+   "hq_country": "USA",
+   "ceo": "Fred Ehrsam",
+   "founders": [
+    "Fred Ehrsam",
+    "Quintin Frerichs"
+   ],
+   "leadership": [
+    {
+     "name": "Fred Ehrsam",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Jeremy Barenholtz",
+     "role": "President & CTO"
+    },
+    {
+     "name": "Quintin Frerichs",
+     "role": "Co-founder"
+    }
+   ],
    "technology": "The homepage describes Nudge as building \"whole-brain interfaces for everyday life,\" meaning technology that connects with brain activity across the whole brain rather than a single region. The company says its aim is to improve how people interact with their brains. The homepage does not describe the specific sensing or stimulation method.",
    "products": [],
    "conditions": [],
@@ -5537,8 +5762,15 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:18:12+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Fred Ehrsam": "https://research.contrary.com/company/nudge",
+    "Jeremy Barenholtz": "https://research.contrary.com/company/nudge",
+    "Quintin Frerichs": "https://research.contrary.com/company/nudge"
+   }
+  },
+  "city": "San Francisco",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "nuromova-technology",
@@ -5828,9 +6060,9 @@
   "status": "active",
   "parent": null,
   "website": "https://sabi.com",
-  "lat": 45.9258,
-  "lng": -100.8581,
-  "location_precision": "country",
+  "lat": 37.4535,
+  "lng": -122.1434,
+  "location_precision": "city",
   "founded": "2023",
   "funding_stage": "Seed",
   "modality": "EEG",
@@ -5854,11 +6086,23 @@
   "open_jobs_at_detection": 9,
   "ats_found_by": "probe",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "Palo Alto",
+   "hq_country": "USA",
+   "ceo": "Rahul Chhabra",
+   "founders": [
+    "Rahul Chhabra",
+    "Atmadeep Banerjee"
+   ],
+   "leadership": [
+    {
+     "name": "Rahul Chhabra",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Atmadeep Banerjee",
+     "role": "Co-founder & CTO"
+    }
+   ],
    "technology": "Sabi uses custom neuroimaging sensors, with a stated 1mm footprint and powered by custom ASICs, to read brain activity wirelessly. The collected brain-imaging data is used to train what the company calls a Brain Foundation Model, which maps brain signals to thoughts. The stated goal is to understand what a person is thinking or attempting to say, so that AI agents can act on those thoughts.",
    "products": [
     {
@@ -5887,8 +6131,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:18:22+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Rahul Chhabra": "https://www.webdisclosure.com/press-release/sabi-raises-50-million-seed-round-led-by-khosla-ventures-to-put-a-brain-ai-interface-inside-a-baseball-cap-OZoCAUXee6B",
+    "Atmadeep Banerjee": "https://www.webdisclosure.com/press-release/sabi-raises-50-million-seed-round-led-by-khosla-ventures-to-put-a-brain-ai-interface-inside-a-baseball-cap-OZoCAUXee6B"
+   }
+  },
+  "city": "Palo Alto",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "sens-ai",
@@ -7255,7 +7505,7 @@
    "GrayMatters Health",
    "Thymia"
   ],
-  "careers_url": "https://altoneuroscience.com/careers/",
+  "careers_url": "https://ats.rippling.com/alto-neuroscience-inc/jobs",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
@@ -7290,6 +7540,10 @@
     {
      "name": "Adam Savitz, MD, PhD",
      "role": "Chief Medical Officer"
+    },
+    {
+     "name": "Dan Segal",
+     "role": "Co-founder and Strategic Advisor"
     }
    ],
    "technology": "Alto Neuroscience describes a precision approach that measures brain biology in patients to predict who is most likely to respond to a given treatment. The company says this lets it match patients with the drug candidates most likely to help them, instead of relying on trial-and-error prescribing. Its clinical-stage drug candidates are designed to act on core brain processes, built on about 15 years of its neurobiology research.",
@@ -7319,8 +7573,19 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:18:54+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Amit Etkin, MD, PhD": "https://altoneuroscience.com/about/",
+    "Dan Segal": "https://altoneuroscience.com/about/",
+    "Nick Smith": "https://altoneuroscience.com/about/",
+    "Michael Hanley": "https://altoneuroscience.com/about/",
+    "Erin R. McQuade": "https://altoneuroscience.com/about/",
+    "Jessica Powell": "https://altoneuroscience.com/about/",
+    "Adam Savitz, MD, PhD": "https://altoneuroscience.com/about/"
+   }
+  },
+  "careers_found_by": "audit",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "aural-analytics",
@@ -7391,9 +7656,9 @@
   "status": "active",
   "parent": null,
   "website": "https://beacon.bio",
-  "lat": 40.7611,
-  "lng": -93.3116,
-  "location_precision": "country",
+  "lat": 42.368,
+  "lng": -71.0606,
+  "location_precision": "city",
   "founded": "2019",
   "funding_stage": "Series B",
   "modality": "EEG",
@@ -7418,8 +7683,8 @@
   "open_jobs_at_detection": 23,
   "ats_found_by": "probe",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Boston",
+   "hq_country": "USA",
    "ceo": "Jacob Donoghue, MD, PhD",
    "founders": [
     "Jacob Donoghue, MD, PhD",
@@ -7449,6 +7714,22 @@
     {
      "name": "Tahir Rizvi",
      "role": "VP of Regulatory Affairs"
+    },
+    {
+     "name": "Jillian Moulton",
+     "role": "Chief People Officer"
+    },
+    {
+     "name": "Ilan Goodman, PhD",
+     "role": "VP of Platform"
+    },
+    {
+     "name": "Yongbo Wang",
+     "role": "VP of Hardware"
+    },
+    {
+     "name": "Leticia Soto",
+     "role": "VP of Quality"
     }
    ],
    "technology": "Beacon uses at-home, AI-driven sensing to record brain (EEG) and cardiopulmonary signals, often over multiple nights in a patient's natural sleep environment. Its platform gathers these neurophysiological recordings, integrates them, and analyzes them with machine learning. The resulting data is used to support drug development across clinical trial phases and to power home sleep testing diagnostics for clinicians.",
@@ -7483,8 +7764,22 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:19:04+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Jacob Donoghue, MD, PhD": "https://beacon.bio/about",
+    "Jarrett Revels": "https://beacon.bio/about",
+    "Matthew S Alkaitis, MD, PhD": "https://beacon.bio/about",
+    "David Matthews, PhD": "https://beacon.bio/about",
+    "Jillian Moulton": "https://beacon.bio/about",
+    "Alex Chan, PhD": "https://beacon.bio/about",
+    "Tahir Rizvi": "https://beacon.bio/about",
+    "Ilan Goodman, PhD": "https://beacon.bio/about",
+    "Yongbo Wang": "https://beacon.bio/about",
+    "Leticia Soto": "https://beacon.bio/about"
+   }
+  },
+  "city": "Boston",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "bioserenity",
@@ -7696,7 +7991,7 @@
    "BrainTrip",
    "Neurotrack"
   ],
-  "careers_url": "https://braincheck.com/about/careers/",
+  "careers_url": "https://braincheckinc.applytojob.com/apply",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
@@ -7728,6 +8023,30 @@
     {
      "name": "Robert Terrell",
      "role": "Vice President of Product Development"
+    },
+    {
+     "name": "Steve Wardle",
+     "role": "President"
+    },
+    {
+     "name": "Stephen Bekanich, MD",
+     "role": "Chief Medical Officer"
+    },
+    {
+     "name": "Matt Cerullo",
+     "role": "Chief Revenue Officer"
+    },
+    {
+     "name": "Danny McPherson",
+     "role": "Vice President of Engineering"
+    },
+    {
+     "name": "Elaine Cannizzaro",
+     "role": "Vice President of Operations"
+    },
+    {
+     "name": "Andrew Chen",
+     "role": "Vice President of Product"
     }
    ],
    "technology": "BrainCheck is a digital cognitive assessment platform that replaces paper-and-pencil cognitive tests with a computerized battery. BrainCheck Assess takes about 15 minutes and measures five cognitive domains, and the site reports that its scores correlate highly with the Montreal Cognitive Assessment (correlation coefficient 0.77). The platform combines these assessments with more than 30 clinical evaluation tools, care planning, and population analytics, and it integrates with electronic health record systems such as Epic and athenahealth.",
@@ -7772,9 +8091,30 @@
     "Molly Penna": "https://www.linkedin.com/in/mollypenna",
     "Judd Rabb": "https://www.linkedin.com/in/juddrabb",
     "Bassel Samman": "https://www.linkedin.com/in/basselsamman",
-    "Robert Terrell": "https://www.linkedin.com/in/robert-terrell"
+    "Robert Terrell": "https://www.linkedin.com/in/robert-terrell",
+    "Steve Wardle": "https://www.linkedin.com/in/steve-wardle-a478bb1",
+    "Stephen Bekanich, MD": "https://www.linkedin.com/in/stephen-bekanich-m-d-66446241",
+    "Danny McPherson": "https://www.linkedin.com/in/danny-mcpherson-4512212",
+    "Elaine Cannizzaro": "https://www.linkedin.com/in/elaine-cannizzaro-5a409aa",
+    "Andrew Chen": "https://www.linkedin.com/in/andrewchenhealthcare"
+   },
+   "people_sources": {
+    "Chris Loughlin": "https://braincheck.com/leadership",
+    "Steve Wardle": "https://braincheck.com/leadership",
+    "Judd Rabb": "https://braincheck.com/leadership",
+    "Bassel Samman": "https://braincheck.com/leadership",
+    "Stephen Bekanich, MD": "https://braincheck.com/leadership",
+    "Matt Cerullo": "https://braincheck.com/leadership",
+    "Danny McPherson": "https://braincheck.com/leadership",
+    "Mary Patterson": "https://braincheck.com/leadership",
+    "Elaine Cannizzaro": "https://braincheck.com/leadership",
+    "Robert Terrell": "https://braincheck.com/leadership",
+    "Andrew Chen": "https://braincheck.com/leadership",
+    "Molly Penna": "https://braincheck.com/leadership"
    }
-  }
+  },
+  "careers_found_by": "audit",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "brainify-ai",
@@ -8025,13 +8365,9 @@
   "profile": {
    "hq_city": "Bethesda, MD",
    "hq_country": "USA",
-   "ceo": "Matt Adams",
+   "ceo": "",
    "founders": [],
    "leadership": [
-    {
-     "name": "Matt Adams",
-     "role": "Chief Executive Officer"
-    },
     {
      "name": "Laurie Silver",
      "role": "President"
@@ -8047,6 +8383,14 @@
     {
      "name": "David Wingate",
      "role": "Vice President of Sales and Commercial Operations"
+    },
+    {
+     "name": "Matt Adams",
+     "role": "Chief Executive Officer"
+    },
+    {
+     "name": "Carl Saab, Ph.D.",
+     "role": "Senior Scientific Advisor"
     }
    ],
    "technology": "BrainScope applies machine learning and deep learning to EEG (brain electrical activity) recordings. Its patent-protected methods first remove artifacts and digitize the signal, then a computational model (the Large Neural Model Platform) turns the raw data into biomarkers that can also incorporate other clinical data in a multi-modal approach. The output is an objective, non-invasive, radiation-free assessment that can run at the point of care, using either BrainScope's own FDA-cleared headset or EEG captured by third-party devices via cloud or API.",
@@ -8092,8 +8436,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:19:13+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Matt Adams": "https://www.brainscope.com/about",
+    "Laurie Silver": "https://www.brainscope.com/about",
+    "Leslie S. Prichep, Ph.D.": "https://www.brainscope.com/about",
+    "Drew Linsley, Ph.D.": "https://www.brainscope.com/about",
+    "David Wingate": "https://www.brainscope.com/about",
+    "Carl Saab, Ph.D.": "https://www.brainscope.com/about"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "braintrip",
@@ -8343,9 +8696,49 @@
   "profile": {
    "hq_city": "Sunnyvale",
    "hq_country": "USA",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Jane Chao, PhD",
+   "founders": [
+    "Jane Chao, PhD",
+    "Josef Parvizi, MD, PhD"
+   ],
+   "leadership": [
+    {
+     "name": "Jane Chao, PhD",
+     "role": "President, CEO & Co-Founder"
+    },
+    {
+     "name": "Josef Parvizi, MD, PhD",
+     "role": "Co-Founder & Director"
+    },
+    {
+     "name": "Raymond Woo, PhD",
+     "role": "Chief Technology Officer"
+    },
+    {
+     "name": "Scott Blumberg",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Sean Manni",
+     "role": "Chief Revenue Officer"
+    },
+    {
+     "name": "Alex Grant, PhD",
+     "role": "SVP, Engineering"
+    },
+    {
+     "name": "Baharan Kamousi, PhD",
+     "role": "SVP of Data Science"
+    },
+    {
+     "name": "Marc Gelnett",
+     "role": "SVP, Operations"
+    },
+    {
+     "name": "Kim McKeon",
+     "role": "VP, People & Culture"
+    }
+   ],
    "technology": "Ceribell uses a portable, single-use EEG headband connected to a handheld recorder, which any trained provider can apply at the bedside in under five minutes. The proprietary Clarity AI algorithm analyzes the brain signals about every 10 seconds and tracks seizure burden over a rolling five-minute window. When sustained seizure activity is detected, the device issues a visual and audible alert so bedside teams can review the EEG and act quickly.",
    "products": [
     {
@@ -8383,8 +8776,20 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:19:18+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Jane Chao, PhD": "https://ceribell.com/about-us/leadership/",
+    "Josef Parvizi, MD, PhD": "https://ceribell.com/about-us/leadership/",
+    "Raymond Woo, PhD": "https://ceribell.com/about-us/leadership/",
+    "Scott Blumberg": "https://ceribell.com/about-us/leadership/",
+    "Sean Manni": "https://ceribell.com/about-us/leadership/",
+    "Alex Grant, PhD": "https://ceribell.com/about-us/leadership/",
+    "Baharan Kamousi, PhD": "https://ceribell.com/about-us/leadership/",
+    "Marc Gelnett": "https://ceribell.com/about-us/leadership/",
+    "Kim McKeon": "https://ceribell.com/about-us/leadership/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "cognoa",
@@ -9137,9 +9542,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.hemispheric.ai",
-  "lat": 31.7488,
-  "lng": 34.5592,
-  "location_precision": "country",
+  "lat": 32.0805,
+  "lng": 34.7826,
+  "location_precision": "city",
   "founded": "2020",
   "funding_stage": "Series A",
   "modality": "EEG",
@@ -9164,11 +9569,23 @@
   "open_jobs_at_detection": 13,
   "ats_found_by": "probe",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "ceo": "Hagai Lalazar",
+   "founders": [
+    "Hagai Lalazar",
+    "Gidi Littwin"
+   ],
+   "leadership": [
+    {
+     "name": "Hagai Lalazar",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Gidi Littwin",
+     "role": "Co-founder & CTO"
+    }
+   ],
    "technology": "Descartes is a foundation model that takes the electrical activity of the brain, measured with non-invasive EEG sensors, and translates it into quantitative, objective measurements. The company says it was trained on proprietary EEG and behavior data collected through its own network of data collection sites. The output is meant to support decisions and predictions about individual brain function in place of subjective behavioral observation.",
    "products": [
     {
@@ -9198,8 +9615,16 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:19:33+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {
+    "Hagai Lalazar": "https://www.linkedin.com/in/hagai-lalazar"
+   },
+   "people_sources": {
+    "Hagai Lalazar": "https://pulse2.com/hemispheric-raises-52-million-to-launch-descartes-neuroai-model-for-decoding-the-human-brain/?noamp=mobile",
+    "Gidi Littwin": "https://pulse2.com/hemispheric-raises-52-million-to-launch-descartes-neuroai-model-for-decoding-the-human-brain/?noamp=mobile"
+   }
+  },
+  "city": "Tel Aviv",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "kandu",
@@ -10469,9 +10894,16 @@
   "profile": {
    "hq_city": "Amsterdam",
    "hq_country": "Netherlands",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Levie Hofstee",
+   "founders": [
+    "Levie Hofstee"
+   ],
+   "leadership": [
+    {
+     "name": "Levie Hofstee",
+     "role": "Founder & CEO"
+    }
+   ],
    "technology": "Neurocast is a platform for passive, remote brain health monitoring that aims to run in everyday life without requiring effort from the user. It is designed to collect real-world data on a person's mental, physical, and social brain health without invasive procedures. The site says the platform is clinically validated and built with privacy by design.",
    "products": [
     {
@@ -10508,8 +10940,12 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:20:01+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Levie Hofstee": "https://www.biospace.com/press-releases/neurocast-ai-completes-fda-device-registration-unlocking-u-s-launch-of-brain-health-platform"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "neuroclues",
@@ -11124,9 +11560,38 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Philip Taillieu",
+   "founders": [
+    "Philip Taillieu",
+    "Ward Servaes",
+    "Jonathan Schreiber"
+   ],
+   "leadership": [
+    {
+     "name": "Philip Taillieu",
+     "role": "Co-founder & CEO (Cascador/moveUP)"
+    },
+    {
+     "name": "Ward Servaes",
+     "role": "Co-founder & Chief Product Officer (Cascador/moveUP)"
+    },
+    {
+     "name": "Jonathan Schreiber",
+     "role": "Co-founder of Neuroventis; Chief Operating Officer (Cascador/moveUP)"
+    },
+    {
+     "name": "Sven Van Segbroeck",
+     "role": "Chief Technology Officer (Cascador/moveUP)"
+    },
+    {
+     "name": "Ludo Ooms",
+     "role": "Chief Financial Officer (Cascador/moveUP)"
+    },
+    {
+     "name": "Charles-Eric Winandy",
+     "role": "Chief Commercial / Revenue Officer (Cascador/moveUP)"
+    }
+   ],
    "technology": "",
    "products": [],
    "conditions": [],
@@ -11136,8 +11601,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:20:15+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Philip Taillieu": "https://cascador-moveup.com/",
+    "Ward Servaes": "https://qbic.be/nieuws/moveup-and-cascador-health-merge-to-build-a-data-driven-digital-health-powerhouse",
+    "Jonathan Schreiber": "https://qbic.be/nieuws/moveup-and-cascador-health-merge-to-build-a-data-driven-digital-health-powerhouse",
+    "Sven Van Segbroeck": "https://qbic.be/nieuws/moveup-and-cascador-health-merge-to-build-a-data-driven-digital-health-powerhouse",
+    "Ludo Ooms": "https://qbic.be/nieuws/moveup-and-cascador-health-merge-to-build-a-data-driven-digital-health-powerhouse",
+    "Charles-Eric Winandy": "https://cascador-moveup.com/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "neurowyzr",
@@ -11335,26 +11809,16 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "Rosina Samadani, Ph.D.",
-   "founders": [
-    "Uzma Samadani, M.D., Ph.D."
-   ],
+   "ceo": "",
+   "founders": [],
    "leadership": [
-    {
-     "name": "Rosina Samadani, Ph.D.",
-     "role": "CEO and Board of Advisors"
-    },
     {
      "name": "Joel Sanderson",
      "role": "Chief Technology Officer"
     },
     {
-     "name": "Uzma Samadani, M.D., Ph.D.",
-     "role": "Founder and Scientific Advisor"
-    },
-    {
      "name": "Jill Enos, MBA",
-     "role": "Managing Director, TitletownTech (Board of Advisors)"
+     "role": "Board of Advisors (Managing Director, TitletownTech)"
     },
     {
      "name": "P. Laxminarain, MBA",
@@ -11362,7 +11826,15 @@
     },
     {
      "name": "Kathryn Swintek, MBA",
-     "role": "Managing Partner, Golden Seeds (Board of Advisors)"
+     "role": "Board of Advisors (Managing Partner, Golden Seeds)"
+    },
+    {
+     "name": "Rosina Samadani, Ph.D.",
+     "role": "CEO"
+    },
+    {
+     "name": "Uzma Samadani, M.D., Ph.D.",
+     "role": "Founder and Scientific Advisor"
     }
    ],
    "technology": "Oculogica uses proprietary eye-tracking technology based on the idea that concussion disrupts the cranial nerves that control eye movement. The system measures these abnormal eye movements objectively, so results do not depend on a patient's self-reported symptoms or on a pre-injury baseline. EyeBOX is a roughly 4-minute in-clinic assessment that returns a BOX Score and 14 metrics compared with an age- and gender-normalized population, while SNAP is a 90-second portable test that combines eye-tracking metrics with symptom input to produce a SNAP Score.",
@@ -11394,11 +11866,17 @@
    "model": "claude-haiku-5-5",
    "people_linkedin": {
     "Jill Enos, MBA": "https://www.linkedin.com/in/jillenos",
-    "Rosina Samadani, Ph.D.": "https://www.linkedin.com/in/rsamadani",
-    "Uzma Samadani, M.D., Ph.D.": "https://www.linkedin.com/in/uzma-samadani-695980215",
     "Kathryn Swintek, MBA": "https://www.linkedin.com/in/kathrynswintek"
+   },
+   "people_sources": {
+    "Rosina Samadani, Ph.D.": "https://oculogica.com/team",
+    "Joel Sanderson": "https://oculogica.com/team",
+    "Uzma Samadani, M.D., Ph.D.": "https://oculogica.com/team",
+    "Jill Enos, MBA": "https://oculogica.com/team",
+    "Kathryn Swintek, MBA": "https://oculogica.com/team"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "onera-health",
@@ -11574,7 +12052,8 @@
    "updated_at": "2026-11-18T09:20:22+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "retispec",
@@ -13281,8 +13760,12 @@
    "people_linkedin": {
     "Adam Rusin": "https://www.linkedin.com/in/adam-rusin",
     "Dawid Chajec": "https://www.linkedin.com/in/dchajec"
+   },
+   "people_sources": {
+    "Adam Rusin": "https://stockanalysis.com/quote/wse/BSN/company"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "brainsightai",
@@ -13390,9 +13873,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.cercamagnetics.com",
-  "lat": 53.2152,
-  "lng": -1.8723,
-  "location_precision": "country",
+  "lat": 52.9434,
+  "lng": -1.1412,
+  "location_precision": "city",
   "founded": "2020",
   "funding_stage": "Series A",
   "modality": "MEG",
@@ -13412,8 +13895,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Nottingham",
+   "hq_country": "UK",
    "ceo": "David Woolger",
    "founders": [
     "Dr. Elena Boto",
@@ -13444,6 +13927,18 @@
     {
      "name": "Phillipe Marks",
      "role": "Engineering Manager"
+    },
+    {
+     "name": "Philippe Marks",
+     "role": "Engineering Manager"
+    },
+    {
+     "name": "Freya Jackson",
+     "role": "Head of Finance"
+    },
+    {
+     "name": "George Caines",
+     "role": "Operations Manager"
     }
    ],
    "technology": "Cerca's system is a wearable magnetoencephalography (MEG) scanner. It uses optically-pumped magnetometers (OPMs), small quantum sensors about the size of a Lego brick that detect the tiny magnetic fields produced by electrical currents in neurons, without needing liquid-helium cooling. The sensors are mounted in a helmet that fits any head size and moves with the wearer, combined with a magnetic shielding environment, so participants can move during a scan.",
@@ -13479,8 +13974,20 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:07+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "David Woolger": "https://www.cercamagnetics.com/team",
+    "Dr. Elena Boto": "https://www.cercamagnetics.com/team",
+    "Prof. Matthew Brookes": "https://www.cercamagnetics.com/team",
+    "Dr. Niall Holmes": "https://www.cercamagnetics.com/team",
+    "Dr. Ryan Hill": "https://www.cercamagnetics.com/team",
+    "Philippe Marks": "https://www.cercamagnetics.com/team",
+    "Freya Jackson": "https://www.cercamagnetics.com/team",
+    "George Caines": "https://www.cercamagnetics.com/team"
+   }
+  },
+  "city": "Nottingham",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "cercare-medical",
@@ -13624,20 +14131,22 @@
    "founders": [
     "Robert Lauritzen",
     "Martin Lillholm, PhD",
-    "Akshay Pai, PhD"
+    "Akshay Pai, PhD",
+    "Erik Dam",
+    "Mads Nielsen"
    ],
    "leadership": [
     {
      "name": "Robert Lauritzen",
-     "role": "Chief Executive Officer"
+     "role": "Chief Executive Officer & Co-founder"
     },
     {
      "name": "Martin Lillholm, PhD",
-     "role": "Chief Operating Officer"
+     "role": "Chief Operating Officer & Co-founder"
     },
     {
      "name": "Akshay Pai, PhD",
-     "role": "Chief Technology Officer"
+     "role": "Chief Technology Officer & Co-founder"
     },
     {
      "name": "Kristine Wernerfelt",
@@ -13646,6 +14155,18 @@
     {
      "name": "Zac Durant",
      "role": "Vice President of BD (US contact)"
+    },
+    {
+     "name": "Scott Evers",
+     "role": "Chief Commercial Officer"
+    },
+    {
+     "name": "Erik Dam",
+     "role": "Co-founder"
+    },
+    {
+     "name": "Mads Nielsen",
+     "role": "Co-founder"
     }
    ],
    "technology": "Apollo is AI software that runs across the brain MRI workflow, from patient preparation and scan acquisition through interpretation. During image acquisition it analyses the scan to detect critical findings such as infarcts, intracranial haemorrhages and tumours, and it can raise real-time alerts. The software also supports adapting the MRI protocol and prioritises relevant cases for the radiologist.",
@@ -13683,8 +14204,20 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:08+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {
+    "Robert Lauritzen": "https://www.linkedin.com/in/rmlauritzen"
+   },
+   "people_sources": {
+    "Robert Lauritzen": "https://www.cerebriu.com/who-we-are/leadership/",
+    "Akshay Pai, PhD": "https://www.cerebriu.com/who-we-are/leadership/",
+    "Martin Lillholm, PhD": "https://www.cerebriu.com/who-we-are/leadership/",
+    "Kristine Wernerfelt": "https://www.cerebriu.com/who-we-are/leadership/",
+    "Scott Evers": "https://www.cerebriu.com/who-we-are/leadership/",
+    "Erik Dam": "https://nordicasian.vc/startup/cerebriu/",
+    "Mads Nielsen": "https://nordicasian.vc/startup/cerebriu/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "cognision",
@@ -14153,9 +14686,21 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Tan Le",
+   "founders": [
+    "Tan Le",
+    "Geoff Mackellar"
+   ],
+   "leadership": [
+    {
+     "name": "Tan Le",
+     "role": "Founder & CEO"
+    },
+    {
+     "name": "Geoff Mackellar",
+     "role": "Co-Founder & CTO"
+    }
+   ],
    "technology": "Emotiv describes its offering as wireless EEG (electroencephalography) solutions and \"advanced brain data.\" The site presents this as a cognitive AI infrastructure and brain data platform, which suggests brain signals are collected and then processed with AI. The pages do not describe the hardware or the algorithms in more detail.",
    "products": [
     {
@@ -14170,8 +14715,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:18+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Tan Le": "https://www.emotiv.com/pages/about",
+    "Geoff Mackellar": "https://www.emotiv.com/pages/about"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "emvision",
@@ -14542,9 +15092,9 @@
   "status": "active",
   "parent": null,
   "website": "https://hyperfine.io",
-  "lat": 40.8023,
-  "lng": -102.5535,
-  "location_precision": "country",
+  "lat": 36.0772,
+  "lng": -79.7825,
+  "location_precision": "city",
   "founded": "https://hyperfine.io",
   "funding_stage": "Public",
   "modality": "(f)MRI",
@@ -14565,11 +15115,38 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 12,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "Guilford",
+   "hq_country": "USA",
+   "ceo": "Maria Sainz",
+   "founders": [
+    "Jonathan M. Rothberg"
+   ],
+   "leadership": [
+    {
+     "name": "Maria Sainz",
+     "role": "President & CEO"
+    },
+    {
+     "name": "Jonathan M. Rothberg",
+     "role": "Founder & Vice Chairman"
+    },
+    {
+     "name": "Brett Hale",
+     "role": "Chief Administrative Officer & CFO"
+    },
+    {
+     "name": "Thomas Teisseyre",
+     "role": "Chief Operating Officer"
+    },
+    {
+     "name": "Edmond Knopp",
+     "role": "Chief Medical Officer"
+    },
+    {
+     "name": "Rafael O'Halloran",
+     "role": "Vice President of Technology"
+    }
+   ],
    "technology": "The Swoop system is a portable, AI-powered brain MRI that uses a magnet with a fraction of the field strength of conventional MRI (ultra-low-field, 0.064T). Optive AI software uses deep learning to reconstruct images, reducing noise and blur to give sharper anatomical detail. The system plugs into a standard outlet, can be moved to the point of care, and is designed to be operated by any trained healthcare professional.",
    "products": [
     {
@@ -14603,8 +15180,18 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:29+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Maria Sainz": "https://stockanalysis.com/stocks/hypr/company/",
+    "Jonathan M. Rothberg": "https://stockanalysis.com/stocks/hypr/company/",
+    "Brett Hale": "https://stockanalysis.com/stocks/hypr/company/",
+    "Thomas Teisseyre": "https://stockanalysis.com/stocks/hypr/company/",
+    "Edmond Knopp": "https://stockanalysis.com/stocks/hypr/company/",
+    "Rafael O'Halloran": "https://stockanalysis.com/stocks/hypr/company/"
+   }
+  },
+  "city": "Guilford",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "icometrix",
@@ -14931,9 +15518,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.kernel.com/",
-  "lat": 42.8842,
-  "lng": -90.653,
-  "location_precision": "country",
+  "lat": 34.0669,
+  "lng": -118.2264,
+  "location_precision": "city",
   "founded": "2016",
   "funding_stage": "Pre-seed",
   "modality": "fNIRS",
@@ -14952,16 +15539,20 @@
   "careers_status": "custom_page",
   "llm_checked_at": "2026-11-17T15:18:17+00:00",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
+   "hq_city": "Los Angeles",
+   "hq_country": "USA",
+   "ceo": "Ryan Field",
    "founders": [
     "Bryan Johnson"
    ],
    "leadership": [
     {
      "name": "Bryan Johnson",
-     "role": "Founder (site: \"Founded by Bryan Johnson in 2016\")"
+     "role": "Founder"
+    },
+    {
+     "name": "Ryan Field",
+     "role": "CEO"
     }
    ],
    "technology": "[\"Kernel builds neurotechnology based on functional near-infrared spectroscopy (fNIRS), which uses light in the near-infrared range to measure changes in brain activity. Its hardware, such as the Kernel Flow system, collects these optical measurements, and its software and algorithms turn them into brain data. The stated aim is to make brain measurements accessible, evidence-based and usable for research.\"]",
@@ -14989,10 +15580,16 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:37+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
+   "people_linkedin": {},
+   "people_sources": {
+    "Bryan Johnson": "https://www.kernel.com/",
+    "Ryan Field": "https://milkeninstitute.org/events/future-health-summit-2024/speakers/ryan-field"
+   }
   },
   "careers_url": "https://www.kernel.com/careers",
-  "ats": null
+  "ats": null,
+  "city": "Los Angeles",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "myndspan",
@@ -15841,9 +16438,9 @@
   "status": "active",
   "parent": null,
   "website": "http://www.qmenta.com/",
-  "lat": 40.8071,
-  "lng": -86.3502,
-  "location_precision": "country",
+  "lat": 42.3712,
+  "lng": -71.0642,
+  "location_precision": "city",
   "founded": "2013",
   "funding_stage": "Seed",
   "modality": "(f)MRI",
@@ -15859,15 +16456,31 @@
    "Cumulus Neuroscience",
    "PIXYL"
   ],
-  "careers_url": "https://www.qmenta.com/jobs",
+  "careers_url": "https://qmenta.hire.trakstar.com/",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "Boston",
+   "hq_country": "USA",
+   "ceo": "Vesna Prchkovska",
+   "founders": [
+    "Vesna Prchkovska",
+    "Paulo Rodrigues"
+   ],
+   "leadership": [
+    {
+     "name": "Vesna Prchkovska",
+     "role": "Chief Executive Officer & Co-Founder"
+    },
+    {
+     "name": "Paulo Rodrigues",
+     "role": "Chief Technology Officer & Co-Founder"
+    },
+    {
+     "name": "David Fogel",
+     "role": "Chief Financial Officer"
+    }
+   ],
    "technology": "The pages describe QMENTA as an all-in-one imaging platform for clinical trials. The page titles say it was built by neuroimaging scientists. The provided pages do not explain how the platform works internally.",
    "products": [
     {
@@ -15882,8 +16495,16 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:21:57+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Vesna Prchkovska": "https://www.qmenta.com/about",
+    "Paulo Rodrigues": "https://www.qmenta.com/about",
+    "David Fogel": "https://www.qmenta.com/about"
+   }
+  },
+  "careers_found_by": "audit",
+  "city": "Boston",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "quantalx-neuroscience",
@@ -16092,9 +16713,9 @@
   "status": "active",
   "parent": null,
   "website": "http://www.subtlemedical.com",
-  "lat": 44.6225,
-  "lng": -87.7591,
-  "location_precision": "country",
+  "lat": 37.4572,
+  "lng": -122.1696,
+  "location_precision": "city",
   "founded": "2017",
   "funding_stage": "Series C+",
   "modality": "(f)MRI",
@@ -16114,8 +16735,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Menlo Park",
+   "hq_country": "USA",
    "ceo": "Ohad Arazi",
    "founders": [
     "Greg Zaharchuk, MD, PhD",
@@ -16128,11 +16749,11 @@
     },
     {
      "name": "Enhao Gong, PhD",
-     "role": "Chief Science Officer & President of China Operations"
+     "role": "Co-founder & Chief Science Officer"
     },
     {
      "name": "Greg Zaharchuk, MD, PhD",
-     "role": "Founder & Neuroradiologist"
+     "role": "Co-founder & Neuroradiologist"
     },
     {
      "name": "Josh Gurewitz",
@@ -16145,6 +16766,22 @@
     {
      "name": "Indra Lalari",
      "role": "VP, Product Management"
+    },
+    {
+     "name": "Stephen Unger",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Rudy Grant",
+     "role": "VP Operations"
+    },
+    {
+     "name": "Mahmoud Mostapha",
+     "role": "Head of AI"
+    },
+    {
+     "name": "Anand Shah",
+     "role": "Head of Platform"
     }
    ],
    "technology": "Subtle Medical applies deep learning to medical image acquisition. Its software takes images from existing MRI, PET and CT scanners and removes noise while sharpening detail, so that faster or low-dose scans still look diagnostic. SubtleSYNTH additionally generates synthetic MR contrasts from accelerated acquisitions, and SubtleALIGN automates brain MR alignment.",
@@ -16190,8 +16827,22 @@
     "Josh Gurewitz": "https://www.linkedin.com/in/josh-gurewitz-95063a",
     "Praveen Gulaka, PhD": "https://www.linkedin.com/in/praveengulaka",
     "Indra Lalari": "https://www.linkedin.com/in/indralalari"
+   },
+   "people_sources": {
+    "Ohad Arazi": "https://subtlemedical.com/about-us/",
+    "Enhao Gong, PhD": "https://www.canhealth.com/2026/06/03/ai-imaging-system-attracts-33m-investment/",
+    "Greg Zaharchuk, MD, PhD": "https://www.canhealth.com/2026/06/03/ai-imaging-system-attracts-33m-investment/",
+    "Josh Gurewitz": "https://subtlemedical.com/about-us/",
+    "Stephen Unger": "https://subtlemedical.com/about-us/",
+    "Rudy Grant": "https://subtlemedical.com/about-us/",
+    "Indra Lalari": "https://subtlemedical.com/about-us/",
+    "Praveen Gulaka, PhD": "https://subtlemedical.com/about-us/",
+    "Mahmoud Mostapha": "https://subtlemedical.com/about-us/",
+    "Anand Shah": "https://subtlemedical.com/about-us/"
    }
-  }
+  },
+  "city": "Menlo Park",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "synaptive-medical",
@@ -16497,15 +17148,48 @@
    "NeuroBell",
    "ELDA BrainTech"
   ],
-  "careers_url": "https://career.uneeg.com/",
+  "careers_url": "https://career.uneeg.com/jobs",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
    "hq_city": "Allerød",
    "hq_country": "Denmark",
-   "ceo": "",
+   "ceo": "Martin Stenfeldt",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Martin Stenfeldt",
+     "role": "Chief Executive Officer"
+    },
+    {
+     "name": "Kim Andreas Jönsson",
+     "role": "Chief Operating Officer"
+    },
+    {
+     "name": "Kim Heegaard Hansen",
+     "role": "Senior Director, Technology"
+    },
+    {
+     "name": "Jonas Duun-Henriksen",
+     "role": "Senior Director, AI & Science"
+    },
+    {
+     "name": "Martin Harding Lange",
+     "role": "Senior Director, Finance"
+    },
+    {
+     "name": "Mette Borresen Haugaard",
+     "role": "Partner, People & Culture"
+    },
+    {
+     "name": "Kristian Lykke Fick",
+     "role": "Senior Director, Clinical & Market"
+    },
+    {
+     "name": "Camilla Wismar",
+     "role": "Senior Director, Regulatory & Quality"
+    }
+   ],
    "technology": "UNEEG's system uses a small subcutaneous implant, the UNEEG SubQ, with three electrodes that records EEG (brain electrical activity) continuously as patients go about their daily lives. The recorded data is sent through a remote patient monitoring platform, where it is analysed to detect electrographic seizures and to produce longitudinal reports on seizure burden and sleep. The company says this gives clinicians objective, long-term data that is not available from standard short-term tools.",
    "products": [
     {
@@ -16535,8 +17219,20 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:12+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Martin Stenfeldt": "https://www.uneeg.com/about/management/",
+    "Kim Andreas Jönsson": "https://www.uneeg.com/about/management/",
+    "Kim Heegaard Hansen": "https://www.uneeg.com/about/management/",
+    "Jonas Duun-Henriksen": "https://www.uneeg.com/about/management/",
+    "Martin Harding Lange": "https://www.uneeg.com/about/management/",
+    "Mette Borresen Haugaard": "https://www.uneeg.com/about/management/",
+    "Kristian Lykke Fick": "https://www.uneeg.com/about/management/",
+    "Camilla Wismar": "https://www.uneeg.com/about/management/"
+   }
+  },
+  "careers_found_by": "audit",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "wellumio",
@@ -16573,9 +17269,16 @@
   "profile": {
    "hq_city": "Wellington",
    "hq_country": "New Zealand",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Shieak Tzeng",
+   "founders": [
+    "Shieak Tzeng"
+   ],
+   "leadership": [
+    {
+     "name": "Shieak Tzeng",
+     "role": "Co-founder & CEO"
+    }
+   ],
    "technology": "Wellumio's Axana is a portable, AI-enhanced magnetic resonance (MR) brain scanner intended to be taken to the patient rather than the patient going to a fixed imaging suite. The site says this removes the imaging bottlenecks that delay stroke diagnosis. By getting diagnostic information earlier, the company says Axana aims to support faster thrombolysis at local sites and faster transfer for thrombectomy when needed.",
    "products": [
     {
@@ -16592,8 +17295,12 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:12+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Shieak Tzeng": "https://hitconsultant.net/2026/07/24/wellumio-closes-9m-pre-series-a-axana-portable-stroke-mri/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "aleva-neurotherapeutics",
@@ -16754,9 +17461,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.ampahealth.com/",
-  "lat": 38.7514,
-  "lng": -97.8081,
-  "location_precision": "country",
+  "lat": 37.4363,
+  "lng": -122.1486,
+  "location_precision": "city",
   "founded": "2022",
   "funding_stage": "Seed",
   "modality": "TMS",
@@ -16776,8 +17483,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Palo Alto",
+   "hq_country": "USA",
    "ceo": "Don Vaughn",
    "founders": [
     "Don Vaughn",
@@ -16786,19 +17493,15 @@
    "leadership": [
     {
      "name": "Don Vaughn",
-     "role": "CEO and Co-Founder"
+     "role": "Co-Founder and CEO"
     },
     {
-     "name": "Dr. Jonathan Downar, M.D., Ph.D.",
-     "role": "Co-founder (senior author of the THREE-D study; Adjunct Professor at University of Toronto outside Ampa)"
+     "name": "Jonathan Downar",
+     "role": "Co-Founder"
     },
     {
      "name": "Itamar Kandel",
      "role": "Leads the company's commercial and operational functions"
-    },
-    {
-     "name": "Owen Scott Muir, MD, DFAACA",
-     "role": "Ampa advisor"
     },
     {
      "name": "Carlene MacMillan, MD, FCTMSS, DFAACAP",
@@ -16830,8 +17533,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:20+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Don Vaughn": "https://yespress.io/don-vaughn",
+    "Jonathan Downar": "https://www.ampahealth.com/"
+   }
+  },
+  "city": "Palo Alto",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "anuevo",
@@ -17476,9 +18185,9 @@
   "status": "active",
   "parent": null,
   "website": "https://calahealth.com",
-  "lat": 42.254,
-  "lng": -97.7529,
-  "location_precision": "country",
+  "lat": 37.4769,
+  "lng": -122.3319,
+  "location_precision": "city",
   "founded": "2014",
   "funding_stage": "Series C+",
   "modality": "Nerve stimulator",
@@ -17503,11 +18212,46 @@
   "open_jobs_at_detection": 10,
   "ats_found_by": "probe",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "San Mateo",
+   "hq_country": "USA",
+   "ceo": "Deanna Harshbarger",
+   "founders": [
+    "Kate Rosenbluth, PhD"
+   ],
+   "leadership": [
+    {
+     "name": "Deanna Harshbarger",
+     "role": "Chief Executive Officer"
+    },
+    {
+     "name": "Kate Rosenbluth, PhD",
+     "role": "Founder, President & Chief Innovation Officer"
+    },
+    {
+     "name": "Kevin Strange",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Greg Schulte",
+     "role": "VP of Technology"
+    },
+    {
+     "name": "Steve Higa",
+     "role": "VP of Operations & Quality"
+    },
+    {
+     "name": "Alex Kent, PhD",
+     "role": "VP of Research"
+    },
+    {
+     "name": "Julie Reese",
+     "role": "VP of Sales & Therapy Success"
+    },
+    {
+     "name": "Laura Park",
+     "role": "VP of Marketing"
+    }
+   ],
    "technology": "The pages name the Cala TAPS Therapy as a treatment for essential tremor, delivered through the Cala kIQ Plus device. The excerpts provided do not describe how the therapy works physiologically or how the device operates. The pages also mention a Cala TRIO System in site navigation, without further detail.",
    "products": [
     {
@@ -17530,8 +18274,20 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:32+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Deanna Harshbarger": "https://calahealth.com/about-us/",
+    "Kate Rosenbluth, PhD": "https://calahealth.com/leadership-team/kate-rosenbluth-phd/",
+    "Kevin Strange": "https://calahealth.com/about-us/",
+    "Greg Schulte": "https://calahealth.com/about-us/",
+    "Steve Higa": "https://calahealth.com/about-us/",
+    "Alex Kent, PhD": "https://calahealth.com/about-us/",
+    "Julie Reese": "https://calahealth.com/about-us/",
+    "Laura Park": "https://calahealth.com/about-us/"
+   }
+  },
+  "city": "San Mateo",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "capri-medical",
@@ -17618,9 +18374,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.cefaly.com",
-  "lat": 50.8379,
-  "lng": 4.3624,
-  "location_precision": "country",
+  "lat": 50.6455,
+  "lng": 5.4804,
+  "location_precision": "city",
   "founded": "2004",
   "funding_stage": "Unknown",
   "modality": "Nerve stimulator",
@@ -17644,15 +18400,11 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 3,
   "profile": {
-   "hq_city": "",
+   "hq_city": "Grâce-Hollogne",
    "hq_country": "Belgium",
-   "ceo": "Andy Page",
+   "ceo": "",
    "founders": [],
    "leadership": [
-    {
-     "name": "Andy Page",
-     "role": "CEO"
-    },
     {
      "name": "John Bradbury",
      "role": "Chief Technology Officer"
@@ -17663,7 +18415,11 @@
     },
     {
      "name": "Michael A. L. Johnson, MD",
-     "role": "Medical Affairs Advisor"
+     "role": "Medical Advisor"
+    },
+    {
+     "name": "Andy Page",
+     "role": "CEO"
     }
    ],
    "technology": "The device is worn on the forehead with a magnetic electrode connection that auto-aligns in place. It sends precise electrical pulses to the trigeminal nerve, which the company says reduces nerve sensitivity. Users can choose an intensity from a gentle vibration to a stronger tingling pulse, and the site describes it as a drug-free neuromodulation device.",
@@ -17700,8 +18456,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:37+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Andy Page": "https://www.prnewswire.com/news-releases/cefaly-marks-a-milestone-1-neuromodulation-device-prescribed-by-veterans-health-administration-providers-302602330.html",
+    "Michael A. L. Johnson, MD": "https://www.prnewswire.com/news-releases/cefaly-marks-a-milestone-1-neuromodulation-device-prescribed-by-veterans-health-administration-providers-302602330.html"
+   }
+  },
+  "city": "Grâce-Hollogne",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "ceregate",
@@ -18244,16 +19006,11 @@
   "profile": {
    "hq_city": "",
    "hq_country": "UK",
-   "ceo": "Ben Woodington, PhD",
+   "ceo": "",
    "founders": [
-    "Dr. Ben Woodington",
     "Dr. Elise Jenkins"
    ],
    "leadership": [
-    {
-     "name": "Ben Woodington, PhD",
-     "role": "Co-founder & CEO"
-    },
     {
      "name": "Elise Jenkins, PhD",
      "role": "Co-founder & CTO"
@@ -18273,6 +19030,14 @@
     {
      "name": "Jake Stroud, PhD",
      "role": "Neural Data Lead"
+    },
+    {
+     "name": "Ben Woodington, PhD",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Nicole Marino",
+     "role": "Director Finance and Strategy"
     }
    ],
    "technology": "Coherence is developing bioelectronic brain-computer interfaces, starting with the SOMA system, which consists of a small wireless implant, an over-ear wearable and a companion app. The devices are designed to sense the electrical activity of a patient's tumour and nervous system in real time and deliver targeted, adaptive stimulation intended to disrupt cancer's electrical signalling. AI models are meant to decode these signals, build longitudinal models of each tumour and tailor therapy to the individual patient.",
@@ -18311,8 +19076,18 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:49+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Ben Woodington, PhD": "https://www.coherenceneuro.com/team",
+    "Elise Jenkins, PhD": "https://www.coherenceneuro.com/team",
+    "Jason Miranda, PhD": "https://www.coherenceneuro.com/team",
+    "José Lepe": "https://www.coherenceneuro.com/team",
+    "Nicole Marino": "https://www.coherenceneuro.com/team",
+    "Hannah Claridge, PhD": "https://www.coherenceneuro.com/team",
+    "Jake Stroud, PhD": "https://www.coherenceneuro.com/team"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "connectoma-neurotech",
@@ -18783,9 +19558,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.electrocore.com/",
-  "lat": 37.0347,
-  "lng": -101.3334,
-  "location_precision": "country",
+  "lat": 40.9206,
+  "lng": -74.4942,
+  "location_precision": "city",
   "founded": "2005",
   "funding_stage": "Public",
   "modality": "VNS",
@@ -18800,16 +19575,17 @@
    "Theranica",
    "SecondWave Systems"
   ],
-  "careers_url": "https://www.electrocore.com/careers",
+  "careers_url": "https://www.electrocore.com/careers/",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "Joshua Lev (Co-CEO, President and CFO) and Michael Fox (Co-CEO, President and COO)",
+   "hq_city": "Rockaway, New Jersey",
+   "hq_country": "USA",
+   "ceo": "Michael Fox",
    "founders": [
     "Dr. Peter S. Staats (described as a co-founder)",
-    "Thomas J. Errico, MD (described as Founder, Chairman)"
+    "Thomas J. Errico, MD (described as Founder, Chairman)",
+    "Dr. Peter S. Staats, MD, MBA"
    ],
    "leadership": [
     {
@@ -18822,7 +19598,7 @@
     },
     {
      "name": "Dr. Peter S. Staats, MD, MBA",
-     "role": "Chief Medical Officer"
+     "role": "Co-founder, Chief Medical Officer"
     },
     {
      "name": "Seth Abrams",
@@ -18835,6 +19611,22 @@
     {
      "name": "Jennifer A. Hayes",
      "role": "Vice President, HR & Employee Success"
+    },
+    {
+     "name": "Thomas J. Errico, MD",
+     "role": "Founder, Chairman of the Board"
+    },
+    {
+     "name": "Jerod Mills",
+     "role": "Vice President, Information Technology"
+    },
+    {
+     "name": "Manny Marques",
+     "role": "General Manager"
+    },
+    {
+     "name": "Amanda Yanuklis",
+     "role": "Chief of Staff"
     }
    ],
    "technology": "The company's platform is non-invasive vagus nerve stimulation (nVNS), a form of bioelectronic medicine that uses electrical signals instead of drugs. The device is applied from outside the body to stimulate the vagus nerve, which the site says has been shown to help people with a range of disorders. The company describes its signal, treatment methods and non-invasive delivery as proprietary.",
@@ -18871,8 +19663,23 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:23:03+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Joshua Lev": "https://www.electrocore.com/about/leadership/",
+    "Michael Fox": "https://www.electrocore.com/about/leadership/",
+    "Thomas J. Errico, MD": "https://finviz.com/news/390145/electrocore-inc-appoints-joshua-lev-and-mike-fox-as-co-chief-executive-officers",
+    "Dr. Peter S. Staats, MD, MBA": "https://www.electrocore.com/about/leadership/",
+    "Seth Abrams": "https://www.electrocore.com/about/leadership/",
+    "Andy Brown": "https://www.electrocore.com/about/leadership/",
+    "Jennifer A. Hayes": "https://www.electrocore.com/about/leadership/",
+    "Jerod Mills": "https://www.electrocore.com/about/leadership/",
+    "Manny Marques": "https://www.electrocore.com/about/leadership/",
+    "Amanda Yanuklis": "https://www.electrocore.com/about/leadership/"
+   }
+  },
+  "careers_found_by": "audit",
+  "city": "Rockaway, New Jersey",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "encora-therapeutics",
@@ -20315,9 +21122,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.mobia.com",
-  "lat": 36.7396,
-  "lng": -88.7471,
-  "location_precision": "country",
+  "lat": 30.2653,
+  "lng": -97.7394,
+  "location_precision": "city",
   "founded": "2007",
   "funding_stage": "Public",
   "modality": "VNS",
@@ -20333,12 +21140,12 @@
    "Mainstay Medical",
    "ElectroCore"
   ],
-  "careers_url": "https://www.mobia.com/careers/",
+  "careers_url": "https://ats.rippling.com/mobiamedical/jobs",
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Austin",
+   "hq_country": "USA",
    "ceo": "Richard Foust",
    "founders": [
     "Jordan Curnes",
@@ -20368,6 +21175,18 @@
     {
      "name": "Chase Leavitt",
      "role": "General Counsel"
+    },
+    {
+     "name": "Jordan Curnes",
+     "role": "Co-Founder"
+    },
+    {
+     "name": "Prashant Rawat",
+     "role": "Chief Operating Officer"
+    },
+    {
+     "name": "Swaril Mathur",
+     "role": "Vice President, Strategy and Growth"
     }
    ],
    "technology": "Mobia's Vivistim Paired VNS platform stimulates the vagus nerve, a nerve that runs through the neck, during rehabilitation. Each stimulation is timed to be paired with functional arm activities. The company says this pairing is meant to drive neuroplasticity, helping the brain form and strengthen motor connections that can improve arm function in chronic stroke survivors.",
@@ -20391,8 +21210,22 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:23:36+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Richard Foust": "https://www.mobia.com/leadership-team/",
+    "Jordan Curnes": "https://www.mobia.com/leadership-team/",
+    "Navzer Engineer, MD, PhD": "https://www.mobia.com/leadership-team/",
+    "Bunker Curnes": "https://www.mobia.com/leadership-team/",
+    "Prashant Rawat": "https://www.mobia.com/leadership-team/",
+    "Doug Ellison": "https://www.mobia.com/leadership-team/",
+    "Steffanie Cook": "https://www.mobia.com/leadership-team/",
+    "Chase Leavitt": "https://www.mobia.com/leadership-team/",
+    "Swaril Mathur": "https://www.mobia.com/leadership-team/"
+   }
+  },
+  "careers_found_by": "audit",
+  "city": "Austin",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "motif-neurotech",
@@ -22316,7 +23149,12 @@
    "hq_country": "USA",
    "ceo": "",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Patrick Williams",
+     "role": "Chief Financial Officer"
+    }
+   ],
    "technology": "The RNS System is an implanted, brain-responsive neuromodulation device. It monitors the brain's electrical activity and detects the abnormal activity that precedes seizures, then delivers treatment directly at the seizure source. It also records EEG data that clinicians can review to track seizure trends and triggers.",
    "products": [
     {
@@ -22345,8 +23183,12 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:24:19+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Patrick Williams": "https://www.fool.com/earnings/call-transcripts/2026/03/03/neuropace-npce-q4-2025-earnings-call-transcript/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "neurosigma",
@@ -23762,9 +24604,21 @@
   "profile": {
    "hq_city": "",
    "hq_country": "USA",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Nader Yaghoubi",
+   "founders": [
+    "Nader Yaghoubi",
+    "Zaghloul Ahmed"
+   ],
+   "leadership": [
+    {
+     "name": "Nader Yaghoubi",
+     "role": "President, CEO and Co-Founder"
+    },
+    {
+     "name": "Zaghloul Ahmed",
+     "role": "Scientific Founder (consultant, SAB member)"
+    }
+   ],
    "technology": "PathMaker's approach is multi-site direct current stimulation (Multi-Site DCS), a non-invasive form of neuromodulation delivered from outside the body. The company says it is designed to suppress overactive neurons and activate the cell's protein-degradation pathways. The stated goal is to restore damaged neural pathways by normalizing overactivity and reducing protein aggregation in motor neurons.",
    "products": [
     {
@@ -23791,8 +24645,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:24:50+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Nader Yaghoubi": "https://pmneuro.com/about-us/management-team/",
+    "Zaghloul Ahmed": "https://pmneuro.com/about-us/management-team/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "platoscience",
@@ -23922,9 +24781,18 @@
   "profile": {
    "hq_city": "Heidelberg",
    "hq_country": "Germany",
-   "ceo": "",
+   "ceo": "Karl Stoklosa",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Karl Stoklosa",
+     "role": "CEO & Managing Director"
+    },
+    {
+     "name": "Michael Tittelbach",
+     "role": "CTO & Managing Director"
+    }
+   ],
    "technology": "PRECISIS develops bioelectronic therapies that act on the brain itself. Its EASEE® system is a minimally invasive neurostimulation device implanted under the scalp. It delivers stimulation at the area where seizures originate, without touching the brain tissue.",
    "products": [
     {
@@ -23944,8 +24812,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:24:51+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Karl Stoklosa": "https://precisis.de/en/precisis-neuromodulation-innovation-for-epilepsy/",
+    "Michael Tittelbach": "https://precisis.de/en/precisis-neuromodulation-innovation-for-epilepsy/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "presidio-medical",
@@ -24344,9 +25217,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.saludamedical.com/international/",
-  "lat": -28.4185,
-  "lng": 149.9999,
-  "location_precision": "country",
+  "lat": 39.1498,
+  "lng": -86.5271,
+  "location_precision": "city",
   "founded": "2011",
   "funding_stage": "Public",
   "modality": "SCS",
@@ -24370,11 +25243,32 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 23,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
+   "hq_city": "Bloomington",
+   "hq_country": "United States",
+   "ceo": "Mike Mathias",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Mike Mathias",
+     "role": "President & Chief Executive Officer"
+    },
+    {
+     "name": "James Erickson",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Dean Karantonis",
+     "role": "Chief Technology Officer"
+    },
+    {
+     "name": "David First",
+     "role": "Chief People Officer"
+    },
+    {
+     "name": "Kristin Caplice",
+     "role": "Chief Legal Officer"
+    }
+   ],
    "technology": "The Evoke System is a spinal cord stimulation (SCS) system that directly records the spinal cord's physiological response to stimulation, using Evoked Compound Action Potentials (ECAPs). Rather than relying only on settings chosen by feel, it senses and measures that response and adjusts stimulation on every pulse. The company says this replaces guesswork with objective measurement during pain therapy.",
    "products": [
     {
@@ -24400,8 +25294,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:25:03+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Mike Mathias": "https://www.saludamedical.com/international/investor-relations/",
+    "James Erickson": "https://www.saludamedical.com/international/investor-relations/",
+    "Dean Karantonis": "https://www.saludamedical.com/international/investor-relations/",
+    "David First": "https://www.saludamedical.com/international/investor-relations/",
+    "Kristin Caplice": "https://www.saludamedical.com/international/investor-relations/"
+   }
+  },
+  "city": "Bloomington",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "salvia-bioelectronics",
@@ -25297,11 +26200,11 @@
    "leadership": [
     {
      "name": "Sreekanth Chalasani, PhD",
-     "role": "Co-Founder; Professor at the Salk Institute for Biological Sciences, a pioneer in sonogenetics research"
+     "role": "Co-Founder; Salk Institute scientist who discovered sonogenetics, lead PI on the ARPA-H award"
     },
     {
      "name": "Venkat Reddy, PhD",
-     "role": "Co-Founder; Chief Scientific Officer of General Inception"
+     "role": "Co-Founder (Chief Scientific Officer of General Inception)"
     },
     {
      "name": "Sara Jones, PhD",
@@ -25335,8 +26238,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:25:25+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Sreekanth Chalasani, PhD": "https://biopharmaboardroom.com/news/2/4562/sononeu-emerges-from-stealth-to-advance-sonogenetics-as-a-breakthrough-drug-free-therapeutic-modality.html",
+    "Venkat Reddy, PhD": "https://biopharmaboardroom.com/news/2/4562/sononeu-emerges-from-stealth-to-advance-sonogenetics-as-a-breakthrough-drug-free-therapeutic-modality.html"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "sooma-medical",
@@ -26837,9 +27745,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.alljoined.com/",
-  "lat": 39.5565,
-  "lng": -96.7817,
-  "location_precision": "country",
+  "lat": 37.7687,
+  "lng": -122.4211,
+  "location_precision": "city",
   "founded": "2023",
   "funding_stage": "Seed",
   "modality": "EEG",
@@ -26862,11 +27770,18 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 5,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "San Francisco",
+   "hq_country": "USA",
+   "ceo": "Jonathan Xu",
+   "founders": [
+    "Jonathan Xu"
+   ],
+   "leadership": [
+    {
+     "name": "Jonathan Xu",
+     "role": "Founder & CEO"
+    }
+   ],
    "technology": "Alljoined builds non-invasive brain-computer interfaces that read neural signals, mainly EEG recorded with consumer-grade hardware, to decode what a person is seeing or feeling. Its ENIGMA model learns a shared visual representation across many brains, so it can adapt to a new user in minutes rather than hours. The company describes the goal as an interface that captures human thought and state of mind so AI systems can stay aligned with user needs and intentions.",
    "products": [
     {
@@ -26901,8 +27816,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:25:53+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Jonathan Xu": "https://glitchwire.com/news/a-san-francisco-startup-says-it-can-tell-what-youre-looking/article.md"
+   }
+  },
+  "city": "San Francisco",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "anthriq",
@@ -27023,9 +27943,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.arborneuroscience.org",
-  "lat": 39.6728,
-  "lng": -93.6295,
-  "location_precision": "country",
+  "lat": 37.7911,
+  "lng": -122.4175,
+  "location_precision": "city",
   "founded": "2023",
   "funding_stage": "Non-dilutive",
   "modality": "Ultrasound",
@@ -27049,18 +27969,20 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 33,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
+   "hq_city": "San Francisco",
+   "hq_country": "USA",
+   "ceo": "Rui Costa",
    "founders": [
     "Sumner Norman",
     "Tyson Aflalo",
-    "Will Biederman"
+    "Will Biederman",
+    "Philip Sabes",
+    "Anastasia Gamick"
    ],
    "leadership": [
     {
      "name": "Philip Sabes",
-     "role": "Leads Arbor (\"led by\"); former UCSF professor and co-founder of Neuralink"
+     "role": "CEO (leads Arbor); former UCSF professor and Neuralink co-founder"
     },
     {
      "name": "Whitney Griggs",
@@ -27073,6 +27995,18 @@
     {
      "name": "Rui Costa",
      "role": "Board member; CEO of the Allen Institute"
+    },
+    {
+     "name": "Sumner Norman",
+     "role": "Co-founder (Forest Neurotech, now Arbor Neuroscience)"
+    },
+    {
+     "name": "Tyson Aflalo",
+     "role": "Co-founder (Forest Neurotech, now Arbor Neuroscience)"
+    },
+    {
+     "name": "Will Biederman",
+     "role": "Co-founder (Forest Neurotech, now Arbor Neuroscience)"
     }
    ],
    "technology": "\"Arbor's approach is neuromodulation: delivering electrical, magnetic, or ultrasonic energy into targeted brain circuits to change their activity. Its instruments are meant to intervene in those circuits and measure how they respond, with repeated intervention and measurement in the same individuals over months. The work builds on Forest Neurotech's ultrasound platform, and models are meant to map symptoms to circuits and guide where to intervene next.\"",
@@ -27094,8 +28028,19 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:25:59+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Philip Sabes": "https://www.arborneuroscience.org/introducing-arbor.html",
+    "Whitney Griggs": "https://www.arborneuroscience.org/about.html",
+    "Sumner Norman": "https://www.arborneuroscience.org/about.html",
+    "Tyson Aflalo": "https://www.arborneuroscience.org/about.html",
+    "Will Biederman": "https://www.arborneuroscience.org/about.html",
+    "Anastasia Gamick": "https://www.arborneuroscience.org/about.html",
+    "Rui Costa": "https://www.arborneuroscience.org/about.html"
+   }
+  },
+  "city": "San Francisco",
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "arctop",
@@ -27490,9 +28435,21 @@
   "profile": {
    "hq_city": "Zaragoza",
    "hq_country": "Spain",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "María López",
+   "founders": [
+    "María López",
+    "Javier Mínguez"
+   ],
+   "leadership": [
+    {
+     "name": "María López",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Javier Mínguez",
+     "role": "Co-founder & Chief Scientific Officer"
+    }
+   ],
    "technology": "Bitbrain builds wireless and mobile EEG and body-sensing devices that record brain and physiological signals, such as ExG, galvanic skin response and blood volume pulse, often with several sensor types in one unit. Its software platforms synchronize data collection across more than 15 sensor modalities and then analyse the recordings, using AI-driven processing, to compute emotional, cognitive and behavioral metrics. The devices are designed to be easy to use outside the laboratory for research and applied projects.",
    "products": [
     {
@@ -27528,8 +28485,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:33:47+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "María López": "https://www.fundacionbankinter.org/en/?p=21008",
+    "Javier Mínguez": "https://www.fundacionbankinter.org/en/?p=9839"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "brainbit",
@@ -27620,10 +28582,10 @@
   "status": "active",
   "parent": null,
   "website": "https://brainqtech.com/",
-  "city": null,
-  "lat": 31.8,
-  "lng": 35.0154,
-  "location_precision": "country",
+  "city": "Jerusalem",
+  "lat": 31.774,
+  "lng": 35.245,
+  "location_precision": "city",
   "founded": "2016",
   "funding_stage": "Series B",
   "modality": "Software",
@@ -27643,8 +28605,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Jerusalem",
+   "hq_country": "Israel",
    "ceo": "Yotam Drechsler",
    "founders": [
     "Yotam Drechsler",
@@ -27670,10 +28632,6 @@
     {
      "name": "Prof. Esther Shohami",
      "role": "Chief Scientific Officer & Co-founder"
-    },
-    {
-     "name": "Kevin Sheth",
-     "role": "Advisory Board"
     }
    ],
    "technology": "BRAIN.Q uses artificial intelligence to analyze datasets of brain network activity and distill recurring neural activity patterns. These predefined patterns are then delivered to the patient through a wearable device (a helmet) that applies tailored, low-intensity, low-frequency electromagnetic stimulation. The stated aim is to support and speed up the brain's relearning of lost functions after stroke.",
@@ -27701,10 +28659,17 @@
    "people_linkedin": {
     "Yotam Drechsler": "https://www.linkedin.com/in/yotam-drechsler-6527b121",
     "Amir Salhuv": "https://www.linkedin.com/in/amirsalhuv",
-    "Prof. Esther Shohami": "https://www.linkedin.com/in/esther-shohami-3159b54",
-    "Kevin Sheth": "https://www.linkedin.com/in/kevin-sheth-274a8a4"
+    "Prof. Esther Shohami": "https://www.linkedin.com/in/esther-shohami-3159b54"
+   },
+   "people_sources": {
+    "Yotam Drechsler": "https://brainqtech.com/about",
+    "Amir Salhuv": "https://brainqtech.com/about",
+    "Prof. Esther Shohami": "https://brainqtech.com/about",
+    "Jeffrey L. Saver, MD": "https://brainqtech.com/about",
+    "Stacey Pugh": "https://brainqtech.com/about"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "cambridge-neurotech",
@@ -28255,10 +29220,10 @@
   "status": "active",
   "parent": null,
   "website": "https://www.constellation.io",
-  "city": null,
-  "lat": 38.6142,
-  "lng": -101.3479,
-  "location_precision": "country",
+  "city": "San Francisco",
+  "lat": 37.7787,
+  "lng": -122.3943,
+  "location_precision": "city",
   "founded": "Unknown",
   "funding_stage": "Seed",
   "modality": "Multimodal",
@@ -28280,7 +29245,12 @@
    "token": "constellation"
   },
   "open_jobs_at_detection": 7,
-  "ats_found_by": "probe"
+  "ats_found_by": "probe",
+  "profile": {
+   "hq_city": "San Francisco",
+   "hq_country": "USA"
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "control-bionics",
@@ -29019,9 +29989,16 @@
   "profile": {
    "hq_city": "Cambridge",
    "hq_country": "UK",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Michael Domarkas",
+   "founders": [
+    "Michael Domarkas"
+   ],
+   "leadership": [
+    {
+     "name": "Michael Domarkas",
+     "role": "Founder & CEO"
+    }
+   ],
    "technology": "Frontier grows large-scale living neuronal tissue in culture, using a tissue-culture approach that it says gets past the vascularisation limit that has kept wetware near 1M neurones. The biological networks learn in real time and keep memory at the cellular level. Third parties train on the systems through a training platform that sits above backprop, supported by the company's substrate, interfacing and cloud infrastructure.",
    "products": [],
    "conditions": [
@@ -29037,8 +30014,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:34:20+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {
+    "Michael Domarkas": "https://www.linkedin.com/in/michael-domarkas"
+   },
+   "people_sources": {
+    "Michael Domarkas": "https://www.ycombinator.com/companies/frontier-computing"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "general-sense",
@@ -29153,9 +30136,38 @@
   "profile": {
    "hq_city": "Cleveland, OH",
    "hq_country": "USA",
-   "ceo": "",
+   "ceo": "Robert N. Schmidt",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Robert N. Schmidt",
+     "role": "Chairman of the Board and CEO"
+    },
+    {
+     "name": "Dustin Heldman",
+     "role": "President and COO"
+    },
+    {
+     "name": "Brian Kolkowski",
+     "role": "Executive Vice President, General Counsel"
+    },
+    {
+     "name": "Robert Schroeter",
+     "role": "Financial Controller"
+    },
+    {
+     "name": "Philip Pastor",
+     "role": "Director, Software Engineering"
+    },
+    {
+     "name": "Matthew Tarler",
+     "role": "Director, Quality and Regulatory"
+    },
+    {
+     "name": "Rabie Fadil",
+     "role": "Senior Biomedical Engineering Researcher"
+    }
+   ],
    "technology": "The company builds bioinstrumentation: wireless, body-worn sensors and monitors that capture physiological signals and send them to software for display, processing, and analysis. Its Kinesia systems assess movement symptoms through clinical, home, and web-based assessments so that changes in symptoms over time can be tracked. The BioRadio is a compact, user-worn wireless device used for general-purpose data acquisition.",
    "products": [
     {
@@ -29192,8 +30204,18 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:34:26+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Robert N. Schmidt": "https://www.glneurotech.com/about/company-info/",
+    "Dustin Heldman": "https://www.glneurotech.com/about/company-info/",
+    "Brian Kolkowski": "https://www.glneurotech.com/about/company-info/",
+    "Robert Schroeter": "https://www.glneurotech.com/about/company-info/",
+    "Philip Pastor": "https://www.glneurotech.com/about/company-info/",
+    "Matthew Tarler": "https://www.glneurotech.com/about/company-info/",
+    "Rabie Fadil": "https://www.glneurotech.com/about/company-info/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "g-tec",
@@ -29554,10 +30576,10 @@
   "status": "active",
   "parent": null,
   "website": "https://karavela.ai/",
-  "city": null,
-  "lat": 46.3968,
-  "lng": 0.7279,
-  "location_precision": "country",
+  "city": "Paris",
+  "lat": 48.8481,
+  "lng": 2.3132,
+  "location_precision": "city",
   "founded": "2025",
   "funding_stage": "Pre-seed",
   "modality": "Software",
@@ -29577,11 +30599,28 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Paris",
+   "hq_country": "France",
    "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "founders": [
+    "Alexis Thual",
+    "Charles Maussion",
+    "Bertrand Thirion"
+   ],
+   "leadership": [
+    {
+     "name": "Alexis Thual",
+     "role": "Co-founder (publication director)"
+    },
+    {
+     "name": "Charles Maussion",
+     "role": "Co-founder"
+    },
+    {
+     "name": "Bertrand Thirion",
+     "role": "Co-founder"
+    }
+   ],
    "technology": "Karavela uses next-generation magnetic resonance imaging (MRI) to record brain activity while healthy participants perform naturalistic tasks. The resulting large dataset of brain dynamics is used to train a foundation model that learns what is common and what differs across individuals. The company's stated aim is to use these models to support AI-enhanced clinical trials in psychiatry and neurology and to advance brain decoding.",
    "products": [
     {
@@ -29610,8 +30649,17 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:34:36+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {
+    "Alexis Thual": "https://www.linkedin.com/in/alexisthual",
+    "Charles Maussion": "https://www.linkedin.com/in/charles-maussion"
+   },
+   "people_sources": {
+    "Alexis Thual": "https://www.daphni.com/portfolio/karavela",
+    "Charles Maussion": "https://www.daphni.com/portfolio/karavela",
+    "Bertrand Thirion": "https://www.daphni.com/portfolio/karavela"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "koniku",
@@ -29983,9 +31031,34 @@
   "profile": {
    "hq_city": "Zurich",
    "hq_country": "Switzerland",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "Urs Frey",
+   "founders": [
+    "Urs Frey",
+    "Jan Müller",
+    "Marie Obien"
+   ],
+   "leadership": [
+    {
+     "name": "Urs Frey",
+     "role": "CEO & Co-founder"
+    },
+    {
+     "name": "Jan Müller",
+     "role": "CTO & Co-founder"
+    },
+    {
+     "name": "Marie Obien",
+     "role": "Chief Commercial Officer & Co-founder"
+    },
+    {
+     "name": "Marcel Suter",
+     "role": "VP Operations"
+    },
+    {
+     "name": "Kim Schwendener",
+     "role": "Head of HR and Finance"
+    }
+   ],
    "technology": "MaxWell's platforms use high-density microelectrode arrays (HD-MEAs), chips with a very large number of tiny electrodes on which cells such as neurons or organoids are grown. The electrodes pick up the electrical signals cells produce, at high spatial and temporal resolution, and can also deliver stimulation. This lets researchers observe activity from whole neuronal populations down to subcellular dynamics in in-vitro models.",
    "products": [
     {
@@ -30018,8 +31091,16 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:34:44+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Urs Frey": "https://www.mxwbio.com/our-people",
+    "Jan Müller": "https://www.mxwbio.com/our-people",
+    "Marie Obien": "https://www.mxwbio.com/our-people",
+    "Marcel Suter": "https://www.mxwbio.com/our-people",
+    "Kim Schwendener": "https://www.mxwbio.com/our-people"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "mesotron",
@@ -30206,10 +31287,10 @@
   "status": "active",
   "parent": null,
   "website": "https://mintneuro.com/",
-  "city": null,
-  "lat": 53.7022,
-  "lng": -1.6841,
-  "location_precision": "country",
+  "city": "London",
+  "lat": 51.5038,
+  "lng": -0.1302,
+  "location_precision": "city",
   "founded": "2022",
   "funding_stage": "Non-dilutive",
   "modality": "Intracortical",
@@ -30229,16 +31310,18 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "London",
+   "hq_country": "UK",
    "ceo": "Dorian Haci",
    "founders": [
-    "Dorian Haci"
+    "Dorian Haci",
+    "Andrew Jackson",
+    "Tim Denison"
    ],
    "leadership": [
     {
      "name": "Dorian Haci",
-     "role": "Chief Executive Officer"
+     "role": "Chief Executive Officer & Co-founder"
     },
     {
      "name": "Timothy Constandinou",
@@ -30246,11 +31329,11 @@
     },
     {
      "name": "Andrew Jackson",
-     "role": "Chief Scientific Officer"
+     "role": "Chief Scientific Officer & Co-founder"
     },
     {
      "name": "Tim Denison",
-     "role": "Chair"
+     "role": "Chair & Co-founder"
     },
     {
      "name": "Ian Williams",
@@ -30259,6 +31342,10 @@
     {
      "name": "Jonathan Casey",
      "role": "VP of Operations and Quality"
+    },
+    {
+     "name": "Georgina Toumazou",
+     "role": "Senior HR Manager"
     }
    ],
    "technology": "MintNeuro designs small, ultra-low-power integrated circuits (chips) meant to sit inside the body or be worn on it as part of neural devices. The chips acquire neural signals such as EEG, EMG, ECoG and LFP, deliver electrical stimulation with built-in safety control, and process signals on the chip to reduce the amount of data sent out. They also handle power management and wireless data transfer.",
@@ -30293,8 +31380,17 @@
     "Tim Denison": "https://www.linkedin.com/in/tim-denison-ph-d-969b6b7",
     "Ian Williams": "https://www.linkedin.com/in/ian-williams-88b99137",
     "Jonathan Casey": "https://www.linkedin.com/in/jonathan-casey-70292088"
+   },
+   "people_sources": {
+    "Dorian Haci": "https://www.imperial.ac.uk/news/242172",
+    "Andrew Jackson": "https://mintneuro.com/",
+    "Tim Denison": "https://mintneuro.com/",
+    "Ian Williams": "https://mintneuro.com/",
+    "Jonathan Casey": "https://mintneuro.com/",
+    "Georgina Toumazou": "https://mintneuro.com/"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "navifus",
@@ -30390,10 +31486,10 @@
   "status": "active",
   "parent": null,
   "website": "https://netholabs.com/",
-  "city": null,
-  "lat": 52.7546,
-  "lng": 0.2906,
-  "location_precision": "country",
+  "city": "London",
+  "lat": 51.5246,
+  "lng": -0.1366,
+  "location_precision": "city",
   "founded": "2024",
   "funding_stage": "Seed",
   "modality": "Software",
@@ -30417,11 +31513,18 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 9,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "London",
+   "hq_country": "UK",
+   "ceo": "Catalin Mitelut",
+   "founders": [
+    "Catalin Mitelut"
+   ],
+   "leadership": [
+    {
+     "name": "Catalin Mitelut",
+     "role": "Founder & CEO"
+    }
+   ],
    "technology": "Netholabs' systems continuously collect neural and behavioral data from living mammals, including humans. The company turns this data into cross-species datasets that capture how biological systems perceive, learn, adapt and act over time. These datasets are used to build foundation models of living organisms.",
    "products": [
     {
@@ -30451,8 +31554,12 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:34:56+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Catalin Mitelut": "https://os.pl.xyz/members/clw5ak4ee000nxd02kwld3w3v"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "neuramatrix",
@@ -31218,10 +32325,10 @@
   "status": "active",
   "parent": null,
   "website": "https://orbitneuro.com/",
-  "city": null,
-  "lat": 32.6678,
-  "lng": -91.1119,
-  "location_precision": "country",
+  "city": "San Francisco",
+  "lat": 37.7895,
+  "lng": -122.4207,
+  "location_precision": "city",
   "founded": "2024",
   "funding_stage": "Pre-seed",
   "modality": "Software",
@@ -31242,7 +32349,32 @@
    "token": "orbit"
   },
   "careers_status": "ats",
-  "open_jobs_at_detection": 6
+  "open_jobs_at_detection": 6,
+  "profile": {
+   "ceo": "Akshat Sharma",
+   "founders": [
+    "Akshat Sharma",
+    "Dipanshu Gandhi"
+   ],
+   "leadership": [
+    {
+     "name": "Akshat Sharma",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Dipanshu Gandhi",
+     "role": "Co-founder & CTO"
+    }
+   ],
+   "people_sources": {
+    "Akshat Sharma": "https://www.joinef.com/companies/orbit/?pagenum=2",
+    "Dipanshu Gandhi": "https://www.joinef.com/companies/orbit/?pagenum=2"
+   },
+   "people_linkedin": {},
+   "hq_city": "San Francisco",
+   "hq_country": "USA"
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "oymotion-technology",
@@ -31610,10 +32742,10 @@
   "status": "active",
   "parent": null,
   "website": "https://piramidal.ai",
-  "city": null,
-  "lat": 31.4666,
-  "lng": -96.2538,
-  "location_precision": "country",
+  "city": "New York",
+  "lat": 40.7027,
+  "lng": -74.0088,
+  "location_precision": "city",
   "founded": "2024",
   "funding_stage": "Seed",
   "modality": "Software",
@@ -31637,11 +32769,18 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 3,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "New York",
+   "hq_country": "USA",
+   "ceo": "Dimitris Fotis Sakellariou",
+   "founders": [
+    "Dimitris Fotis Sakellariou"
+   ],
+   "leadership": [
+    {
+     "name": "Dimitris Fotis Sakellariou",
+     "role": "Co-founder & CEO"
+    }
+   ],
    "technology": "Piramidal builds \"brain foundation models,\" large AI models pretrained on about 4 million hours of EEG (brain electrical recordings) and described as having 20B parameters. Because the representations are invariant, the models transfer across electrode montages, hardware, subjects and clinical conditions with little fine-tuning, and they need far fewer human labels for new tasks. The same underlying model powers the company's EEG products, including seizure detection and monitoring workflows.",
    "products": [
     {
@@ -31670,8 +32809,12 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:35:20+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Dimitris Fotis Sakellariou": "https://ycombinator.com/companies/piramidal"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "pison-technology",
@@ -31712,9 +32855,21 @@
   "profile": {
    "hq_city": "Boston",
    "hq_country": "USA",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "ceo": "David Cipoletta",
+   "founders": [
+    "David Cipoletta",
+    "Dexter Ang"
+   ],
+   "leadership": [
+    {
+     "name": "David Cipoletta",
+     "role": "CEO & Co-founder"
+    },
+    {
+     "name": "Dexter Ang",
+     "role": "Co-founder"
+    }
+   ],
    "technology": "Pison's wearable reads the electrical signals passing between the brain and the muscles, which the company calls electroneurography (ENG), and combines them with conventional body data. Its sensor suite and AI software continuously learn the wearer's nervous system to estimate cognitive state. The output is analytics on readiness, focus, fatigue and sleep, along with cognitive training.",
    "products": [
     {
@@ -31743,8 +32898,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:35:24+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "David Cipoletta": "https://pison.com/press-kit/",
+    "Dexter Ang": "https://pison.com/press-kit/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "prima-mente",
@@ -31756,10 +32916,10 @@
   "status": "active",
   "parent": null,
   "website": "https://www.primamente.com/",
-  "city": null,
-  "lat": 51.0904,
-  "lng": -1.5875,
-  "location_precision": "country",
+  "city": "London",
+  "lat": 51.4958,
+  "lng": -0.1238,
+  "location_precision": "city",
   "founded": "2023",
   "funding_stage": "Seed",
   "modality": "Software",
@@ -31783,11 +32943,23 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 1,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
-   "founders": [],
-   "leadership": [],
+   "hq_city": "London",
+   "hq_country": "UK",
+   "ceo": "Ravi Solanki",
+   "founders": [
+    "Ravi Solanki",
+    "Hannah Madan"
+   ],
+   "leadership": [
+    {
+     "name": "Ravi Solanki",
+     "role": "Co-founder & CEO"
+    },
+    {
+     "name": "Hannah Madan",
+     "role": "Co-founder & COO"
+    }
+   ],
    "technology": "Prima Mente describes itself as an AI biology company that generates its own biological data. It uses that data to build general-purpose biological foundation models, which are large AI models meant to be applied across many biology tasks. The company says it turns the resulting discoveries into research and clinical outcomes.",
    "products": [],
    "conditions": [
@@ -31800,8 +32972,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:35:24+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Ravi Solanki": "https://markets.financialcontent.com/wral/article/bizwire-2025-7-16-prima-mente-launches-pleiades-a-large-scale-human-whole-epigenome-foundation-model-with-clinical-applications-for-alzheimers-disease",
+    "Hannah Madan": "https://sxswlondon.com/speakers/hannah-madan-9ec1ba19"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "psyonic",
@@ -32297,10 +33474,10 @@
   "status": "active",
   "parent": null,
   "website": "https://starfishneuroscience.com",
-  "city": null,
-  "lat": 37.3539,
-  "lng": -85.3454,
-  "location_precision": "country",
+  "city": "Bellevue",
+  "lat": 47.6,
+  "lng": -122.1851,
+  "location_precision": "city",
   "founded": "2022",
   "funding_stage": "Unknown",
   "modality": "Others",
@@ -32324,13 +33501,10 @@
   "careers_status": "ats",
   "open_jobs_at_detection": 1,
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Bellevue",
+   "hq_country": "USA",
    "ceo": "",
-   "founders": [
-    "Rebekah Englishbee",
-    "Gabe Newell"
-   ],
+   "founders": [],
    "leadership": [
     {
      "name": "Rebekah Englishbee",
@@ -32339,22 +33513,6 @@
     {
      "name": "Gabe Newell",
      "role": "Co-founder"
-    },
-    {
-     "name": "Alan Degenhart",
-     "role": "Neuroengineer"
-    },
-    {
-     "name": "Anna Hegedus",
-     "role": "IT Architect"
-    },
-    {
-     "name": "Mark Murphy",
-     "role": "Neural Engineer"
-    },
-    {
-     "name": "Nicole Petersen",
-     "role": "Neuroscientist"
     }
    ],
    "technology": "The company develops minimally invasive interfaces that connect with the brain and body, including distributed neural interfaces, improved transcranial magnetic stimulation (TMS) instrumentation, and precision thermal modulation. The site describes these as foundational technologies meant to move new interaction methods from the lab into real-world use. The pages do not give further technical detail on how the devices work.",
@@ -32370,8 +33528,13 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:35:35+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Rebekah Englishbee": "https://starfishneuroscience.com/team/",
+    "Gabe Newell": "https://starfishneuroscience.com/team/"
+   }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "synchroni",
@@ -32858,10 +34021,10 @@
   "status": "active",
   "parent": null,
   "website": "http://www.xtrodes.com",
-  "city": null,
-  "lat": 31.5541,
-  "lng": 34.4009,
-  "location_precision": "country",
+  "city": "Herzliya",
+  "lat": 32.178,
+  "lng": 34.8461,
+  "location_precision": "city",
   "founded": "2019",
   "funding_stage": "Seed",
   "modality": "EEG",
@@ -32881,8 +34044,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Herzliya",
+   "hq_country": "Israel",
    "ceo": "Ziv Peremen, PhD",
    "founders": [],
    "leadership": [
@@ -32941,8 +34104,17 @@
     "Ilan Ron": "https://www.linkedin.com/in/ilan-ron",
     "Deganit Barak-Shinar, PhD": "https://www.linkedin.com/in/deganit-barak-shinar-b9726b44",
     "Guy Rosenthal": "https://www.linkedin.com/in/guy-rosenthal-b7247b16a"
+   },
+   "people_sources": {
+    "Ziv Peremen, PhD": "https://www.xtrodes.com/about",
+    "Prof. Yael Hanein, PhD": "https://www.xtrodes.com/about",
+    "Yoni Mizrahi": "https://www.xtrodes.com/about",
+    "Ilan Ron": "https://www.xtrodes.com/about",
+    "Deganit Barak-Shinar, PhD": "https://www.xtrodes.com/about",
+    "Guy Rosenthal": "https://www.xtrodes.com/about"
    }
-  }
+  },
+  "audited_at": "2026-12-16T10:43:42+00:00"
  },
  {
   "id": "zander-labs",

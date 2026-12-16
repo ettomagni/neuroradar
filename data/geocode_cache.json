@@ -525,5 +525,45 @@
  "chicago|usa": {
   "lat": 41.8756,
   "lng": -87.6244
+ },
+ "san mateo|usa": {
+  "lat": 37.4969,
+  "lng": -122.3331
+ },
+ "guilford|usa": {
+  "lat": 36.0876,
+  "lng": -79.7889
+ },
+ "fremont|usa": {
+  "lat": 37.5483,
+  "lng": -121.9886
+ },
+ "bloomington|united states": {
+  "lat": 39.167,
+  "lng": -86.5343
+ },
+ "nottingham|uk": {
+  "lat": 52.9534,
+  "lng": -1.1496
+ },
+ "rockaway, new jersey|usa": {
+  "lat": 40.9014,
+  "lng": -74.5138
+ },
+ "bellevue|usa": {
+  "lat": 47.6144,
+  "lng": -122.1923
+ },
+ "menlo park|usa": {
+  "lat": 37.452,
+  "lng": -122.178
+ },
+ "herzliya|israel": {
+  "lat": 32.1656,
+  "lng": 34.8469
+ },
+ "grâce-hollogne|belgium": {
+  "lat": 50.6323,
+  "lng": 5.4768
  }
 }

@@ -41,5 +41,656 @@
    "role closed: Prosthetist and/or Orthotist Clinician (CPO, Board Eligible) (Hanger Clinic clinical role (parent company Hanger), not a Coapt role)",
    "HQ: Chicago"
   ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "emotiv",
+  "summary": "Added founders Tan Le (CEO) and Geoff Mackellar (CTO), as listed on Emotiv's About page. Both Hanoi roles are still posted, and each now has its direct posting URL. Set HQ to San Francisco, USA, based on a SignalHire company profile.",
+  "changes": [
+   "+ Tan Le (Founder & CEO)",
+   "+ Geoff Mackellar (Co-Founder & CTO)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "karavela-ai",
+  "summary": "All 9 listed roles are still posted on jobs.karavela.ai. I added the direct link for each one, using the paths shown on the jobs board; I opened only the Lead Developer posting. I added the co-founders Alexis Thual, Charles Maussion and Bertrand Thirion (source: Daphni) and set the HQ to Paris, using the registered office at 198 avenue de France on the legal page.",
+  "changes": [
+   "+ Alexis Thual (Co-founder (publication director))",
+   "+ Charles Maussion (Co-founder)",
+   "+ Bertrand Thirion (Co-founder)",
+   "HQ: Paris"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "pathmaker-neurosystems",
+  "summary": "I closed the Research Operations Manager role (Providence, RI) because its posting now says it has been filled. I added the R&D Manager – France role in Paris, which is still posted on the company site, though it may be out of date. I also added the CEO/co-founder Nader Yaghoubi and scientific founder Zaghloul Ahmed from the management team page. I left the HQ city blank because the site lists Boston and Providence offices but doesn't say which is the headquarters.",
+  "changes": [
+   "+ Nader Yaghoubi (President, CEO and Co-Founder)",
+   "+ Zaghloul Ahmed (Scientific Founder (consultant, SAB member))",
+   "role closed: Research Operations Manager (The posting page (https://pmneuro.com/about-us/careers/research-operations-manager/) says \"Position has been filled.\")",
+   "role added: R&D Manager – France"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "precision-neuroscience",
+  "summary": "All 10 listed roles are still posted. The careers page loads them from Precision's Kula board (careers.kula.ai/precision-neuroscience), so I set that as the careers URL and gave each role its own posting link. I added 11 key people from the company's Our Vision page and an October 2026 press release, and set the HQ to New York (Wikipedia).",
+  "changes": [
+   "+ Michael Mager (Co-Founder & Chief Executive Officer)",
+   "+ Benjamin Rapoport (Co-Founder & Chief Science Officer)",
+   "+ Mark Hettick (Co-Founder & VP of Engineering)",
+   "+ Konstantinos Alataris (President)",
+   "+ Nate Pletcher (Chief Technology Officer)",
+   "+ Craig Mermel (Chief AI and Data Officer)",
+   "+ Mike Kaswan (Chief Financial Officer)",
+   "+ Jayme Strauss (Chief Clinical Officer)",
+   "+ Joel Greengrass (Chief People Officer)",
+   "+ Vanessa Tolosa (Senior Vice President, R&D Operations)",
+   "+ Katherine Neuenfeldt (Senior Vice President, Commercial Strategies)",
+   "careers page: https://careers.kula.ai/precision-neuroscience",
+   "HQ: New York"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "qmenta",
+  "summary": "Added three leaders from the About page: CEO/co-founder Vesna Prchkovska, CTO/co-founder Paulo Rodrigues and CFO David Fogel. Set the HQ to Boston, with the EU office in Barcelona. Closed both Barcelona roles because their Trakstar postings return 404 and the Trakstar board, now set as the careers URL, shows no open jobs.",
+  "changes": [
+   "+ Vesna Prchkovska (Chief Executive Officer & Co-Founder)",
+   "+ Paulo Rodrigues (Chief Technology Officer & Co-Founder)",
+   "+ David Fogel (Chief Financial Officer)",
+   "careers page: https://qmenta.hire.trakstar.com/",
+   "role closed: Senior Front-end Developer (The posting it links to (qmenta.hire.trakstar.com/jobs/fk0pd8f) returns 404, and QMENTA's Trakstar board shows 'No jobs available'. The qmenta.com/jobs page is out of date.)",
+   "role closed: Mid-level QA Engineer (The posting it links to (qmenta.hire.trakstar.com/jobs/fk0p4sm) returns 404, and QMENTA's Trakstar board shows 'No jobs available'. The qmenta.com/jobs page is out of date.)",
+   "HQ: Boston"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "synchron",
+  "summary": "All 7 listed roles are still posted on synchron.com/careers, so I added each one's direct ADP WorkforceNow link and its San Diego location. I added the key people from press releases: CEO and founder Tom Oxley, CTO Riki Banerjee, VP R&D Mark Brister and co-founder and board member Nick Opie. I set the HQ to New York, sourced from the 2024 press release.",
+  "changes": [
+   "+ Tom Oxley (CEO & Founder)",
+   "+ Riki Banerjee (Chief Technology Officer)",
+   "+ Mark Brister (VP R&D)",
+   "+ Nick Opie (Co-founder, Board member (former founding CTO))",
+   "HQ: New York"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "alljoined",
+  "summary": "Added founder and CEO Jonathan Xu, and set the HQ to San Francisco based on Glitchwire and Dealroom. All 8 listed roles still match the live Ashby board, and the careers link and ATS board are correct.",
+  "changes": [
+   "+ Jonathan Xu (Founder & CEO)",
+   "HQ: San Francisco"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "bitbrain",
+  "summary": "Added co-founders María López (CEO) and Javier Mínguez (CSO), using their Fundación Bankinter profiles as sources. The Business Developer (Ref. 001) role is still posted in Zaragoza on the careers page, so I added its direct application link. The careers page and HQ were already correct.",
+  "changes": [
+   "+ María López (Co-founder & CEO)",
+   "+ Javier Mínguez (Co-founder & Chief Scientific Officer)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "cala-health",
+  "summary": "All 9 listed roles are still posted on the Greenhouse board and nothing else is missing. I added 8 current leaders from calahealth.com's About page, including CEO Deanna Harshbarger, founder Kate Rosenbluth and CFO Kevin Strange. I set the HQ to San Mateo, CA, based on a 2022 report about the company's new headquarters.",
+  "changes": [
+   "+ Deanna Harshbarger (Chief Executive Officer)",
+   "+ Kate Rosenbluth, PhD (Founder, President & Chief Innovation Officer)",
+   "+ Kevin Strange (Chief Financial Officer)",
+   "+ Greg Schulte (VP of Technology)",
+   "+ Steve Higa (VP of Operations & Quality)",
+   "+ Alex Kent, PhD (VP of Research)",
+   "+ Julie Reese (VP of Sales & Therapy Success)",
+   "+ Laura Park (VP of Marketing)",
+   "HQ: San Mateo"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "constellation",
+  "summary": "All 8 listed roles are still posted on Constellation's Ashby board, and their locations and links are correct. I added the Ashby board as the careers URL and set the HQ to San Francisco: the postings say the company is based there, in the Mission District. I added no people because I couldn't confirm anyone's title; Avery Krieger is linked to Constellation, but no source I could open gives his role.",
+  "changes": [
+   "HQ: San Francisco"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "frontier-computing",
+  "summary": "I added founder and CEO Michael Domarkas, confirmed on Frontier Computing's Y Combinator page. frontier.site blocked automated access (HTTP 403), so I could not open the careers page. The 'Member of Technical Staff (Biological)' role in Cambridge, GB is still listed on YC, so I left it unchanged. I made no HQ changes, although YC lists the company's location as London.",
+  "changes": [
+   "+ Michael Domarkas (Founder & CEO)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "great-lakes-neurotech",
+  "summary": "I added 7 key people from the company's own team page, including CEO Robert N. Schmidt and President/COO Dustin Heldman. I gave the 4 roles in the careers page's \"Current Job Openings\" list their direct anchor links. Manufacturing Technician and Software Engineer are kept: they aren't in that list, but their full descriptions are still on the page and they aren't marked closed.",
+  "changes": [
+   "+ Robert N. Schmidt (Chairman of the Board and CEO)",
+   "+ Dustin Heldman (President and COO)",
+   "+ Brian Kolkowski (Executive Vice President, General Counsel)",
+   "+ Robert Schroeter (Financial Controller)",
+   "+ Philip Pastor (Director, Software Engineering)",
+   "+ Matthew Tarler (Director, Quality and Regulatory)",
+   "+ Rabie Fadil (Senior Biomedical Engineering Researcher)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "hemispheric",
+  "summary": "Added the co-founders, Hagai Lalazar (CEO) and Gidi Littwin (CTO), and set the HQ to Tel Aviv based on press coverage. All 11 listed roles are still posted on the Greenhouse board, with matching titles and locations.",
+  "changes": [
+   "+ Hagai Lalazar (Co-founder & CEO)",
+   "+ Gidi Littwin (Co-founder & CTO)",
+   "HQ: Tel Aviv"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "hyperfine",
+  "summary": "All 15 listed roles are still posted on the hyperfine53 Greenhouse board, so no role changes were needed. I added 7 key executives, including CEO Maria Sainz, founder Jonathan Rothberg, CFO Brett Hale, COO Thomas Teisseyre and CMO Edmond Knopp, plus the HQ (Guilford, CT), using public company-profile pages because Hyperfine's own leadership page could not be loaded.",
+  "changes": [
+   "+ Maria Sainz (President & CEO)",
+   "+ Jonathan M. Rothberg (Founder & Vice Chairman)",
+   "+ Brett Hale (Chief Administrative Officer & CFO)",
+   "+ Thomas Teisseyre (Chief Operating Officer)",
+   "+ Edmond Knopp (Chief Medical Officer)",
+   "+ Rafael O'Halloran (Vice President of Technology)",
+   "HQ: Guilford"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "kernel",
+  "summary": "All 5 listed roles are still posted on kernel.com/careers; I added direct posting URLs for each. I added Ryan Field as CEO (source: Milken Institute 2024 speaker page) and kept Bryan Johnson as founder, listing him once instead of twice. I set the HQ to Los Angeles from Wikipedia. The company's own site doesn't give a headquarters address, but it says its on-site roles and research sessions are in Culver City.",
+  "changes": [
+   "+ Ryan Field (CEO)",
+   "HQ: Los Angeles"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "maxwell-biosystems",
+  "summary": "Added 5 leaders from the company's Our People page: CEO Urs Frey, CTO Jan Müller, CCO Marie Obien (all co-founders), VP Operations Marcel Suter and Head of HR & Finance Kim Schwendener. All 3 listed roles are still posted on the careers page, so I added a direct link to each posting. HQ in Zurich is confirmed.",
+  "changes": [
+   "+ Urs Frey (CEO & Co-founder)",
+   "+ Jan Müller (CTO & Co-founder)",
+   "+ Marie Obien (Chief Commercial Officer & Co-founder)",
+   "+ Marcel Suter (VP Operations)",
+   "+ Kim Schwendener (Head of HR and Finance)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "merge-labs",
+  "summary": "Added the six co-founders (Altman, Blania, Herbig, Aflalo, Norman, Shapiro) from TechCrunch's January 2026 launch article; no sources give anyone an operating title such as CEO or CTO. All 31 roles come from Ashby, so none needed checking, and the careers page and Ashby board are correct. I left HQ blank because no source states it, even though every posted role is in Brisbane, CA.",
+  "changes": [
+   "+ Sam Altman (Co-founder & Board Member)",
+   "+ Alex Blania (Co-founder & Board Member)",
+   "+ Sandro Herbig (Co-founder & Board Member)",
+   "+ Tyson Aflalo (Co-founder & Board Member)",
+   "+ Sumner Norman (Co-founder & Board Member)",
+   "+ Mikhail Shapiro (Co-founder)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "netholabs",
+  "summary": "All 7 listed Ashby roles are still posted with the same locations, and the careers page and ATS board are correct. Added Founder & CEO Catalin Mitelut, sourced from the PL Network directory. Set the HQ to London, from the Companies House address of Netholabs Ltd (57 Bermondsey Street). Reported co-founders Jamie Boyd and Christian Larsen (COO) are left out because no page I could open confirmed them.",
+  "changes": [
+   "+ Catalin Mitelut (Founder & CEO)",
+   "HQ: London"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "neuralink",
+  "summary": "Added 5 key people with sources: Musk (CEO), Seo (President), Birchall (CFO), Zilis (operations) and McMullen (Head of Medical Affairs). Set HQ to Fremont, California, from Wikipedia. All listed roles came from the Greenhouse feed, so no role changes; the careers page and ATS board match Neuralink.",
+  "changes": [
+   "+ Elon Musk (Co-founder & CEO)",
+   "+ David McMullen (Head of Medical Affairs)",
+   "HQ: Fremont"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "neurocast",
+  "summary": "Both listed roles (ML engineer and Data engineer, medior, Amsterdam) are still posted on neurocast.ai/jobs; I added their direct posting URLs. I added founder and CEO Levie Hofstee, named in a May 2025 press release. The 2022 release named Bharat Tewarie as CEO, so I left him out because he does not appear to be current.",
+  "changes": [
+   "+ Levie Hofstee (Founder & CEO)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "neuroventis",
+  "summary": "Cascador Health bought Neuroventis (Helpilepsy and MigraineManager) in 2024 and then merged with moveUP in 2026. The Neuroventis website now redirects to cascador-moveup.com, so the careers page and Recruitee board are correct, and all 3 listed roles are still posted. I added the current leaders of Cascador/moveUP, including Neuroventis co-founder Jonathan Schreiber, now COO, and left the HQ city out because the company only says it has offices in Brussels and Ghent.",
+  "changes": [
+   "+ Philip Taillieu (Co-founder & CEO (Cascador/moveUP))",
+   "+ Ward Servaes (Co-founder & Chief Product Officer (Cascador/moveUP))",
+   "+ Jonathan Schreiber (Co-founder of Neuroventis; Chief Operating Officer (Cascador/moveUP))",
+   "+ Sven Van Segbroeck (Chief Technology Officer (Cascador/moveUP))",
+   "+ Ludo Ooms (Chief Financial Officer (Cascador/moveUP))",
+   "+ Charles-Eric Winandy (Chief Commercial / Revenue Officer (Cascador/moveUP))"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "nudge",
+  "summary": "Added three key people: Fred Ehrsam (CEO), Jeremy Barenholtz (President & CTO) and co-founder Quintin Frerichs. Set the HQ to San Francisco, USA. All of this comes from Contrary Research's company profile. The roles come straight from the company's own Ashby board, so none of them were marked [page] and none needed changing.",
+  "changes": [
+   "+ Fred Ehrsam (Co-founder & CEO)",
+   "+ Jeremy Barenholtz (President & CTO)",
+   "+ Quintin Frerichs (Co-founder)",
+   "HQ: San Francisco"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "orbit",
+  "summary": "All 5 listed Ashby roles are still posted, with San Francisco on-site locations and matching URLs, so no role changes. Added the founders Akshat Sharma (CEO) and Dipanshu Gandhi (CTO) from Entrepreneurs First's portfolio page. Set the HQ to San Francisco: Bouncewatch says San Francisco and all roles are on-site there, though Builtin lists Mumbai.",
+  "changes": [
+   "+ Akshat Sharma (Co-founder & CEO)",
+   "+ Dipanshu Gandhi (Co-founder & CTO)",
+   "HQ: San Francisco"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "piramidal",
+  "summary": "Both listed Greenhouse roles are still open in New York. Added the co-founders Dimitris Fotis Sakellariou (CEO) and Kris Pahuja, and set the HQ to New York, all from the Y Combinator profile. The careers URL now points to the Greenhouse board, because the piramidal.ai/join-us page doesn't list any roles.",
+  "changes": [
+   "+ Dimitris Fotis Sakellariou (Co-founder & CEO)",
+   "HQ: New York"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "precisis",
+  "summary": "All six listed roles are still posted on the Precisis careers page. I added the direct posting links on karriere-precisis.de and their locations. I also added the management named on the company's About page: CEO Karl Stoklosa and CTO Michael Tittelbach.",
+  "changes": [
+   "+ Karl Stoklosa (CEO & Managing Director)",
+   "+ Michael Tittelbach (CTO & Managing Director)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "prima-mente",
+  "summary": "Added Ravi Solanki (CEO, from a press release) and Hannah Madan (co-founder and COO, from her SXSW London speaker page); both co-founder titles come from search results. The press release says the company is based in San Francisco and London, so London is a likely HQ but not stated as one. The Ashby board still shows only the 'Join our Talent Pool' posting, so no role changes were made.",
+  "changes": [
+   "+ Ravi Solanki (Co-founder & CEO)",
+   "+ Hannah Madan (Co-founder & COO)",
+   "HQ: London"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "purple-gaze",
+  "summary": "All 5 listed roles are still posted on purplegaze.io/careers. They are all listed as Remote, so I added that location and each role's direct posting URL. The page gives the company address in Utrecht, which matches the HQ already listed. I added no people: the only leadership mentions (Kirill Korotaev as founder/CEO, on CB Insights and Emerce) came from pages that were blocked or wouldn't load when I opened them.",
+  "changes": []
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "sabi",
+  "summary": "All 9 listed Ashby roles are still posted, so nothing was closed or added. I added co-founder & CEO Rahul Chhabra and co-founder & CTO Atmadeep Banerjee from the funding press release, and set the careers page to the Ashby board. HQ is set to Palo Alto based on a news article, but the job postings are in San Francisco and the press release was issued from there, so HQ should be checked again.",
+  "changes": [
+   "+ Rahul Chhabra (Co-founder & CEO)",
+   "+ Atmadeep Banerjee (Co-founder & CTO)",
+   "HQ: Palo Alto"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "saluda-medical",
+  "summary": "Added Saluda's current six-person executive team from the company's investor relations page. Mike Mathias is now CEO, having replaced Barry Regan in September 2026. Listed HQ as Bloomington, MN, USA: the ASX-listed parent is Saluda Medical, Inc., and StockAnalysis gives this as its head office. The company's own site lists Bloomington (US) and Macquarie Park (Australia) offices without naming a headquarters, so the directory's country (Australia) may need checking. The roles come from BambooHR, not a [page] scrape, so they were left as listed.",
+  "changes": [
+   "+ Mike Mathias (President & Chief Executive Officer)",
+   "+ James Erickson (Chief Financial Officer)",
+   "+ Dean Karantonis (Chief Technology Officer)",
+   "+ David First (Chief People Officer)",
+   "+ Kristin Caplice (Chief Legal Officer)",
+   "HQ: Bloomington"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "sononeu",
+  "summary": "Press coverage of SonoNeu's April 2026 launch confirms both co-founders, Sreekanth Chalasani and Venkat Reddy. No CEO is named anywhere. sononeu.com blocked access (HTTP 403), so I couldn't verify the Program Development Manager role or Sara Jones's advisor role, and nothing was changed. The launch release is datelined Palo Alto, CA, but HQ was left blank because no source states it.",
+  "changes": []
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "uneeg-medical",
+  "summary": "Added 8 key people, led by CEO Martin Stenfeldt and COO Kim Andreas Jönsson, from UNEEG's own management page. Both listed roles are still posted in Allerød; I added their direct posting links and the full jobs list (/jobs) as the careers page. HQ (Borupvang 2, Allerød) was already correct.",
+  "changes": [
+   "+ Martin Stenfeldt (Chief Executive Officer)",
+   "+ Kim Andreas Jönsson (Chief Operating Officer)",
+   "+ Kim Heegaard Hansen (Senior Director, Technology)",
+   "+ Jonas Duun-Henriksen (Senior Director, AI & Science)",
+   "+ Martin Harding Lange (Senior Director, Finance)",
+   "+ Mette Borresen Haugaard (Partner, People & Culture)",
+   "+ Kristian Lykke Fick (Senior Director, Clinical & Market)",
+   "+ Camilla Wismar (Senior Director, Regulatory & Quality)",
+   "careers page: https://career.uneeg.com/jobs"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "wellumio",
+  "summary": "Wellumio's careers page now lists only two roles: Electronics Engineer (Mid to Senior) and MR Physicist (Pulse Sequence). The other 12 listed roles were marked closed, and the two remaining roles were given their direct posting URLs. Added co-founder and CEO Shieak Tzeng, sourced from a July 2026 funding article.",
+  "changes": [
+   "+ Shieak Tzeng (Co-founder & CEO)",
+   "role closed: Usability Engineering Specialist (Contract) (No longer posted on wellumio.com/careers (page lists only Electronics Engineer and MR Physicist))",
+   "role closed: Senior Software Engineer 2 (No longer posted on wellumio.com/careers)",
+   "role closed: Senior Cloud Developer & DevOps Engineer (No longer posted on wellumio.com/careers)",
+   "role closed: Senior Cloud DevOps Engineer (No longer posted on wellumio.com/careers)",
+   "role closed: Production Technician (with Purchasing Responsibilities) (No longer posted on wellumio.com/careers)",
+   "role closed: MR Hardware Physicist (No longer posted on wellumio.com/careers)",
+   "role closed: Engineering Technician 2 (No longer posted on wellumio.com/careers)",
+   "role closed: Engineering Technician 1 (No longer posted on wellumio.com/careers)",
+   "role closed: Engineering Intern (No longer posted on wellumio.com/careers)",
+   "role closed: Director of Product Development & Systems Engineering (No longer posted on wellumio.com/careers)",
+   "role closed: Cloud Developer (No longer posted on wellumio.com/careers)",
+   "role closed: Clinical Research and Ethics Coordinator (No longer posted on wellumio.com/careers)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "ampa-health",
+  "summary": "Confirmed Don Vaughn as co-founder and CEO and Jonathan Downar as co-founder. Dropped Owen Muir, who is listed as CSO of Radial Health, not Ampa staff. Set the HQ to Palo Alto and added Built In posting links for 6 roles; the Sr. Prototype Engineer and Android Engineer roles could not be checked because the careers page loads its roles dynamically, so they were left as they are.",
+  "changes": [
+   "- Owen Scott Muir, MD, DFAACA: Not Ampa staff and not a key role. A 2026 Ampa press release lists him as CSO and co-founder of Radial Health; at most he is an advisor.",
+   "HQ: Palo Alto"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "arbor-neurotech",
+  "summary": "The Lever board is shared by all Convergent Research organisations, so I closed the 20 listed roles that are outside its Arbor Neuroscience department. The 6 Arbor roles, all on-site in San Francisco, are still open. I also changed the careers URL to the Arbor-filtered board, updated Philip Sabes's role to CEO, and set the HQ to San Francisco based on where the roles are.",
+  "changes": [
+   "+ Sumner Norman (Co-founder (Forest Neurotech, now Arbor Neuroscience))",
+   "+ Tyson Aflalo (Co-founder (Forest Neurotech, now Arbor Neuroscience))",
+   "+ Will Biederman (Co-founder (Forest Neurotech, now Arbor Neuroscience))",
+   "HQ: San Francisco"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "brain-q",
+  "summary": "The leadership on the About page is unchanged. I combined Yotam Drechsler's three listings into one entry and removed advisory board member Kevin Sheth. Both listed roles are still posted, so I added their direct application links and more exact locations. The HQ is Jerusalem, at the Hebrew University's Edmund J. Safra Campus, according to the contact page.",
+  "changes": [
+   "- Kevin Sheth: Advisory board member only, not part of the company's leadership.",
+   "HQ: Jerusalem"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "blackrock-neurotech",
+  "summary": "The company's team page confirms Marcus Gerhardt (Co-Founder & CEO), Florian Solzbacher (Co-Founder & CSO), and co-chairmen Christian Angermayer and Tim Sievers, and adds CFO Thomas Thiele. HQ is Salt Lake City, UT, per the company's contact page. Job listings on the careers page and on Rippling, the company's job-ad system, load via a script that couldn't be read, and the Rippling links redirect to the careers page, so the listed roles were left unchanged.",
+  "changes": [
+   "+ Thomas Thiele (CFO)",
+   "HQ: Salt Lake City"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "cerca-magnetics",
+  "summary": "Confirmed the leadership on Cerca's team page, corrected the spelling to Philippe Marks and added Head of Finance Freya Jackson and Operations Manager George Caines. Marked the Finance Assistant role as closed because its Breathe HR posting says the vacancy is closed. Set HQ to Nottingham from the Companies House registered office.",
+  "changes": [
+   "+ Philippe Marks (Engineering Manager)",
+   "+ Freya Jackson (Head of Finance)",
+   "+ George Caines (Operations Manager)",
+   "role closed: Finance Assistant (The Breathe HR posting (https://hr.breathehr.com/v/finance-assistant-48586) says 'This vacancy has now been closed'. Its closing date was 30/11/2026.)",
+   "HQ: Nottingham"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "ceribell",
+  "summary": "Added 9 current key people from Ceribell's leadership page: CEO and co-founder Jane Chao, co-founder Josef Parvizi, the CTO, CFO, CRO, the SVPs of Engineering, Data Science and Operations, and the VP of People & Culture. All listed roles come from the Greenhouse feed, so none were marked [page]. The careers page, ATS board and HQ were left unchanged.",
+  "changes": [
+   "+ Jane Chao, PhD (President, CEO & Co-Founder)",
+   "+ Josef Parvizi, MD, PhD (Co-Founder & Director)",
+   "+ Raymond Woo, PhD (Chief Technology Officer)",
+   "+ Scott Blumberg (Chief Financial Officer)",
+   "+ Sean Manni (Chief Revenue Officer)",
+   "+ Alex Grant, PhD (SVP, Engineering)",
+   "+ Baharan Kamousi, PhD (SVP of Data Science)",
+   "+ Marc Gelnett (SVP, Operations)",
+   "+ Kim McKeon (VP, People & Culture)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "coherence-neuro",
+  "summary": "All 10 listed roles are still on the careers page, so I added their direct Notion posting URLs. I removed three duplicate founder entries and added Nicole Marino (Director Finance and Strategy) from the company's team page. I left the HQ city empty because no page I opened gives a city.",
+  "changes": [
+   "+ Ben Woodington, PhD (Co-founder & CEO)",
+   "+ Nicole Marino (Director Finance and Strategy)",
+   "- Ben Woodington, PhD · CEO: Duplicate entry. Merged into 'Ben Woodington, PhD · Co-founder & CEO'.",
+   "- Dr. Ben Woodington · founder: Duplicate entry. Merged into 'Ben Woodington, PhD · Co-founder & CEO'.",
+   "- Dr. Elise Jenkins · founder: Duplicate entry. Merged into 'Elise Jenkins, PhD · Co-founder & CTO'."
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "electrocore",
+  "summary": "Confirmed the listed leadership on electroCore's leadership page and press coverage of the co-CEO appointment. I also added Jerod Mills (VP IT), Manny Marques (GM) and Amanda Yanuklis (Chief of Staff). The HQ is set to Rockaway, NJ, from the contact page. The Production Supervisor role is left unchanged because the careers page loads its listings dynamically, so I couldn't check whether it is still open.",
+  "changes": [
+   "+ Thomas J. Errico, MD (Founder, Chairman of the Board)",
+   "+ Jerod Mills (Vice President, Information Technology)",
+   "+ Manny Marques (General Manager)",
+   "+ Amanda Yanuklis (Chief of Staff)",
+   "careers page: https://www.electrocore.com/careers/",
+   "HQ: Rockaway, New Jersey"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "lyeons-neurotech",
+  "summary": "The company's team page confirms all the people listed, so I merged Lucy Jung's three duplicate entries into one \"Founder & CEO\" entry. The Clinical Research & Evidence Associate role is still posted. I added its direct posting URL and its location, Cambridge, UK / Hybrid. LYEONS's careers page says the company is based in Cambridge, and the role posting says Cambridge, UK, so the HQ is Cambridge, UK, not the USA.",
+  "changes": [
+   "HQ: Cambridge"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "mintneuro",
+  "summary": "The leadership team on mintneuro.com matches the listing. I merged the three duplicate Dorian Haci entries into one (CEO & Co-founder) and added Georgina Toumazou, Senior HR Manager. HQ is set to London from the Companies House registered office of Mint Neurotechnologies Ltd. That address (125 Wood Street, EC2V) may be a registered office only rather than where the team works. The listed roles could not be checked because the Sense ATS board loads with JavaScript, so they are left unchanged.",
+  "changes": [
+   "+ Georgina Toumazou (Senior HR Manager)",
+   "HQ: London"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "mobia-medical",
+  "summary": "All 14 listed roles are still posted on Mobia's Rippling job board. I added each role's direct posting URL and set the careers URL to the Rippling board, because the custom careers page shows no listings when fetched. On the leadership page, I confirmed every listed person, merged the two Richard Foust entries into one, and added COO Prashant Rawat and VP Strategy & Growth Swaril Mathur. HQ is set to Austin, TX (2802 Flintrock Trace).",
+  "changes": [
+   "+ Jordan Curnes (Co-Founder)",
+   "+ Prashant Rawat (Chief Operating Officer)",
+   "+ Swaril Mathur (Vice President, Strategy and Growth)",
+   "careers page: https://ats.rippling.com/mobiamedical/jobs",
+   "HQ: Austin"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "neuropace",
+  "summary": "I added two key people. Joel Becker is President and CEO, as named in the November 2026 Q3 results filing (SEC 8-K). Patrick Williams is CFO, as named on the March 2026 earnings call. The careers page, Greenhouse board, Mountain View HQ and the Greenhouse roles look right and need no changes.",
+  "changes": [
+   "+ Patrick Williams (Chief Financial Officer)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "neuroxess",
+  "summary": "All 6 listed roles are still posted in Shanghai on the careers page, which has no per-job links (applications go to hr@neuroxess.com). Tiger H. Tao's two entries are merged into one, now titled Founder, CEO & Chief Scientist (Nov 2026 report). Former CEO Peng Lei was not added because he left at the end of 2025 to found Gestala.",
+  "changes": [
+   "- Dr. Tiger H. Tao: Duplicate entry. He is listed twice, so the two entries are merged into one: Founder, CEO & Chief Scientist (eastmoney, Nov 2026; the company's About page confirms he is the founder)."
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "oculogica",
+  "summary": "The team page confirms all listed people, so the duplicate entries for Rosina and Uzma Samadani were merged. The careers page still lists the EyeBOX 1099 sales rep role, which has no separate posting URL because applications go by email. HQ set to New Richmond, WI, from the FDA 510(k) record decided in June 2026.",
+  "changes": [
+   "+ Rosina Samadani, Ph.D. (CEO)",
+   "+ Uzma Samadani, M.D., Ph.D. (Founder and Scientific Advisor)",
+   "- Rosina Samadani, Ph.D. (duplicate 'CEO and Board of Advisors' entry): Duplicate of the CEO entry. She is listed once now.",
+   "- Uzma Samadani, M.D., Ph.D. (duplicate 'founder' entry): Duplicate of the 'Founder and Scientific Advisor' entry. She is listed once now."
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "pison-technology",
+  "summary": "Added co-founders David Cipoletta (CEO) and Dexter Ang, both taken from Pison's own press kit, which names Cipoletta as CEO at MWC 2026. The Lever postings API still lists the Director of Embedded Software role, so it stays open. The careers and ATS details are correct, and nothing else changed.",
+  "changes": [
+   "+ David Cipoletta (CEO & Co-founder)",
+   "+ Dexter Ang (Co-founder)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "starfish-neuroscience",
+  "summary": "Added Bellevue, WA as HQ. Distill Intelligence gives Bellevue as the HQ, and the Greenhouse posting is located there. Removed duplicate founder entries, and dropped four staff (Degenhart, Hegedus, Murphy, Petersen) because they are not key leadership roles, though all four are still on the team page. The Greenhouse board and its one General Application posting are confirmed and current.",
+  "changes": [
+   "+ Rebekah Englishbee (COO & Co-founder)",
+   "+ Gabe Newell (Co-founder)",
+   "- Rebekah Englishbee: Duplicate entry ('founder'); kept as COO & Co-founder per the team page",
+   "- Gabe Newell: Duplicate entry ('founder'); kept as Co-founder per the team page",
+   "- Alan Degenhart: Still on the team page as Neuroengineer, but this is not a key leadership role",
+   "- Anna Hegedus: Still on the team page as IT Architect, but this is not a key leadership role",
+   "- Mark Murphy: Still on the team page as Neural Engineer, but this is not a key leadership role",
+   "- Nicole Petersen: Still on the team page as Neuroscientist, but this is not a key leadership role",
+   "HQ: Bellevue"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "subtle-medical",
+  "summary": "Merged duplicate people entries and checked leadership against the company's About page; added CFO Stephen Unger, VP Operations, Head of AI and Head of Platform. Both listed roles are still posted; added their direct posting URLs and exact locations. Set HQ to Menlo Park, CA (the company's Menlo Park office and the June 2026 funding release dateline).",
+  "changes": [
+   "+ Stephen Unger (Chief Financial Officer)",
+   "+ Rudy Grant (VP Operations)",
+   "+ Mahmoud Mostapha (Head of AI)",
+   "+ Anand Shah (Head of Platform)",
+   "HQ: Menlo Park"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "synaptrix-labs",
+  "summary": "Added three founders: Aryan Govil (CEO) and Eric Yao (CTO), sourced from NYU Entrepreneurship, and Raghav Katoch (co-founder), sourced from Mark Cuban Companies. Changed the careers URL from the homepage to the Greenhouse board the company links to. Both listed roles are still posted.",
+  "changes": [
+   "+ Aryan Govil (Co-founder & CEO)",
+   "+ Eric Yao (Co-founder & CTO)",
+   "+ Raghav Katoch (Co-founder)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "x-trodes",
+  "summary": "The company's About page confirms all 6 leaders listed, and the duplicate Ziv Peremen entry is merged into one. The Clinical Application Specialist role is still posted on the applytojob board, so I added its direct posting URL. I set the HQ to Herzliya, Israel, based on the StartupIM profile.",
+  "changes": [
+   "HQ: Herzliya"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "i-braintech",
+  "summary": "The careers page still shows all 6 listed roles, but each one is marked \"COMING SOON\". None has a specific location or its own posting URL. The About page confirms the listed people, so the duplicate Konstantin Sonkin entry was merged. Third-party sources say the HQ is in Tel Aviv, but no page I could open confirmed it, so the HQ city is still unknown.",
+  "changes": [
+   "+ Dr. Konstantin Sonkin (CEO (Founder))",
+   "- Dr. Konstantin Sonkin: Duplicate entry (listed twice as CEO); merged into one."
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "alto-neuroscience",
+  "summary": "All 12 listed roles are still posted on Alto's Rippling ATS board, so I set that board as the careers URL (the company's own careers page shows no individual roles) and gave each role its direct posting URL. The leadership team and founders on the company's About page match the directory, with duplicate entries for Amit Etkin merged into one; nobody was removed.",
+  "changes": [
+   "+ Dan Segal (Co-founder and Strategic Advisor)",
+   "careers page: https://ats.rippling.com/alto-neuroscience-inc/jobs"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "brym",
+  "summary": "The company page confirms all six listed people. The three listed roles are still posted in Stockholm, so I added their direct posting URLs. Nils Hagberg is shown as CPO on the careers page but as CTO on the company page, so I kept the company page title (Co-Founder & CTO).",
+  "changes": []
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "beacon-biosignals",
+  "summary": "The leadership listed on beacon.bio/about matches the directory. I merged the duplicate entries and added Chief People Officer Jillian Moulton plus the VPs of Platform, Hardware and Quality. All 15 Greenhouse roles are still posted with matching locations. I set the HQ to Boston, USA, based on Built In Boston.",
+  "changes": [
+   "+ Jillian Moulton (Chief People Officer)",
+   "+ Ilan Goodman, PhD (VP of Platform)",
+   "+ Yongbo Wang (VP of Hardware)",
+   "+ Leticia Soto (VP of Quality)",
+   "HQ: Boston"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "braincheck",
+  "summary": "The leadership page still lists all six people we had, so I confirmed them, merged the duplicate Chris Loughlin entry into one, and added six more leaders: the President, CMO, CRO, VP Engineering, VP Operations and VP Product. The careers page sends applicants to the ATS board braincheckinc.applytojob.com, and its only opening is the remote Practice Manager role, so I added that posting's direct URL.",
+  "changes": [
+   "+ Steve Wardle (President)",
+   "+ Stephen Bekanich, MD (Chief Medical Officer)",
+   "+ Matt Cerullo (Chief Revenue Officer)",
+   "+ Danny McPherson (Vice President of Engineering)",
+   "+ Elaine Cannizzaro (Vice President of Operations)",
+   "+ Andrew Chen (Vice President of Product)",
+   "careers page: https://braincheckinc.applytojob.com/apply"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "brainscan",
+  "summary": "I closed all 3 listed roles. The jobs on brainscan.ai/careers are filler from a WordPress theme: fish-name text, demo salaries, a New York location and an apply link to demo.artureanec.com. Adam Rusin is confirmed as CEO (he was listed twice, so I kept one entry). I could not confirm Jan Cychnerski (CTO) or Dawid Chajec (CPO), but I found nothing showing they left, so I did not remove them.",
+  "changes": [
+   "role closed: Robotics engineer (Placeholder from a WordPress theme, not a real BrainScan job: fish-name filler text, US-style salaries and 401K benefits, an apply link to demo.artureanec.com, and a New York location for a company based in Gdansk.)",
+   "role closed: Machine learning engineer (Placeholder from a WordPress theme, not a real BrainScan job. It is listed twice on the careers page with the same 'Remote, New York' demo salary, and the template's apply link points to demo.artureanec.com.)",
+   "role closed: AI Research Scientist (Placeholder from a WordPress theme, not a real BrainScan job. It is listed twice on the careers page with the same 'New York $44-55.000/year' demo content.)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "brainscope",
+  "summary": "The three listed roles are still posted on brainscope.com/careers. I confirmed the leadership team on the About page, removed the duplicate Matt Adams entry and added Senior Scientific Advisor Carl Saab. The careers page says headquarters is in Rockville, MD, not Bethesda, but I didn't change the HQ because one is already listed.",
+  "changes": [
+   "+ Matt Adams (Chief Executive Officer)",
+   "+ Carl Saab, Ph.D. (Senior Scientific Advisor)",
+   "- Matt Adams: Duplicate entry (listed as both 'CEO' and 'Chief Executive Officer'); kept once as Chief Executive Officer."
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "cefaly",
+  "summary": "Andy Page is confirmed as CEO by a November 2025 press release, which also confirms Michael A. L. Johnson, MD as Medical Advisor; I removed the duplicate Andy Page entry. The three Breezy roles are all still posted. I added the HQ as Grâce-Hollogne (near Liège) from a third-party directory, but could not confirm the CTO (John Bradbury) or CFO (Vincent Denis) on any page I could open, so I left them out.",
+  "changes": [
+   "+ Andy Page (CEO)",
+   "- Andy Page: Listed twice; I kept one entry.",
+   "HQ: Grâce-Hollogne"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:43:42+00:00",
+  "company": "cerebriu",
+  "summary": "I merged the duplicate people entries and checked the leaders against Cerebriu's leadership page. I added Scott Evers (Chief Commercial Officer) from that page, and co-founders Erik Dam and Mads Nielsen from a Nordic Asian VC profile. Zac Durant (VP of Business Development) is only confirmed by contact-data sites, so I left him out but did not remove him. The Clinical Solutions Specialist role is still posted, so I added its direct link and EMEA location.",
+  "changes": [
+   "+ Scott Evers (Chief Commercial Officer)",
+   "+ Erik Dam (Co-founder)",
+   "+ Mads Nielsen (Co-founder)"
+  ]
  }
 ]
