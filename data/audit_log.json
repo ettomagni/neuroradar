@@ -1,0 +1,13 @@
+[
+ {
+  "at": "2026-12-16T10:18:41+00:00",
+  "company": "aleph-neuro",
+  "summary": "Added three people from Butterfly Network's press release: Marley Xiong (founder and CEO) and co-founders Raffi Hotter and Lev Chizhov. Set the HQ city to San Francisco, as the company's careers page says it is \"a team of physicists and engineers in San Francisco\". All 11 listed roles are still on the careers page, which gives no locations or individual posting links, so I changed no roles.",
+  "changes": [
+   "+ Marley Xiong (Founder & CEO)",
+   "+ Raffi Hotter (Co-founder)",
+   "+ Lev Chizhov (Co-founder)",
+   "HQ: San Francisco"
+  ]
+ }
+]

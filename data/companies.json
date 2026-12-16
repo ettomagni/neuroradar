@@ -26732,9 +26732,9 @@
   "status": "active",
   "parent": null,
   "website": "https://alephneuro.com",
-  "lat": 39.0,
-  "lng": -95.3879,
-  "location_precision": "country",
+  "lat": 37.7739,
+  "lng": -122.4199,
+  "location_precision": "city",
   "founded": "2026",
   "funding_stage": "Unknown",
   "modality": "Ultrasound",
@@ -26754,14 +26754,31 @@
   "careers_url": "https://alephneuro.com/careers",
   "ats": null,
   "profile": {
-   "ceo": "",
+   "ceo": "Marley Xiong",
    "conditions": [
     "No medical condition is named. The site envisions direct communication of thoughts (\"latents\") beyond words, and fast recall of memories, including photographic recollection and making films by moving a finger."
    ],
-   "founders": [],
-   "hq_city": "",
-   "hq_country": "",
-   "leadership": [],
+   "founders": [
+    "Marley Xiong",
+    "Raffi Hotter",
+    "Lev Chizhov"
+   ],
+   "hq_city": "San Francisco",
+   "hq_country": "USA",
+   "leadership": [
+    {
+     "name": "Marley Xiong",
+     "role": "Founder & CEO"
+    },
+    {
+     "name": "Raffi Hotter",
+     "role": "Co-founder"
+    },
+    {
+     "name": "Lev Chizhov",
+     "role": "Co-founder"
+    }
+   ],
    "linkedin_url": "",
    "milestones": [],
    "products": [],
@@ -26770,8 +26787,15 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:25:53+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Marley Xiong": "https://ir.butterflynetwork.com/News/press-releases/news-details/2026/Butterfly-Networks-Embedded-Partner-Aleph-Neuro-Unveils-Stunning-Brain-Images/default.aspx",
+    "Raffi Hotter": "https://ir.butterflynetwork.com/News/press-releases/news-details/2026/Butterfly-Networks-Embedded-Partner-Aleph-Neuro-Unveils-Stunning-Brain-Images/default.aspx",
+    "Lev Chizhov": "https://ir.butterflynetwork.com/News/press-releases/news-details/2026/Butterfly-Networks-Embedded-Partner-Aleph-Neuro-Unveils-Stunning-Brain-Images/default.aspx"
+   }
+  },
+  "city": "San Francisco",
+  "audited_at": "2026-12-16T10:18:41+00:00"
  },
  {
   "id": "alljoined",
