@@ -9,5 +9,37 @@
    "+ Lev Chizhov (Co-founder)",
    "HQ: San Francisco"
   ]
+ },
+ {
+  "at": "2026-12-16T10:21:13+00:00",
+  "company": "bioness-medical",
+  "summary": "Added President & CEO Todd Cushman and Chief Medical Officer Antonella Favit-Van Pelt, from a June 2026 press release. Marked the Clinical Territory Manager role as closed because the careers page now lists no openings. Set HQ to Valencia, CA, based on the press-release dateline.",
+  "changes": [
+   "+ Todd Cushman (President & CEO)",
+   "+ Antonella Favit-Van Pelt, M.D., Ph.D. (Chief Medical Officer)",
+   "role closed: Clinical Territory Manager, Upper Midwest (The careers page at bionessmedical.com/careers/ no longer lists any open roles. It only asks candidates to send resumes to HR@bionessmedical.com.)",
+   "HQ: Valencia"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:21:13+00:00",
+  "company": "cambridge-cognition",
+  "summary": "All 5 listed roles are still on the careers page, so I added direct posting URLs and more exact locations. I added CEO Rob Baker and CFO Ronald Openshaw from the November 2025 leadership changes. I set HQ to the Bottisham office just outside Cambridge, though this comes from a job posting rather than a stated head-office address.",
+  "changes": [
+   "+ Rob Baker (CEO)",
+   "+ Ronald Openshaw (CFO and Head of Corporate Development)",
+   "HQ: Bottisham (Cambridge)"
+  ]
+ },
+ {
+  "at": "2026-12-16T10:21:13+00:00",
+  "company": "coapt",
+  "summary": "Hanger now owns Coapt (deal announced February 2025), and Coapt's website sends job seekers to Hanger's careers page. The 3 listed roles are general Hanger clinic and warehouse jobs, not Coapt jobs, so I closed them. HQ set to Chicago from Hanger's announcement. No people added: Blair Lock was CEO in February 2025, but I couldn't confirm his role after the purchase.",
+  "changes": [
+   "role closed: Mobile Certified Prosthetist Orthotist Clinician (CPO) (Hanger Clinic clinical role (parent company Hanger, which acquired Coapt in 2025), not a Coapt role)",
+   "role closed: Material Handler II (Hanger distribution/warehouse role (parent company Hanger), not a Coapt role)",
+   "role closed: Prosthetist and/or Orthotist Clinician (CPO, Board Eligible) (Hanger Clinic clinical role (parent company Hanger), not a Coapt role)",
+   "HQ: Chicago"
+  ]
  }
 ]

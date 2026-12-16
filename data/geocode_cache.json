@@ -517,5 +517,13 @@
   "lat": 51.9995,
   "lng": 4.3627
  },
- "country|united states": null
+ "country|united states": null,
+ "bottisham (cambridge)|uk": {
+  "lat": 52.2244,
+  "lng": 0.2533
+ },
+ "chicago|usa": {
+  "lat": 41.8756,
+  "lng": -87.6244
+ }
 }

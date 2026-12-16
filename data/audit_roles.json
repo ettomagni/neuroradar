@@ -1,1 +1,42 @@
-{}
+{
+ "bioness-medical": {
+  "at": "2026-12-16T10:21:13+00:00",
+  "closed": [
+   "6336026a0071"
+  ],
+  "added": [],
+  "fixes": {}
+ },
+ "cambridge-cognition": {
+  "at": "2026-12-16T10:21:13+00:00",
+  "closed": [],
+  "added": [],
+  "fixes": {
+   "759e0f3fad9e": {
+    "url": "https://careers.cambridgecognition.com/jobs/8187190-clinical-data-manager"
+   },
+   "22c9f92bc4ed": {
+    "url": "https://careers.cambridgecognition.com/jobs/8209277-senior-product-manager-clinical"
+   },
+   "cb719f108920": {
+    "url": "https://careers.cambridgecognition.com/jobs/8559887-japanese-linguistic-consultant"
+   },
+   "c794c161a7fb": {
+    "url": "https://careers.cambridgecognition.com/jobs/8559752-bulgarian-transcriptionist-and-speech-recognition-qa"
+   },
+   "4df7bef97a64": {
+    "url": "https://careers.cambridgecognition.com/jobs/8775925-operations-coordinator"
+   }
+  }
+ },
+ "coapt": {
+  "at": "2026-12-16T10:21:13+00:00",
+  "closed": [
+   "a1c0cce8af0c",
+   "6160cd2ed2ac",
+   "b2be07aa1d0a"
+  ],
+  "added": [],
+  "fixes": {}
+ }
+}

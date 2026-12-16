@@ -1,32 +1,5 @@
 [
  {
-  "at": "2026-11-18T08:46:03+00:00",
-  "kind": "profiles",
-  "profiles": 3,
-  "no_pages": 0,
-  "errors": 0,
-  "mode": "direct",
-  "usage": {
-   "backend": "cli",
-   "model": "haiku",
-   "calls": 3,
-   "refusals": 0,
-   "tokens": {
-    "input": 6,
-    "output": 6062,
-    "cache_read": 0,
-    "cache_write": 11341
-   },
-   "batch_tokens": {
-    "input": 0,
-    "output": 0,
-    "cache_read": 0,
-    "cache_write": 0
-   },
-   "equivalent_api_cost_usd": 0.0044
-  }
- },
- {
   "at": "2026-11-18T09:02:03+00:00",
   "kind": "profiles",
   "profiles": 300,
@@ -2073,6 +2046,39 @@
     "cache_write": 0
    },
    "equivalent_api_cost_usd": 0.0025
+  }
+ },
+ {
+  "at": "2026-12-16T10:21:13+00:00",
+  "kind": "audit",
+  "companies": 3,
+  "people_added": 4,
+  "people_removed": 0,
+  "careers_found": 0,
+  "roles_closed": 4,
+  "roles_added": 0,
+  "roles_fixed": 5,
+  "hq_found": 3,
+  "rejected_unverified": 0,
+  "stopped_early": false,
+  "usage": {
+   "backend": "cli",
+   "model": "opus",
+   "calls": 3,
+   "refusals": 0,
+   "tokens": {
+    "input": 38,
+    "output": 6382,
+    "cache_read": 116820,
+    "cache_write": 18544
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.3942
   }
  }
 ]

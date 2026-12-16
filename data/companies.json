@@ -8176,9 +8176,9 @@
   "status": "active",
   "parent": null,
   "website": "https://cambridgecognition.com",
-  "lat": 52.5077,
-  "lng": -2.4594,
-  "location_precision": "country",
+  "lat": 52.2272,
+  "lng": 0.2661,
+  "location_precision": "city",
   "founded": "2002",
   "funding_stage": "Public",
   "modality": "Biomarkers",
@@ -8198,11 +8198,20 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
+   "hq_city": "Bottisham (Cambridge)",
+   "hq_country": "UK",
+   "ceo": "Rob Baker",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Rob Baker",
+     "role": "CEO"
+    },
+    {
+     "name": "Ronald Openshaw",
+     "role": "CFO and Head of Corporate Development"
+    }
+   ],
    "technology": "",
    "products": [],
    "conditions": [],
@@ -8212,8 +8221,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:19:13+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Rob Baker": "https://businesscloud.co.uk/news/executive-shake-up-at-listed-cambridge-cognition-holdings/",
+    "Ronald Openshaw": "https://businesscloud.co.uk/news/executive-shake-up-at-listed-cambridge-cognition-holdings/"
+   }
+  },
+  "city": "Bottisham (Cambridge)",
+  "audited_at": "2026-12-16T10:21:13+00:00"
  },
  {
   "id": "cebreo-medical",
@@ -17087,9 +17102,9 @@
   "status": "active",
   "parent": null,
   "website": "https://www.bioness.com",
-  "lat": 36.9592,
-  "lng": -93.3608,
-  "location_precision": "country",
+  "lat": 34.7282,
+  "lng": -106.85,
+  "location_precision": "city",
   "founded": "2004",
   "funding_stage": "Acquired",
   "modality": "Nerve stimulator",
@@ -17109,11 +17124,20 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
-   "ceo": "",
+   "hq_city": "Valencia",
+   "hq_country": "USA",
+   "ceo": "Todd Cushman",
    "founders": [],
-   "leadership": [],
+   "leadership": [
+    {
+     "name": "Todd Cushman",
+     "role": "President & CEO"
+    },
+    {
+     "name": "Antonella Favit-Van Pelt, M.D., Ph.D.",
+     "role": "Chief Medical Officer"
+    }
+   ],
    "technology": "Bioness builds neuromodulation devices, robotic systems and software-based therapy programs for rehabilitation. Its functional electrical stimulation (FES) and neuromuscular electrical stimulation (NMES) products send electrical pulses to nerves and muscles to help lift the foot, strengthen the thigh or improve hand function. Its Vector system uses ceiling-mounted robotic body weight support, and its BITS platform uses an interactive touchscreen to challenge, assess and track vision, cognition and balance.",
    "products": [
     {
@@ -17152,8 +17176,14 @@
    "source": "company website",
    "updated_at": "2026-11-18T09:22:26+00:00",
    "model": "claude-haiku-5-5",
-   "people_linkedin": {}
-  }
+   "people_linkedin": {},
+   "people_sources": {
+    "Todd Cushman": "https://aijourn.com/bioness-medical-welcomes-antonella-favit-van-pelt-m-d-ph-d-as-chief-medical-officer/",
+    "Antonella Favit-Van Pelt, M.D., Ph.D.": "https://aijourn.com/bioness-medical-welcomes-antonella-favit-van-pelt-m-d-ph-d-as-chief-medical-officer/"
+   }
+  },
+  "city": "Valencia",
+  "audited_at": "2026-12-16T10:21:13+00:00"
  },
  {
   "id": "bottneuro",
@@ -27945,10 +27975,10 @@
   "status": "active",
   "parent": null,
   "website": "https://coaptengineering.com/",
-  "city": null,
-  "lat": 42.7796,
-  "lng": -95.1648,
-  "location_precision": "country",
+  "city": "Chicago",
+  "lat": 41.8744,
+  "lng": -87.6384,
+  "location_precision": "city",
   "founded": "2012",
   "funding_stage": "Acquired",
   "modality": "EMG",
@@ -27968,8 +27998,8 @@
   "ats": null,
   "careers_status": "custom_page",
   "profile": {
-   "hq_city": "",
-   "hq_country": "",
+   "hq_city": "Chicago",
+   "hq_country": "USA",
    "ceo": "",
    "founders": [],
    "leadership": [],
@@ -28006,7 +28036,8 @@
    "updated_at": "2026-11-18T09:34:00+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "audited_at": "2026-12-16T10:21:13+00:00"
  },
  {
   "id": "cogitat",
