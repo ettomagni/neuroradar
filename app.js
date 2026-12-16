@@ -518,7 +518,9 @@ function openProfile(c) {
         ${related.length ? `<section><h3>Related companies</h3><div class="pills">${related.map((r) =>
           `<button class="pill link" data-related="${r.id}">${esc(r.name)}</button>`).join("")}</div></section>` : ""}
         <p class="note small">${p.updated_at
-          ? `Profile extracted by Claude from the company website on ${esc(updated)}. Technical data from Neurofounders.`
+          ? `Profile extracted by Claude from the company website on ${esc(updated)}.${c.audited_at
+            ? ` People, roles and HQ re-checked on the web (sources verified) on ${esc(new Date(c.audited_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }))}.`
+            : ""} Technical data from Neurofounders.`
           : "Profile from Neurofounders data; website details coming soon."}</p>
         <button class="ghost-btn small" data-show-globe>Show on globe</button>
       </aside>
