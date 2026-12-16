@@ -145,14 +145,28 @@ def token_check() -> str:
             f"starts with sk-ant-oat01-: {clean.startswith('sk-ant-oat01-')}")
 
 
-def _structured_cli(system: str, user: str, schema: dict):
+def research(system: str, user: str, schema: dict, model: str = "opus",
+             tools: str = "WebSearch,WebFetch", max_turns: int = 40, timeout: int = 1200):
+    """An agentic call through Claude Code on the subscription: the model may search
+    and read the web (and nothing else: no shell, no files), then answers in `schema`."""
+    if backend() != "cli":
+        raise RuntimeError("research() needs the Claude Code subscription backend")
+    USAGE.reserve()
+    return _structured_cli(system, user, schema, model=model, tools=tools,
+                           max_turns=max_turns, timeout=timeout)
+
+
+def _structured_cli(system: str, user: str, schema: dict, model: str = CLI_MODEL,
+                    tools: str = "", max_turns: int = 3, timeout: int = 420):
     env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
     # a token copied from a wrapped terminal line often carries line breaks/spaces
     env["CLAUDE_CODE_OAUTH_TOKEN"] = "".join(env.get("CLAUDE_CODE_OAUTH_TOKEN", "").split())
-    cmd = [claude_bin(), "-p", "--model", CLI_MODEL, "--output-format", "json",
+    cmd = [claude_bin(), "-p", "--model", model, "--output-format", "json",
            "--json-schema", json.dumps(schema), "--system-prompt", system,
-           "--tools", "", "--no-session-persistence", "--max-turns", "3"]
-    proc = subprocess.run(cmd, input=user, capture_output=True, text=True, timeout=420, env=env)
+           "--tools", tools, "--no-session-persistence", "--max-turns", str(max_turns)]
+    if tools:
+        cmd += ["--allowedTools", tools]  # pre-approve them: there is nobody to answer a prompt
+    proc = subprocess.run(cmd, input=user, capture_output=True, text=True, timeout=timeout, env=env)
     try:
         out = json.loads(proc.stdout)
     except json.JSONDecodeError:

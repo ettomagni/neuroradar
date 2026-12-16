@@ -54,9 +54,12 @@ def main():
     now_s = now.isoformat()
     companies = load_companies()
     page_jobs = load("page_jobs.json", {})
+    # corrections from the twice-monthly Opus audit (scripts/audit.py); they lapse after 45 days
+    cutoff = (now - timedelta(days=45)).isoformat()
+    audit = {k: v for k, v in load("audit_roles.json", {}).items() if v.get("at", "") >= cutoff}
     targets = [c for c in companies
                if (c.get("ats") or {}).get("type") in FETCHERS
-               or (c.get("careers_status") == "custom_page" and c["id"] in page_jobs)]
+               or (c.get("careers_status") == "custom_page" and (c["id"] in page_jobs or audit.get(c["id"], {}).get("added")))]
     tracked = set(load("tracked.json", []))
 
     prev_jobs = load("jobs.json", None)
@@ -65,16 +68,24 @@ def main():
     texts = load("job_texts.json", {})
     closed = load("jobs_closed.json", [])
 
+    def page_job(j):
+        ext = hashlib.sha1(f"{j['title']}|{j['location']}".lower().encode()).hexdigest()[:12]
+        mode = j.get("work_mode")
+        return {"ats": "page", "external_id": ext, "title": j["title"], "url": j["url"],
+                "location": j["location"], "department": j.get("department", ""),
+                "remote": True if mode == "remote" else None,
+                "employment_type": j.get("employment_type", ""), "posted_at": None,
+                "description": "", "work_mode": mode}
+
     def from_page(c):
-        out = []
-        for j in page_jobs[c["id"]]["jobs"]:
-            ext = hashlib.sha1(f"{j['title']}|{j['location']}".lower().encode()).hexdigest()[:12]
-            mode = j.get("work_mode")
-            out.append({"ats": "page", "external_id": ext, "title": j["title"], "url": j["url"],
-                        "location": j["location"], "department": j["department"],
-                        "remote": True if mode == "remote" else None,
-                        "employment_type": j["employment_type"], "posted_at": None,
-                        "description": "", "work_mode": mode})
+        out = [page_job(j) for j in (page_jobs.get(c["id"]) or {}).get("jobs", [])]
+        a = audit.get(c["id"])
+        if a:
+            out = [j for j in out if j["external_id"] not in a["closed"]]
+            for j in out:
+                j.update(a["fixes"].get(j["external_id"], {}))
+            have = {j["title"].lower() for j in out}
+            out += [page_job(x) for x in a["added"] if x["title"].lower() not in have]
         return out
 
     def work(c):

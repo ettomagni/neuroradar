@@ -1,0 +1,59 @@
+name: NeuroRadar audit (Opus)
+
+on:
+  schedule:
+    # 1st and 15th of each month (odd minute: GitHub delays on-the-hour schedules most)
+    - cron: "37 2 1,15 * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Companies to audit in this run (oldest audit first)"
+        required: false
+        default: "60"
+      only:
+        description: "Audit just this company id (e.g. aleph-neuro)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update   # same queue as the other jobs: never commit at the same time
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      # Runs on your Claude subscription through Claude Code (no API billing).
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      CLAUDE_MAX_CALLS: "80"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Claude Code, headless Chromium and helpers
+        run: |
+          pip install -q anthropic playwright && python -m playwright install --with-deps chromium
+          npm install -g @anthropic-ai/claude-code
+      - name: Claude Opus checks and fixes company data on the web
+        run: |
+          ARGS="--limit ${{ inputs.limit || '60' }}"
+          [ -n "${{ inputs.only }}" ] && ARGS="--only ${{ inputs.only }}"
+          python3 scripts/audit.py $ARGS
+      - name: Commit updated data
+        if: always()
+        run: |
+          git config user.name "neuroradar-bot"
+          git config user.email "neuroradar-bot@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Audit $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi
