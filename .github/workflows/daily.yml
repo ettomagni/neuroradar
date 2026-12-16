@@ -2,8 +2,14 @@ name: NeuroRadar daily update
 
 on:
   schedule:
-    # 05:00 UTC = 06:00 in Italy in winter (07:00 in summer)
-    - cron: "0 5 * * *"
+    # GitHub often starts scheduled runs hours late, worst on the hour. Several
+    # odd-minute triggers: the first one that starts does the update, the others
+    # see it is done (check job below) and stop in seconds.
+    # UTC times; Italy is +1h in winter, +2h in summer.
+    - cron: "17 3 * * *"
+    - cron: "43 4 * * *"
+    - cron: "29 6 * * *"
+    - cron: "11 9 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -14,7 +20,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      done_today: ${{ steps.c.outputs.done_today }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: data/runs.json
+          sparse-checkout-cone-mode: false
+      - id: c
+        name: Has today's update already run?
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          runs = json.load(open("data/runs.json"))
+          done = any(r.get("kind") == "careers" and r.get("at", "")[:10] == today for r in runs)
+          print(f"done_today={'true' if done else 'false'}")
+          PY
+          cat "$GITHUB_OUTPUT"
+
   update:
+    needs: check
+    # a manual run always updates; a scheduled one only if today's update has not run yet
+    if: github.event_name == 'workflow_dispatch' || needs.check.outputs.done_today != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
