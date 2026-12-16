@@ -93,7 +93,15 @@ def cid(key):  # batch custom_id must be [A-Za-z0-9_-]{1,64}
     return hashlib.sha1(key.encode()).hexdigest()[:32]
 
 
+FREE_TEXT = ("salary", "summary")
+PLACEHOLDERS = {'""', "''", "n/a", "none", "not stated", "not specified", "-", "null"}
+
+
 def finish(entry_out, job, text):
+    # free-text fields: a placeholder answer ('""', 'N/A') becomes a real empty string
+    for k in FREE_TEXT:
+        if str(entry_out.get(k, "")).strip().lower() in PLACEHOLDERS:
+            entry_out[k] = ""
     return {**entry_out, "text_hash": hashlib.sha1(text.encode()).hexdigest()[:12],
             "extracted_at": now_iso(), "model": MODEL}
 

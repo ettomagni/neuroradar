@@ -23,7 +23,8 @@ KEYWORDS = ["career", "jobs", "job-openings", "join-us", "join us", "joinus", "j
             "open roles", "vacanc", "karriere", "stellen", "emplois", "carrières", "carrieres",
             "lavora con noi", "trabaja", "werken bij", "vacatures"]
 # Statuses that are final; anything else (site down, not found…) is retried on the next run.
-RESOLVED = {"ats", "custom_page", "ats_unsupported", "no_website"}
+# "acquired": the parent company's careers site is not about the start-up, so it is not tracked
+RESOLVED = {"ats", "custom_page", "ats_unsupported", "no_website", "acquired"}
 FALLBACK_PATHS =["/careers", "/jobs", "/join-us", "/company/careers", "/about/careers", "/career"]
 
 
