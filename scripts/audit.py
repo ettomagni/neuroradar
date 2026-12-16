@@ -221,8 +221,10 @@ def main():
         # people
         verified = [x for x in o["people"] if x["source_url"] in pages and has_name(pages[x["source_url"]], x["name"])]
         stats["rejected_unverified"] += len(o["people"]) - len(verified)
-        removed = {" ".join(name_tokens(x["name"])) for x in o["people_removed"]}
         key = lambda n: " ".join(name_tokens(n))
+        # a "removed" entry for someone who is also in the verified list is a merged duplicate, not a departure
+        kept = {key(x["name"]) for x in verified}
+        removed = {key(x["name"]) for x in o["people_removed"]} - kept
         if verified or removed:
             lead = {key(x["name"]): x for x in p.get("leadership", []) if key(x["name"]) not in removed}
             sources = {k: v for k, v in (p.get("people_sources") or {}).items() if key(k) not in removed}
@@ -243,8 +245,9 @@ def main():
                 if re.search(r"founder", x["role"], re.I) and key(x["name"]) not in {key(f) for f in p.get("founders", [])}:
                     p.setdefault("founders", []).append(x["name"])
             for x in o["people_removed"]:
-                changes.append(f"- {x['name']}: {x['reason']}")
-                stats["people_removed"] += 1
+                if key(x["name"]) in removed:
+                    changes.append(f"- {x['name']}: {x['reason']}")
+                    stats["people_removed"] += 1
             p["founders"] = [f for f in p.get("founders", []) if key(f) not in removed]
             if p.get("ceo") and key(p["ceo"]) in removed:
                 p["ceo"] = ""

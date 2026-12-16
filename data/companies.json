@@ -4383,8 +4383,10 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "",
-   "founders": [],
+   "ceo": "Dr. Konstantin Sonkin",
+   "founders": [
+    "Dr. Konstantin Sonkin"
+   ],
    "leadership": [
     {
      "name": "Yoav Zamir",
@@ -4448,7 +4450,8 @@
     "Dr. Brian Forsythe": "https://www.linkedin.com/in/brianforsythemd",
     "Sheran Yeini": "https://www.linkedin.com/in/sheran-yeini-652a5019a",
     "Yoel Feldman": "https://www.linkedin.com/in/yoel-feldman-entrepreneur-founder-and-business-development-39420b15",
-    "Dr. Ryan Alexander": "https://www.linkedin.com/in/ryan-alexander-5a353452"
+    "Dr. Ryan Alexander": "https://www.linkedin.com/in/ryan-alexander-5a353452",
+    "Dr. Konstantin Sonkin": "https://www.linkedin.com/in/konstantin-sonkin"
    },
    "people_sources": {
     "Dr. Konstantin Sonkin": "https://www.i-brain.tech/about",
@@ -8365,7 +8368,7 @@
   "profile": {
    "hq_city": "Bethesda, MD",
    "hq_country": "USA",
-   "ceo": "",
+   "ceo": "Matt Adams",
    "founders": [],
    "leadership": [
     {
@@ -11809,8 +11812,10 @@
   "profile": {
    "hq_city": "",
    "hq_country": "",
-   "ceo": "",
-   "founders": [],
+   "ceo": "Rosina Samadani, Ph.D.",
+   "founders": [
+    "Uzma Samadani, M.D., Ph.D."
+   ],
    "leadership": [
     {
      "name": "Joel Sanderson",
@@ -11866,7 +11871,9 @@
    "model": "claude-haiku-5-5",
    "people_linkedin": {
     "Jill Enos, MBA": "https://www.linkedin.com/in/jillenos",
-    "Kathryn Swintek, MBA": "https://www.linkedin.com/in/kathrynswintek"
+    "Kathryn Swintek, MBA": "https://www.linkedin.com/in/kathrynswintek",
+    "Rosina Samadani, Ph.D.": "https://www.linkedin.com/in/rsamadani",
+    "Uzma Samadani, M.D., Ph.D.": "https://www.linkedin.com/in/uzma-samadani-695980215"
    },
    "people_sources": {
     "Rosina Samadani, Ph.D.": "https://oculogica.com/team",
@@ -18402,7 +18409,7 @@
   "profile": {
    "hq_city": "Grâce-Hollogne",
    "hq_country": "Belgium",
-   "ceo": "",
+   "ceo": "Andy Page",
    "founders": [],
    "leadership": [
     {
@@ -19006,9 +19013,10 @@
   "profile": {
    "hq_city": "",
    "hq_country": "UK",
-   "ceo": "",
+   "ceo": "Ben Woodington, PhD",
    "founders": [
-    "Dr. Elise Jenkins"
+    "Dr. Elise Jenkins",
+    "Ben Woodington, PhD"
    ],
    "leadership": [
     {
@@ -29248,7 +29256,8 @@
   "ats_found_by": "probe",
   "profile": {
    "hq_city": "San Francisco",
-   "hq_country": "USA"
+   "hq_country": "USA",
+   "people_linkedin": {}
   },
   "audited_at": "2026-12-16T10:43:42+00:00"
  },
@@ -33504,7 +33513,10 @@
    "hq_city": "Bellevue",
    "hq_country": "USA",
    "ceo": "",
-   "founders": [],
+   "founders": [
+    "Rebekah Englishbee",
+    "Gabe Newell"
+   ],
    "leadership": [
     {
      "name": "Rebekah Englishbee",
