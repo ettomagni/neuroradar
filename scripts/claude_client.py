@@ -81,6 +81,8 @@ class Usage:
     def __init__(self):
         self.lock = threading.Lock()
         self.calls = self.refusals = 0
+        self.cli_cost = 0.0       # what Claude Code reports the calls would cost at API prices
+        self.models = set()
         self.tok = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
         self.batch_tok = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0}
 
@@ -108,9 +110,11 @@ class Usage:
 
     def summary(self) -> dict:
         b = backend()
-        return {"backend": b, "model": CLI_MODEL if b == "cli" else API_MODEL, "calls": self.calls,
+        model = ",".join(sorted(self.models)) or (CLI_MODEL if b == "cli" else API_MODEL)
+        cost = round(self.cli_cost, 4) if self.cli_cost else self.cost()
+        return {"backend": b, "model": model, "calls": self.calls,
                 "refusals": self.refusals, "tokens": self.tok, "batch_tokens": self.batch_tok,
-                "api_cost_usd" if b == "api" else "equivalent_api_cost_usd": self.cost()}
+                "api_cost_usd" if b == "api" else "equivalent_api_cost_usd": cost}
 
 
 USAGE = Usage()
@@ -172,6 +176,9 @@ def _structured_cli(system: str, user: str, schema: dict, model: str = CLI_MODEL
     except json.JSONDecodeError:
         raise RuntimeError(f"claude CLI: {(proc.stderr or proc.stdout)[:200]}")
     USAGE.add(out.get("usage") or {})
+    with USAGE.lock:
+        USAGE.models.add(model)
+        USAGE.cli_cost += float(out.get("total_cost_usd") or 0)
     if out.get("is_error"):
         msg = str(out.get("result", ""))[:200]
         if "usage limit" in msg.lower() or "rate limit" in msg.lower():
