@@ -78,8 +78,8 @@
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "0a533eeb24a9c12f",
-  "checked_at": "2026-12-20T09:29:35+00:00",
+  "hash": "fd270e6aa82fa27c",
+  "checked_at": "2026-12-21T10:47:38+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -361,8 +361,8 @@
   "source_url": "https://www.phosphoenix.nl/news-and-events/"
  },
  "precision-neuroscience": {
-  "hash": "c1b34f0bf9398408",
-  "checked_at": "2026-12-20T09:29:41+00:00",
+  "hash": "1c30090c78ab4ecf",
+  "checked_at": "2026-12-21T10:47:44+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -442,6 +442,14 @@
     "url": "https://careers.kula.ai/precision-neuroscience",
     "location": "Addison, Texas, United States",
     "department": "Process Engineering",
+    "employment_type": "Full time",
+    "work_mode": "onsite"
+   },
+   {
+    "title": "Principal Assembly & Packaging Engineer",
+    "url": "https://careers.kula.ai/precision-neuroscience",
+    "location": "Addison, Texas, United States",
+    "department": "Microfabrication",
     "employment_type": "Full time",
     "work_mode": "onsite"
    }
@@ -684,8 +692,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "caac3fe2322ff90a",
-  "checked_at": "2026-12-20T09:29:39+00:00",
+  "hash": "0ff3e4def445b421",
+  "checked_at": "2026-12-21T10:47:40+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -712,15 +720,15 @@
   "source_url": "https://www.prophetic.com/careers"
  },
  "sens-ai": {
-  "hash": "7d7b9dd58544ffb8",
-  "checked_at": "2026-12-20T09:29:41+00:00",
+  "hash": "b09db072ca02a83a",
+  "checked_at": "2026-12-21T10:47:42+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
     "title": "UX & Graphic Designer",
     "url": "https://sens.ai/careers",
     "location": "Vancouver, BC, Canada",
-    "department": "",
+    "department": "Marketing & Product",
     "employment_type": "Full-Time, Employment or Contract",
     "work_mode": "remote"
    }
@@ -774,8 +782,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "717520be02543cfc",
-  "checked_at": "2026-12-20T09:29:40+00:00",
+  "hash": "e4bd3722ff78b109",
+  "checked_at": "2026-12-21T10:47:42+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -930,8 +938,8 @@
   "source_url": "https://www.brainscope.com/careers"
  },
  "cambridge-cognition": {
-  "hash": "1f98ffcfbecf4072",
-  "checked_at": "2026-11-26T14:55:45+00:00",
+  "hash": "e98a870f3e2e0549",
+  "checked_at": "2026-12-21T10:47:44+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -957,22 +965,6 @@
     "department": "",
     "employment_type": "",
     "work_mode": "remote"
-   },
-   {
-    "title": "Senior Product Manager, Clinical",
-    "url": "https://careers.cambridgecognition.com/",
-    "location": "Bottisham Office",
-    "department": "Product",
-    "employment_type": "",
-    "work_mode": "hybrid"
-   },
-   {
-    "title": "Clinical Data Manager",
-    "url": "https://careers.cambridgecognition.com/",
-    "location": "Bottisham Office",
-    "department": "Data Management",
-    "employment_type": "",
-    "work_mode": "hybrid"
    }
   ],
   "source_url": "https://careers.cambridgecognition.com/"
@@ -1091,8 +1083,8 @@
   "source_url": "https://neurobell.com/careers/"
  },
  "neurocast": {
-  "hash": "2a6ee726a5e9bbdd",
-  "checked_at": "2026-12-19T09:20:22+00:00",
+  "hash": "dcf8e59c33f5a129",
+  "checked_at": "2026-12-21T10:47:44+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1138,8 +1130,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "6645bf73eb0e8a4f",
-  "checked_at": "2026-12-20T09:29:40+00:00",
+  "hash": "84974b83bc80ef62",
+  "checked_at": "2026-12-21T10:47:43+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -1216,8 +1208,8 @@
   "source_url": "https://purplegaze.io/careers"
  },
  "retispec": {
-  "hash": "1e0b3aa61c0a726d",
-  "checked_at": "2026-11-18T13:48:15+00:00",
+  "hash": "842e355792391596",
+  "checked_at": "2026-12-21T10:47:46+00:00",
   "page_kind": "general_application_only",
   "jobs": [],
   "source_url": "https://www.retispec.com/careers"
@@ -1276,8 +1268,8 @@
   "source_url": "https://winterlightlabs.com/careers/"
  },
  "zeto": {
-  "hash": "661a735397d0f508",
-  "checked_at": "2026-12-17T09:59:28+00:00",
+  "hash": "dfd7d74e2e54ed41",
+  "checked_at": "2026-12-21T10:47:46+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://zeto-inc.com/careers/"
@@ -1345,8 +1337,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "7da1d83df898a409",
-  "checked_at": "2026-12-20T09:29:43+00:00",
+  "hash": "82d616c85b74df38",
+  "checked_at": "2026-12-21T10:47:47+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -1368,8 +1360,8 @@
   "source_url": "https://www.cerebriu.com/resources/join-us/"
  },
  "elda-braintech": {
-  "hash": "30551e986b701ff0",
-  "checked_at": "2026-11-18T13:48:27+00:00",
+  "hash": "4526309805af5066",
+  "checked_at": "2026-12-21T10:47:47+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.elda-tech.com/about/careers"
@@ -1923,8 +1915,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "327510a98a34b8cc",
-  "checked_at": "2026-12-20T09:29:43+00:00",
+  "hash": "4b2af21ef4e8ab20",
+  "checked_at": "2026-12-21T10:47:48+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -2016,8 +2008,8 @@
   "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
-  "hash": "234669c09d575811",
-  "checked_at": "2026-12-20T09:29:45+00:00",
+  "hash": "387fabc60a2c2de9",
+  "checked_at": "2026-12-21T10:47:49+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
@@ -2094,8 +2086,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "1adab451cee361cc",
-  "checked_at": "2026-12-20T09:29:46+00:00",
+  "hash": "310a5494524079f7",
+  "checked_at": "2026-12-21T10:47:49+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2110,8 +2102,8 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "59b8a5ff68ae0c5f",
-  "checked_at": "2026-12-11T21:52:14+00:00",
+  "hash": "509ae92e875b401c",
+  "checked_at": "2026-12-21T10:47:49+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
@@ -2267,15 +2259,15 @@
   "source_url": "https://neubond.co.uk/careers/"
  },
  "neuraura": {
-  "hash": "daf7b54d0134aca1",
-  "checked_at": "2026-12-17T09:59:39+00:00",
-  "page_kind": "no_open_roles",
+  "hash": "70e17479891ade73",
+  "checked_at": "2026-12-21T10:47:51+00:00",
+  "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.getlooop.com/about/careers"
  },
  "neuraworx": {
-  "hash": "dead49f290960dfb",
-  "checked_at": "2026-11-18T13:49:02+00:00",
+  "hash": "6c5ee9fba71654e2",
+  "checked_at": "2026-12-21T10:47:50+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuraworx.com/jobs"
@@ -2567,8 +2559,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "ffbd7e44f996e94c",
-  "checked_at": "2026-12-20T09:29:49+00:00",
+  "hash": "76e19c8e4abf7a20",
+  "checked_at": "2026-12-21T10:47:52+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -2613,15 +2605,15 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "0b3416d39e474d00",
-  "checked_at": "2026-12-20T09:29:55+00:00",
+  "hash": "5c1f709078e468a6",
+  "checked_at": "2026-12-21T10:47:57+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
     "title": "Quality, Design Assurance Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Quality",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2629,7 +2621,7 @@
     "title": "Mechanical Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Engineering",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2637,7 +2629,7 @@
     "title": "Systems Engineering Internships/Co-Ops",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Engineering",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2645,7 +2637,7 @@
     "title": "Software/Firmware Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Engineering",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2653,7 +2645,7 @@
     "title": "Electrical Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Engineering",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2661,7 +2653,7 @@
     "title": "Operations Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Operations",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2669,7 +2661,7 @@
     "title": "Program Management Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Program Management",
+    "department": "",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2677,7 +2669,7 @@
     "title": "Sr. Manager, Program Management",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Program Management",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2685,7 +2677,7 @@
     "title": "Operations Analyst I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Operations",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2693,7 +2685,7 @@
     "title": "Talent Acquisition Manager",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Human Resources",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2701,7 +2693,7 @@
     "title": "Clinical Manager, Post-Market Studies and Registries",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Clinical",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2717,7 +2709,7 @@
     "title": "Accounting Specialist (Hybrid Role in Valencia, CA)",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "Valencia, CA",
-    "department": "Finance",
+    "department": "",
     "employment_type": "",
     "work_mode": "hybrid"
    },
@@ -2749,7 +2741,7 @@
     "title": "Buyer I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Operations",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2757,7 +2749,7 @@
     "title": "Clinical Manager, Safety and Compliance",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Clinical",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2773,7 +2765,7 @@
     "title": "Customer Success Specialist I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "Customer Success",
+    "department": "",
     "employment_type": "",
     "work_mode": "unknown"
    }
@@ -2781,8 +2773,8 @@
   "source_url": "https://setpointmedical.com/company/#careers"
  },
  "sononeu": {
-  "hash": "8e864c0d0e3a075c",
-  "checked_at": "2026-11-22T13:12:48+00:00",
+  "hash": "d61d5f1331dfc007",
+  "checked_at": "2026-12-21T10:47:54+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3010,8 +3002,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "57d15861907c1ca3",
-  "checked_at": "2026-12-20T09:29:51+00:00",
+  "hash": "4f1324c21692610f",
+  "checked_at": "2026-12-21T10:47:57+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://careers.hanger.com/us/en"
@@ -3452,8 +3444,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "fd3cadaffada3289",
-  "checked_at": "2026-12-20T09:29:51+00:00",
+  "hash": "aed82bcac9809ad0",
+  "checked_at": "2026-12-21T10:47:57+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
@@ -3596,5 +3588,275 @@
   "checked_at": "2026-12-07T16:51:34+00:00",
   "page_kind": "empty_page",
   "jobs": []
+ },
+ "awear": {
+  "hash": "45dd5d0d2aa8d20a",
+  "checked_at": "2026-12-21T10:47:40+00:00",
+  "page_kind": "not_a_careers_page",
+  "jobs": [],
+  "source_url": "https://join.aweartech.com/"
+ },
+ "neurosigma": {
+  "hash": "4ab91004143b08c4",
+  "checked_at": "2026-12-21T10:47:51+00:00",
+  "page_kind": "not_a_careers_page",
+  "jobs": [],
+  "source_url": "https://www.neurosigma.com/team"
+ },
+ "orbit-technologies": {
+  "hash": "dff5736fa0122dab",
+  "checked_at": "2026-12-21T10:47:56+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Research Scientist, Physics",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist, Biology",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist, Chemistry",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist, Polymer Chemistry",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Scientist, Machine Learning",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Data Scientist",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Head of Clinical Science",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Machine Learning Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Electrical Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Firmware Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Mechanical Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Manufacturing Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Software Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Software Engineer, Infrastructure",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Research Engineer, Signal Design",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Chief of Staff",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Operations",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Operations Lead",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Operations",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Operations Generalist",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Operations",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Shop Manager",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Operations",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Product Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Product",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Software Engineer, Product",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Product",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Marketing Lead",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Product",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Clinical Researcher",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Clinical Lead",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Clinical Operations Manager",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Clinical Engineer",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Regulatory Affairs Lead",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Participant Recruiter",
+    "url": "https://www.orbit.engineering/careers",
+    "location": "",
+    "department": "Clinical",
+    "employment_type": "",
+    "work_mode": "unknown"
+   }
+  ],
+  "source_url": "https://www.orbit.engineering/careers"
+ },
+ "sonomind": {
+  "hash": "cade4ccd409ab60c",
+  "checked_at": "2026-12-21T10:47:55+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Responsable Développement Logiciel (H/F)",
+    "url": "https://www.sonomind.com/carrieres/",
+    "location": "Paris 15ᵉ",
+    "department": "R&D · LOGICIEL",
+    "employment_type": "CDI · Temps plein",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Ingénieur Qualité & Validation (H/F)",
+    "url": "https://www.sonomind.com/carrieres/",
+    "location": "Paris 15ᵉ",
+    "department": "SANTÉ & CONFORMITÉ",
+    "employment_type": "CDI · Temps plein",
+    "work_mode": "unknown"
+   }
+  ],
+  "source_url": "https://www.sonomind.com/carrieres/"
  }
 }

@@ -127,7 +127,7 @@
    "NeuroXess"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:41+00:00",
+  "llm_checked_at": "2026-12-21T10:43:47+00:00",
   "profile": {
    "hq_city": "Cambridge",
    "hq_country": "USA",
@@ -227,7 +227,7 @@
    "Nuuron"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:41+00:00",
+  "llm_checked_at": "2026-12-21T10:43:46+00:00",
   "profile": {
    "hq_city": "Loos",
    "hq_country": "France",
@@ -320,7 +320,7 @@
    "Morph Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:41+00:00",
+  "llm_checked_at": "2026-12-21T10:43:46+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -633,7 +633,7 @@
    "Axoft"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:40+00:00",
+  "llm_checked_at": "2026-12-21T10:43:46+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -800,7 +800,7 @@
    "Axoft"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:43+00:00",
+  "llm_checked_at": "2026-12-21T10:43:48+00:00",
   "profile": {
    "hq_city": "Genova",
    "hq_country": "Italy",
@@ -1463,7 +1463,7 @@
    "Onward Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:42+00:00",
+  "llm_checked_at": "2026-12-21T10:43:50+00:00",
   "profile": {
    "hq_city": "上海市",
    "hq_country": "China",
@@ -1625,7 +1625,7 @@
    "Science Corp"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:43+00:00",
+  "llm_checked_at": "2026-12-21T10:43:48+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -2130,7 +2130,7 @@
    "Phantom Neuro"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:43+00:00",
+  "llm_checked_at": "2026-12-21T10:43:49+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -2232,7 +2232,7 @@
    "Synchron"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:42+00:00",
+  "llm_checked_at": "2026-12-21T10:43:48+00:00",
   "profile": {
    "hq_city": "Tokyo",
    "hq_country": "",
@@ -2820,7 +2820,7 @@
    "Precision Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:45+00:00",
+  "llm_checked_at": "2026-12-21T10:43:51+00:00",
   "profile": {
    "hq_city": "Beijing",
    "hq_country": "China",
@@ -2978,7 +2978,7 @@
    "Sens.ai"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:45+00:00",
+  "llm_checked_at": "2026-12-21T10:43:50+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -3129,7 +3129,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:45+00:00",
+  "llm_checked_at": "2026-12-21T10:43:51+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -3185,7 +3185,7 @@
    "BRNLIT AI"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:45+00:00",
+  "llm_checked_at": "2026-12-21T10:43:52+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -3283,8 +3283,8 @@
    "Sens.ai",
    "IDUN Technologies"
   ],
-  "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:47+00:00",
+  "careers_status": "custom_page",
+  "llm_checked_at": "2026-12-21T10:43:53+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -3352,7 +3352,9 @@
     "Jerome Soucy Rousseau": "https://www.linkedin.com/in/jerome-soucy-rousseau-68249687",
     "Vito Giallorenzo": "https://www.linkedin.com/in/vitogiallorenzo"
    }
-  }
+  },
+  "careers_url": "https://join.aweartech.com/",
+  "careers_found_by": "claude"
  },
  {
   "id": "bia-neuroscience",
@@ -3560,7 +3562,7 @@
    "Flow Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:47+00:00",
+  "llm_checked_at": "2026-12-21T10:43:53+00:00",
   "profile": {
    "hq_city": "Cambridge",
    "hq_country": "United Kingdom",
@@ -3654,7 +3656,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:47+00:00",
+  "llm_checked_at": "2026-12-21T10:43:53+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Switzerland",
@@ -3869,7 +3871,7 @@
    "Earable Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:47+00:00",
+  "llm_checked_at": "2026-12-21T10:43:53+00:00",
   "profile": {
    "hq_city": "Zurich",
    "hq_country": "Switzerland",
@@ -4021,7 +4023,7 @@
    "Sens.ai"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:49+00:00",
+  "llm_checked_at": "2026-12-21T10:43:54+00:00",
   "profile": {
    "hq_city": "Boulder",
    "hq_country": "United States",
@@ -4118,7 +4120,7 @@
    "FlectoThink"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:49+00:00",
+  "llm_checked_at": "2026-12-21T10:43:54+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -4303,7 +4305,7 @@
    "Mendi"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:50+00:00",
+  "llm_checked_at": "2026-12-21T10:43:54+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -4665,7 +4667,7 @@
    "Earable Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:49+00:00",
+  "llm_checked_at": "2026-12-21T10:43:56+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -4930,7 +4932,7 @@
    "CTRL-labs (Meta)"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:50+00:00",
+  "llm_checked_at": "2026-12-21T10:43:56+00:00",
   "profile": {
    "hq_city": "West Vancouver, BC",
    "hq_country": "Canada",
@@ -5132,7 +5134,7 @@
    "Muse"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:52+00:00",
+  "llm_checked_at": "2026-12-21T10:43:58+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -5273,7 +5275,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:51+00:00",
+  "llm_checked_at": "2026-12-21T10:43:57+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "UK",
@@ -5511,7 +5513,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:52+00:00",
+  "llm_checked_at": "2026-12-21T10:43:57+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -5878,7 +5880,7 @@
    "SONA"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:52+00:00",
+  "llm_checked_at": "2026-12-21T10:43:57+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -6377,7 +6379,7 @@
    "Prophetic"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:53+00:00",
+  "llm_checked_at": "2026-12-21T10:43:59+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "USA",
@@ -6455,7 +6457,7 @@
    "Neuvana"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:54+00:00",
+  "llm_checked_at": "2026-12-21T10:43:59+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "United Kingdom",
@@ -6549,7 +6551,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:52+00:00",
+  "llm_checked_at": "2026-12-21T10:43:58+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -6752,7 +6754,7 @@
    "NextSense"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:55+00:00",
+  "llm_checked_at": "2026-12-21T10:44:00+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -6809,7 +6811,7 @@
    "Neurode"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:54+00:00",
+  "llm_checked_at": "2026-12-21T10:43:59+00:00",
   "profile": {
    "hq_city": "Cleveland",
    "hq_country": "USA",
@@ -6910,7 +6912,7 @@
    "NextSense"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:55+00:00",
+  "llm_checked_at": "2026-12-21T10:44:01+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -7094,7 +7096,7 @@
    "Atlas"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:56+00:00",
+  "llm_checked_at": "2026-12-21T10:44:01+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -7196,7 +7198,7 @@
    "Atlas"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:56+00:00",
+  "llm_checked_at": "2026-12-21T10:44:21+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -7245,7 +7247,7 @@
    "Surf Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:57+00:00",
+  "llm_checked_at": "2026-12-21T10:44:02+00:00",
   "profile": {
    "hq_city": "Paris",
    "hq_country": "France",
@@ -7326,7 +7328,7 @@
    "SONA"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:57+00:00",
+  "llm_checked_at": "2026-12-21T10:44:03+00:00",
   "profile": {
    "hq_city": "Kwun Tong, Kowloon",
    "hq_country": "Hong Kong",
@@ -7617,7 +7619,7 @@
    "Winterlight Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:58+00:00",
+  "llm_checked_at": "2026-12-21T10:44:02+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -7925,7 +7927,7 @@
    "Theta Neurotech"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:59+00:00",
+  "llm_checked_at": "2026-12-21T10:44:04+00:00",
   "profile": {
    "hq_city": "Kongens Lyngby",
    "hq_country": "Denmark",
@@ -8257,7 +8259,7 @@
    "Corticale"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:57+00:00",
+  "llm_checked_at": "2026-12-21T10:44:03+00:00",
   "profile": {
    "hq_city": "Leuven",
    "hq_country": "Belgium",
@@ -8481,7 +8483,7 @@
    "BrainCheck"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:17:59+00:00",
+  "llm_checked_at": "2026-12-21T10:44:04+00:00",
   "profile": {
    "hq_city": "Naxxar",
    "hq_country": "Malta",
@@ -8616,7 +8618,7 @@
    "NextSense"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:00+00:00",
+  "llm_checked_at": "2026-12-21T10:44:05+00:00",
   "profile": {
    "hq_city": "Lillerød",
    "hq_country": "Denmark",
@@ -8998,7 +9000,7 @@
    "Eysz"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:00+00:00",
+  "llm_checked_at": "2026-12-21T10:44:05+00:00",
   "profile": {
    "hq_city": "Geneva",
    "hq_country": "Switzerland",
@@ -9180,7 +9182,7 @@
    "MJN Neuroserveis"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:01+00:00",
+  "llm_checked_at": "2026-12-21T10:44:06+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -9272,7 +9274,7 @@
    "NeuraLight"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:01+00:00",
+  "llm_checked_at": "2026-12-21T10:44:07+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -9366,7 +9368,7 @@
    "Empatica"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:02+00:00",
+  "llm_checked_at": "2026-12-21T10:44:07+00:00",
   "profile": {
    "hq_city": "Hasselt",
    "hq_country": "Belgium",
@@ -9855,7 +9857,7 @@
    "NeuraLight"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:03+00:00",
+  "llm_checked_at": "2026-12-21T10:44:07+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "UK",
@@ -10283,7 +10285,7 @@
    "Fisher Wallace Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:04+00:00",
+  "llm_checked_at": "2026-12-21T10:44:10+00:00",
   "profile": {
    "hq_city": "New York",
    "hq_country": "USA",
@@ -10392,7 +10394,7 @@
    "BrainTrip"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:05+00:00",
+  "llm_checked_at": "2026-12-21T10:44:11+00:00",
   "profile": {
    "hq_city": "Blanes",
    "hq_country": "Spain",
@@ -10696,7 +10698,7 @@
    "Time Is Brain"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:03+00:00",
+  "llm_checked_at": "2026-12-21T10:44:09+00:00",
   "profile": {
    "hq_city": "Culver City",
    "hq_country": "USA",
@@ -11190,7 +11192,7 @@
    "Zeta Surgical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:05+00:00",
+  "llm_checked_at": "2026-12-21T10:44:11+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "UK",
@@ -11351,7 +11353,7 @@
    "Cerebriu"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:07+00:00",
+  "llm_checked_at": "2026-12-21T10:44:12+00:00",
   "profile": {
    "hq_city": "Gainesville",
    "hq_country": "USA",
@@ -11453,7 +11455,7 @@
    "Cognision"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:06+00:00",
+  "llm_checked_at": "2026-12-21T10:44:13+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -11645,7 +11647,7 @@
    "Kneu Health"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:07+00:00",
+  "llm_checked_at": "2026-12-21T10:44:13+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Singapore",
@@ -11729,7 +11731,7 @@
    "BrainTrip"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:09+00:00",
+  "llm_checked_at": "2026-12-21T10:44:14+00:00",
   "profile": {
    "hq_city": "Oro Verde",
    "hq_country": "Argentina",
@@ -12282,7 +12284,7 @@
    "Cogitat"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:09+00:00",
+  "llm_checked_at": "2026-12-21T10:44:15+00:00",
   "profile": {
    "hq_city": "West Chester",
    "hq_country": "USA",
@@ -12477,7 +12479,7 @@
    "Purple Gaze"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:10+00:00",
+  "llm_checked_at": "2026-12-21T10:44:15+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Austria",
@@ -12561,7 +12563,7 @@
    "NextSense"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:09+00:00",
+  "llm_checked_at": "2026-12-21T10:44:16+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -12659,7 +12661,7 @@
    "Eysz"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:11+00:00",
+  "llm_checked_at": "2026-12-21T10:44:17+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "United Kingdom",
@@ -12866,7 +12868,7 @@
    "Myndlift"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:17+00:00",
   "profile": {
    "hq_city": "Palo Alto, CA",
    "hq_country": "USA",
@@ -13061,7 +13063,7 @@
    "BrainCheck"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:11+00:00",
+  "llm_checked_at": "2026-12-21T10:44:18+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -13151,7 +13153,7 @@
    "BrainSightAI"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:19+00:00",
   "profile": {
    "hq_city": "Cambridge",
    "hq_country": "United States",
@@ -13642,7 +13644,7 @@
    "Altoida"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:18+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Switzerland",
@@ -14256,7 +14258,7 @@
    "Vistim Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:20+00:00",
   "profile": {
    "hq_city": "Louisville",
    "hq_country": "USA",
@@ -14411,7 +14413,7 @@
    "NeuroCONCISE"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:15+00:00",
+  "llm_checked_at": "2026-12-21T10:44:21+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -14759,7 +14761,7 @@
    "Brainomix"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:27+00:00",
+  "llm_checked_at": "2026-12-21T10:44:23+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Australia",
@@ -14858,7 +14860,7 @@
    "ELDA BrainTech"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:14+00:00",
+  "llm_checked_at": "2026-12-21T10:44:21+00:00",
   "profile": {
    "hq_city": "Melbourne",
    "hq_country": "Australia",
@@ -14945,7 +14947,7 @@
    "ELDA BrainTech"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:15+00:00",
+  "llm_checked_at": "2026-12-21T10:44:22+00:00",
   "profile": {
    "hq_city": "Salt Lake City",
    "hq_country": "USA",
@@ -15041,7 +15043,7 @@
    "NeuroCONCISE"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:17+00:00",
+  "llm_checked_at": "2026-12-21T10:44:23+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "UK",
@@ -15230,7 +15232,7 @@
    "Neuroventis"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:17+00:00",
+  "llm_checked_at": "2026-12-21T10:44:23+00:00",
   "profile": {
    "hq_city": "Leuven",
    "hq_country": "Belgium",
@@ -15627,7 +15629,7 @@
    "Connectome Health"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:19+00:00",
+  "llm_checked_at": "2026-12-21T10:44:24+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -15712,7 +15714,7 @@
    "NeuroX"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:19+00:00",
+  "llm_checked_at": "2026-12-21T10:44:24+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -15897,7 +15899,7 @@
    "Neuroventis"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:19+00:00",
+  "llm_checked_at": "2026-12-21T10:44:25+00:00",
   "profile": {
    "hq_city": "Seoul",
    "hq_country": "South Korea",
@@ -16000,7 +16002,7 @@
    "Spark Biomedical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:21+00:00",
+  "llm_checked_at": "2026-12-21T10:44:25+00:00",
   "profile": {
    "hq_city": "Los Angeles",
    "hq_country": "USA",
@@ -16303,7 +16305,7 @@
    "MachineMD"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:23+00:00",
+  "llm_checked_at": "2026-12-21T10:44:26+00:00",
   "profile": {
    "hq_city": "La Tronche",
    "hq_country": "France",
@@ -16363,7 +16365,7 @@
    "Neurosteer"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:22+00:00",
+  "llm_checked_at": "2026-12-21T10:44:27+00:00",
   "profile": {
    "hq_city": "Zurich",
    "hq_country": "Switzerland",
@@ -16643,7 +16645,7 @@
    "Cerebriu"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:24+00:00",
+  "llm_checked_at": "2026-12-21T10:44:28+00:00",
   "profile": {
    "hq_city": "Paris",
    "hq_country": "France",
@@ -17339,7 +17341,7 @@
    "Charco Neurotech"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:25+00:00",
+  "llm_checked_at": "2026-12-21T10:44:26+00:00",
   "profile": {
    "hq_city": "Lausanne",
    "hq_country": "Switzerland",
@@ -17391,7 +17393,7 @@
    "Neuronoff"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:25+00:00",
+  "llm_checked_at": "2026-12-21T10:44:28+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -17738,7 +17740,7 @@
    "XanaStim"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:26+00:00",
+  "llm_checked_at": "2026-12-21T10:44:28+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -17931,7 +17933,7 @@
    "Cognito Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:27+00:00",
+  "llm_checked_at": "2026-12-21T10:44:29+00:00",
   "profile": {
    "hq_city": "Basel",
    "hq_country": "Switzerland",
@@ -18123,7 +18125,7 @@
    "Epia Neuro"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:27+00:00",
+  "llm_checked_at": "2026-12-21T10:44:30+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -18325,7 +18327,7 @@
    "Neuros Medical",
    "Cefaly"
   ],
-  "careers_status": "not_found",
+  "careers_status": "site_http_404",
   "llm_checked_at": "2026-11-17T15:18:29+00:00",
   "profile": {
    "hq_city": "Cherrywood, Loughlinstown, Co. Dublin",
@@ -18570,7 +18572,7 @@
    "BrainsWay"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:30+00:00",
+  "llm_checked_at": "2026-12-21T10:44:30+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -18817,7 +18819,7 @@
    "Bottneuro"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:29+00:00",
+  "llm_checked_at": "2026-12-21T10:44:29+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -19126,7 +19128,7 @@
    "Sinaptica Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:30+00:00",
+  "llm_checked_at": "2026-12-21T10:44:31+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -19718,7 +19720,7 @@
    "Rune Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:31+00:00",
+  "llm_checked_at": "2026-12-21T10:44:31+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -19807,7 +19809,7 @@
    "Neurolief"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:32+00:00",
+  "llm_checked_at": "2026-12-21T10:44:32+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -19875,7 +19877,7 @@
    "Epia Neuro"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:33+00:00",
+  "llm_checked_at": "2026-12-21T10:44:32+00:00",
   "profile": {
    "hq_city": "Cleveland",
    "hq_country": "USA",
@@ -20025,7 +20027,7 @@
    "Samphire Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:33+00:00",
+  "llm_checked_at": "2026-12-21T10:44:32+00:00",
   "profile": {
    "hq_city": "Brooklyn",
    "hq_country": "USA",
@@ -20120,7 +20122,7 @@
    "Samphire Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:35+00:00",
+  "llm_checked_at": "2026-12-21T10:44:33+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Sweden",
@@ -20216,7 +20218,7 @@
    "Firefly Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:34+00:00",
+  "llm_checked_at": "2026-12-21T10:44:33+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -20424,7 +20426,7 @@
    "Fisher Wallace Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:35+00:00",
+  "llm_checked_at": "2026-12-21T10:44:33+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -20517,7 +20519,7 @@
    "Icometrix"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:35+00:00",
+  "llm_checked_at": "2026-12-21T10:44:34+00:00",
   "profile": {
    "hq_city": "Copenhagen",
    "hq_country": "Denmark",
@@ -20591,7 +20593,7 @@
    "Amber Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:36+00:00",
+  "llm_checked_at": "2026-12-21T10:44:34+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Germany",
@@ -21024,7 +21026,7 @@
    "Ruten Inc"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:39+00:00",
+  "llm_checked_at": "2026-12-21T10:44:36+00:00",
   "profile": {
    "hq_city": "Lugano",
    "hq_country": "Switzerland",
@@ -21084,7 +21086,7 @@
    "Samphire Neuroscience"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:37+00:00",
+  "llm_checked_at": "2026-12-21T10:44:35+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -21366,7 +21368,7 @@
    "Neuros Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:37+00:00",
+  "llm_checked_at": "2026-12-21T10:44:36+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -21430,7 +21432,7 @@
    "SPR Pain Relief"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:38+00:00",
+  "llm_checked_at": "2026-12-21T10:44:37+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -21616,7 +21618,7 @@
    "INBRAIN Neuroelectronics",
    "Neurosoft Bioelectronics"
   ],
-  "careers_status": "not_found",
+  "careers_status": "site_http_0",
   "llm_checked_at": "2026-11-17T15:18:43+00:00",
   "profile": {
    "hq_city": "Szeged",
@@ -21682,7 +21684,7 @@
    "Theranica"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:47+00:00",
+  "llm_checked_at": "2026-12-21T10:44:36+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -21817,7 +21819,7 @@
    "Epitel"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:40+00:00",
+  "llm_checked_at": "2026-12-21T10:44:37+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "United Kingdom",
@@ -22075,7 +22077,7 @@
    "Bioness Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:42+00:00",
+  "llm_checked_at": "2026-12-21T10:44:39+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -22152,7 +22154,7 @@
    "Morph Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:43+00:00",
+  "llm_checked_at": "2026-12-21T10:44:39+00:00",
   "profile": {
    "hq_city": "Montpellier",
    "hq_country": "France",
@@ -22235,7 +22237,7 @@
    "Noctrix Health"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:44+00:00",
+  "llm_checked_at": "2026-12-21T10:44:38+00:00",
   "profile": {
    "hq_city": "Houston",
    "hq_country": "USA",
@@ -22518,7 +22520,7 @@
    "Linus Health"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:45+00:00",
+  "llm_checked_at": "2026-12-21T10:44:39+00:00",
   "profile": {
    "hq_city": "Tampa",
    "hq_country": "USA",
@@ -22720,7 +22722,7 @@
    "Synergia Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:51+00:00",
+  "llm_checked_at": "2026-12-21T10:44:42+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -22812,7 +22814,7 @@
    "QVITI"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:46+00:00",
+  "llm_checked_at": "2026-12-21T10:44:40+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -22903,7 +22905,7 @@
    "Neurovalens"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:47+00:00",
+  "llm_checked_at": "2026-12-21T10:44:40+00:00",
   "profile": {
    "hq_city": "Pomona, New York",
    "hq_country": "USA",
@@ -23227,8 +23229,8 @@
    "Magnus Medical",
    "Sooma Medical"
   ],
-  "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:49+00:00",
+  "careers_status": "custom_page",
+  "llm_checked_at": "2026-12-21T10:44:41+00:00",
   "profile": {
    "hq_city": "Los Angeles",
    "hq_country": "USA",
@@ -23279,7 +23281,9 @@
    "updated_at": "2026-11-18T09:24:21+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "careers_url": "https://www.neurosigma.com/team",
+  "careers_found_by": "claude"
  },
  {
   "id": "neuros-medical",
@@ -23506,7 +23510,7 @@
    "Neuraura"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:50+00:00",
+  "llm_checked_at": "2026-12-21T10:44:41+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -23594,7 +23598,7 @@
    "Synchron"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:50+00:00",
+  "llm_checked_at": "2026-12-21T10:44:42+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -23797,7 +23801,7 @@
    "Neurolief"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:51+00:00",
+  "llm_checked_at": "2026-12-21T10:44:42+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -24148,7 +24152,7 @@
    "NeuroEM Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:52+00:00"
+  "llm_checked_at": "2026-12-21T10:44:43+00:00"
  },
  {
   "id": "nyxoah",
@@ -24479,8 +24483,10 @@
    "Apollo Neuro",
    "Flow Neuroscience"
   ],
-  "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:52+00:00"
+  "careers_status": "custom_page",
+  "llm_checked_at": "2026-11-17T15:18:52+00:00",
+  "careers_url": "https://www.orbit.engineering/careers.html",
+  "ats": null
  },
  {
   "id": "panaxium",
@@ -24691,7 +24697,7 @@
    "Fisher Wallace Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:53+00:00",
+  "llm_checked_at": "2026-12-21T10:44:43+00:00",
   "profile": {
    "hq_city": "Copenhagen",
    "hq_country": "Denmark",
@@ -24888,7 +24894,7 @@
    "Inner Cosmos"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:53+00:00",
+  "llm_checked_at": "2026-12-21T10:44:44+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -24977,7 +24983,7 @@
    "Cogitat"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:54+00:00",
+  "llm_checked_at": "2026-12-21T10:44:44+00:00",
   "profile": {
    "hq_city": "Warszawa",
    "hq_country": "Poland",
@@ -25154,7 +25160,7 @@
    "Onward Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:55+00:00",
+  "llm_checked_at": "2026-12-21T10:44:45+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -25950,7 +25956,7 @@
    "Neurolief"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:55+00:00",
+  "llm_checked_at": "2026-12-21T10:44:45+00:00",
   "profile": {
    "hq_city": "St. Paul",
    "hq_country": "USA",
@@ -26038,7 +26044,7 @@
    "NeuroEM Therapeutics"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:55+00:00",
+  "llm_checked_at": "2026-12-21T10:44:46+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -26133,7 +26139,7 @@
    "Merge Labs",
    "ICONEUS"
   ],
-  "careers_status": "not_found",
+  "careers_status": "custom_page",
   "llm_checked_at": "2026-11-17T15:18:58+00:00",
   "profile": {
    "hq_city": "",
@@ -26164,7 +26170,9 @@
    "updated_at": "2026-11-18T09:25:21+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "careers_url": "https://www.sonomind.com/carrieres/",
+  "ats": null
  },
  {
   "id": "sononeu",
@@ -26450,7 +26458,7 @@
    "BioSerenity"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:57+00:00",
+  "llm_checked_at": "2026-12-21T10:44:46+00:00",
   "profile": {
    "hq_city": "Dallas",
    "hq_country": "United States",
@@ -26909,7 +26917,7 @@
    "Neuraura"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:18:58+00:00",
+  "llm_checked_at": "2026-12-21T10:44:48+00:00",
   "profile": {
    "hq_city": "Ostrava – Pustkovec",
    "hq_country": "Czechia",
@@ -27287,7 +27295,7 @@
    "Neuronoff"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:00+00:00",
+  "llm_checked_at": "2026-12-21T10:44:47+00:00",
   "profile": {
    "hq_city": "Bridgewater",
    "hq_country": "USA",
@@ -27410,7 +27418,7 @@
    "BrainsWay"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:00+00:00",
+  "llm_checked_at": "2026-12-21T10:44:47+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -27496,7 +27504,7 @@
    "Vagustim"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:02+00:00",
+  "llm_checked_at": "2026-12-21T10:44:50+00:00",
   "profile": {
    "hq_city": "Courroux",
    "hq_country": "Switzerland",
@@ -27590,7 +27598,7 @@
    "The Biological Computing Co"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:02+00:00",
+  "llm_checked_at": "2026-12-21T10:44:48+00:00",
   "profile": {
    "hq_city": "Pfäffikon",
    "hq_country": "Switzerland",
@@ -28078,7 +28086,7 @@
    "Zander Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:02+00:00",
+  "llm_checked_at": "2026-12-21T10:44:49+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -28531,7 +28539,7 @@
    "BrainCo"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:03+00:00",
+  "llm_checked_at": "2026-12-21T10:44:50+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "USA",
@@ -28709,7 +28717,7 @@
    "G.tec"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:04+00:00",
+  "llm_checked_at": "2026-12-21T10:44:50+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -28781,7 +28789,7 @@
    "TheraSonic"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:06+00:00",
+  "llm_checked_at": "2026-12-21T10:44:53+00:00",
   "profile": {
    "hq_city": "Lyon",
    "hq_country": "France",
@@ -28872,7 +28880,7 @@
    "Cerebriu"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:04+00:00",
+  "llm_checked_at": "2026-12-21T10:44:51+00:00",
   "profile": {
    "hq_city": "Geneva",
    "hq_country": "Switzerland",
@@ -29038,7 +29046,7 @@
    "No items found."
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:05+00:00",
+  "llm_checked_at": "2026-12-21T10:44:52+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -29601,7 +29609,7 @@
    "Icometrix"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:06+00:00",
+  "llm_checked_at": "2026-12-21T10:44:52+00:00",
   "profile": {
    "hq_city": "Belfast",
    "hq_country": "UK",
@@ -29699,7 +29707,7 @@
    "MaxWell Biosystems"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:05+00:00"
+  "llm_checked_at": "2026-12-21T10:44:51+00:00"
  },
  {
   "id": "emteq-labs",
@@ -29730,7 +29738,7 @@
    "NextMind (Snap AR)"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:07+00:00",
+  "llm_checked_at": "2026-12-21T10:44:53+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -29821,7 +29829,7 @@
    "3Brain"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:08+00:00",
+  "llm_checked_at": "2026-12-21T10:44:54+00:00",
   "profile": {
    "hq_city": "Vevey",
    "hq_country": "Switzerland",
@@ -30333,7 +30341,7 @@
    "NeuroX"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:09+00:00",
+  "llm_checked_at": "2026-12-21T10:44:54+00:00",
   "profile": {
    "hq_city": "Glattpark (Opfikon)",
    "hq_country": "Switzerland",
@@ -30440,7 +30448,7 @@
    "MaxWell Biosystems"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:09+00:00",
+  "llm_checked_at": "2026-12-21T10:44:55+00:00",
   "profile": {
    "hq_city": "Salt Lake City",
    "hq_country": "USA",
@@ -30698,7 +30706,7 @@
    "3Brain"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:10+00:00",
+  "llm_checked_at": "2026-12-21T10:44:55+00:00",
   "profile": {
    "hq_city": "Hayward",
    "hq_country": "USA",
@@ -30767,7 +30775,7 @@
    "IDUN Technologies"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:10+00:00",
+  "llm_checked_at": "2026-12-21T10:44:56+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -30952,7 +30960,7 @@
    "Emteq Labs"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:57+00:00",
   "profile": {
    "hq_city": "서울특별시 송파구 (Seoul, Songpa-gu)",
    "hq_country": "South Korea",
@@ -31236,7 +31244,7 @@
    "Synchroni"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:13+00:00",
+  "llm_checked_at": "2026-12-21T10:44:57+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -31431,7 +31439,7 @@
    "Attune Neurosciences"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:12+00:00",
+  "llm_checked_at": "2026-12-21T10:44:57+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -31600,7 +31608,7 @@
    "MintNeuro"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:14+00:00",
+  "llm_checked_at": "2026-12-21T10:44:57+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -31664,7 +31672,7 @@
    "Longeviti Neuro Solutions"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:27+00:00",
+  "llm_checked_at": "2026-12-21T10:44:58+00:00",
   "profile": {
    "hq_city": "Cambridge, MA",
    "hq_country": "USA",
@@ -31765,7 +31773,7 @@
    "Subtle Medical"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:16+00:00",
+  "llm_checked_at": "2026-12-21T10:44:59+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -31855,7 +31863,7 @@
    "Synchroni"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:16+00:00",
+  "llm_checked_at": "2026-12-21T10:45:00+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -32276,7 +32284,7 @@
    "OpenBCI"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:16+00:00",
+  "llm_checked_at": "2026-12-21T10:44:59+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -32497,7 +32505,7 @@
    "Resolve Stroke"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:18+00:00",
+  "llm_checked_at": "2026-12-21T10:45:00+00:00",
   "profile": {
    "hq_city": "London",
    "hq_country": "UK",
@@ -32584,7 +32592,7 @@
    "Cogitat"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:18+00:00",
+  "llm_checked_at": "2026-12-21T10:45:01+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -33092,7 +33100,7 @@
    "Carthera"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:19+00:00",
+  "llm_checked_at": "2026-12-21T10:45:02+00:00",
   "profile": {
    "hq_city": "Austin",
    "hq_country": "USA",
@@ -33159,7 +33167,7 @@
    "Resolve Stroke"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:20+00:00",
+  "llm_checked_at": "2026-12-21T10:45:02+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "Switzerland",
@@ -33578,7 +33586,7 @@
    "Anthriq"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:21+00:00",
+  "llm_checked_at": "2026-12-21T10:45:01+00:00",
   "profile": {
    "hq_city": "Toronto",
    "hq_country": "Canada",
@@ -34158,7 +34166,7 @@
    "Synchroni"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:21+00:00",
+  "llm_checked_at": "2026-12-21T10:45:03+00:00",
   "profile": {
    "hq_city": "Delft",
    "hq_country": "Netherlands",
@@ -34229,7 +34237,7 @@
    "Resolve Stroke"
   ],
   "careers_status": "not_found",
-  "llm_checked_at": "2026-11-17T15:19:22+00:00",
+  "llm_checked_at": "2026-12-21T10:45:03+00:00",
   "profile": {
    "hq_city": "",
    "hq_country": "",
