@@ -30539,8 +30539,11 @@
    "Neuspera"
   ],
   "careers_url": "https://iota.bio/careers",
-  "ats": null,
-  "careers_status": "custom_page",
+  "ats": {
+   "type": "ashby",
+   "token": "iota-bio"
+  },
+  "careers_status": "ats",
   "profile": {
    "hq_city": "",
    "hq_country": "",
@@ -30581,7 +30584,9 @@
    "updated_at": "2026-11-18T09:34:34+00:00",
    "model": "claude-haiku-5-5",
    "people_linkedin": {}
-  }
+  },
+  "open_jobs_at_detection": 1,
+  "ats_found_by": "render"
  },
  {
   "id": "karavela-ai",
