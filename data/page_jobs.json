@@ -71,15 +71,15 @@
   "source_url": "https://blackrockneurotech.com/careers/"
  },
  "cahira-technologies": {
-  "hash": "34cf6a5d3a149362",
-  "checked_at": "2026-12-23T10:13:22+00:00",
+  "hash": "3fc3948f36f28738",
+  "checked_at": "2026-12-24T10:31:33+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "33805b450b6d76ef",
-  "checked_at": "2026-12-23T10:13:20+00:00",
+  "hash": "4e66f08fd474fbb4",
+  "checked_at": "2026-12-24T10:31:30+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -361,8 +361,8 @@
   "source_url": "https://www.phosphoenix.nl/news-and-events/"
  },
  "precision-neuroscience": {
-  "hash": "ab4bdf2a169475e1",
-  "checked_at": "2026-12-22T10:22:28+00:00",
+  "hash": "048d5a6accde5bf3",
+  "checked_at": "2026-12-24T10:31:36+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -470,28 +470,12 @@
   "jobs": []
  },
  "synchron": {
-  "hash": "ee785f71a0d94625",
-  "checked_at": "2026-12-23T10:13:23+00:00",
+  "hash": "0529424cecaeb6bb",
+  "checked_at": "2026-12-24T10:31:33+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
     "title": "ASIC Design & Development Director",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Mechanical Engineer, Adv Neural Interface",
-    "url": "https://synchron.com/careers",
-    "location": "San Diego, CA",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Mechanical Engineering Manager - Advanced Medical Devices",
     "url": "https://synchron.com/careers",
     "location": "San Diego, CA",
     "department": "",
@@ -539,8 +523,8 @@
   "jobs": []
  },
  "bia-neuroscience": {
-  "hash": "681e8993dd1724f5",
-  "checked_at": "2026-12-23T10:13:22+00:00",
+  "hash": "5589b5d7eaebfec2",
+  "checked_at": "2026-12-24T10:31:33+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://getbia.com/careers"
@@ -592,8 +576,8 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "e7c3b7e8fa2b5c13",
-  "checked_at": "2026-12-23T10:13:25+00:00",
+  "hash": "3c45b381e43cabe7",
+  "checked_at": "2026-12-24T10:31:37+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -684,8 +668,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "5f0458adb383bf04",
-  "checked_at": "2026-12-23T10:13:25+00:00",
+  "hash": "4ed7c363558e0035",
+  "checked_at": "2026-12-24T10:31:36+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -712,8 +696,8 @@
   "source_url": "https://www.prophetic.com/careers"
  },
  "sens-ai": {
-  "hash": "b09db072ca02a83a",
-  "checked_at": "2026-12-23T10:13:27+00:00",
+  "hash": "7d7b9dd58544ffb8",
+  "checked_at": "2026-12-24T10:31:36+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -774,8 +758,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "5ae7623a9ef54d56",
-  "checked_at": "2026-12-23T10:13:27+00:00",
+  "hash": "4ac5a0b812073dca",
+  "checked_at": "2026-12-24T10:31:38+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -1017,8 +1001,8 @@
   "source_url": "https://www.empatica.com/careers"
  },
  "firefly-neuroscience": {
-  "hash": "15438bbe3ef28d0e",
-  "checked_at": "2026-12-23T10:13:27+00:00",
+  "hash": "37c840a8ea4865b6",
+  "checked_at": "2026-12-24T10:31:38+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://fireflyneuro.com/careers/"
@@ -1038,8 +1022,8 @@
   "source_url": "https://linushealth.com/about/careers"
  },
  "machine-medicine": {
-  "hash": "ebfaa2c01ea5f7d3",
-  "checked_at": "2026-12-23T10:13:29+00:00",
+  "hash": "5d8a3291cfbbcbb9",
+  "checked_at": "2026-12-24T10:31:39+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1138,8 +1122,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "84974b83bc80ef62",
-  "checked_at": "2026-12-21T10:47:43+00:00",
+  "hash": "6645bf73eb0e8a4f",
+  "checked_at": "2026-12-24T10:31:39+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -1345,8 +1329,8 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "82d616c85b74df38",
-  "checked_at": "2026-12-23T10:13:29+00:00",
+  "hash": "f682bedbd67b1150",
+  "checked_at": "2026-12-24T10:31:40+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
@@ -1552,8 +1536,8 @@
   "source_url": "https://www.globusmedical.com/about/careers/"
  },
  "theta-neurotech": {
-  "hash": "e9cbf6a163e37a8c",
-  "checked_at": "2026-12-22T10:22:35+00:00",
+  "hash": "5599694461988b92",
+  "checked_at": "2026-12-24T10:31:41+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
@@ -2134,8 +2118,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "ec54d54180df7243",
-  "checked_at": "2026-12-23T10:13:36+00:00",
+  "hash": "0ae3d48f32ba6e61",
+  "checked_at": "2026-12-24T10:31:41+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2150,8 +2134,8 @@
   "source_url": "https://greymatterneurosciences.com/careers/"
  },
  "inspire-medical-systems": {
-  "hash": "509ae92e875b401c",
-  "checked_at": "2026-12-23T10:13:36+00:00",
+  "hash": "59b8a5ff68ae0c5f",
+  "checked_at": "2026-12-24T10:31:42+00:00",
   "page_kind": "roles_not_visible",
   "jobs": [],
   "source_url": "https://www.inspiresleep.com/en-us/careers/"
@@ -2591,8 +2575,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "76e19c8e4abf7a20",
-  "checked_at": "2026-12-23T10:13:41+00:00",
+  "hash": "25c188807bd95ac4",
+  "checked_at": "2026-12-24T10:31:42+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -2637,8 +2621,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "ed9e353fdad705e5",
-  "checked_at": "2026-12-23T10:13:48+00:00",
+  "hash": "b8d6aa6587f05fad",
+  "checked_at": "2026-12-24T10:31:48+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2754,14 +2738,6 @@
     "work_mode": "hybrid"
    },
    {
-    "title": "Vice President, Human Resources",
-    "url": "https://setpointmedical.com/company/#careers",
-    "location": "",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Commercial Training Manager",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
@@ -2795,6 +2771,14 @@
    },
    {
     "title": "Customer Success Specialist I",
+    "url": "https://setpointmedical.com/company/#careers",
+    "location": "",
+    "department": "",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Vice President, Human Resources",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
     "department": "",
@@ -3033,23 +3017,31 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "0902dfc3f381acbe",
-  "checked_at": "2026-12-23T10:13:43+00:00",
+  "hash": "a0a0357e2cec3ab2",
+  "checked_at": "2026-12-24T10:31:45+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
-    "title": "Certified Prosthetist Orthotist (CPO)",
+    "title": "Clinical Assistant / Certified Orthotic Fitter",
     "url": "https://careers.hanger.com/us/en",
-    "location": "Katy, Texas, United States",
+    "location": "Casa Grande, Arizona, United States",
     "department": "Clinicians | Clinical Extenders",
     "employment_type": "Full-Time",
     "work_mode": "unknown"
    },
    {
-    "title": "Shipping/Receiving Administrator",
+    "title": "Orthotic & Prosthetic Technician",
     "url": "https://careers.hanger.com/us/en",
-    "location": "Tucson, Arizona, United States",
-    "department": "Medical Office Professionals",
+    "location": "Norco, California, United States",
+    "department": "Technicians | Fabrication Specialists",
+    "employment_type": "Full-Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Certified Prosthetist Orthotist",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "Aurora, Colorado, United States",
+    "department": "Clinicians | Clinical Extenders",
     "employment_type": "Full-Time",
     "work_mode": "unknown"
    }
@@ -3501,8 +3493,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "b0c58f225aefece8",
-  "checked_at": "2026-12-23T10:13:45+00:00",
+  "hash": "cb33247543439f31",
+  "checked_at": "2026-12-24T10:31:44+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"

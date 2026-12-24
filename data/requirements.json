@@ -13305,39 +13305,6 @@
   "extracted_at": "2026-11-20T14:02:25+00:00",
   "model": "claude-haiku-5-5"
  },
- "beacon-biosignals:greenhouse:4506739009": {
-  "seniority": "senior",
-  "employment_type": "full-time",
-  "work_mode": "hybrid",
-  "degree_required": "bachelor",
-  "degree_fields": [
-   "computer science",
-   "engineering",
-   "related field"
-  ],
-  "min_years_experience": 5,
-  "required_skills": [
-   "Software engineering",
-   "Internal tools and workflow automation",
-   "System integrations",
-   "Debugging across systems and data pipelines",
-   "Technical leadership / architecture design",
-   "Cross-functional and external stakeholder collaboration",
-   "Coaching and mentoring engineers"
-  ],
-  "preferred_skills": [
-   "Logistics, warehouse, or fulfillment systems",
-   "Returns and reverse-logistics flows",
-   "Regulated environment (e.g., medical devices)"
-  ],
-  "domain": "software_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "$170,000 – $190,000",
-  "summary": "As FAST's first tech lead (IC4), design and ship fulfillment automation and tooling for Beacon's fulfillment centers and clinical sites, and help hire and onboard future engineers.",
-  "text_hash": "a85c20059b9c",
-  "extracted_at": "2026-11-20T14:02:30+00:00",
-  "model": "claude-haiku-5-5"
- },
  "beacon-biosignals:greenhouse:4465824009": {
   "seniority": "director",
   "employment_type": "full-time",
@@ -15969,40 +15936,6 @@
   "summary": "Leads quality assurance for Synchron's San Diego endovascular BCI work; the posting gives only the title and location, with no duties or qualifications listed.",
   "text_hash": "8291eea8f1ad",
   "extracted_at": "2026-12-05T14:09:59+00:00",
-  "model": "claude-haiku-5-5"
- },
- "synchron:page:e33a637d6724": {
-  "seniority": "lead",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Manages the mechanical engineering function for advanced medical devices at Synchron's San Diego site; the posting lists only the title and location, with no duties, qualifications, or compensation details.",
-  "text_hash": "8291eea8f1ad",
-  "extracted_at": "2026-12-05T14:10:02+00:00",
-  "model": "claude-haiku-5-5"
- },
- "synchron:page:eee215fc9171": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "hardware_engineering",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Mechanical engineering role on Synchron's Advanced Neural Interface team in San Diego, supporting the development of its new endovascular BCI hardware architecture; the posting gives no detailed responsibilities or requirements.",
-  "text_hash": "8291eea8f1ad",
-  "extracted_at": "2026-12-05T14:10:03+00:00",
   "model": "claude-haiku-5-5"
  },
  "synchron:page:9ff3ebfb4e0e": {
@@ -20075,42 +20008,6 @@
   "extracted_at": "2026-12-23T10:14:10+00:00",
   "model": "claude-haiku-5-5"
  },
- "coapt:page:82d358401537": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [],
-  "preferred_skills": [],
-  "domain": "manufacturing_operations",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Based on the title alone, the role handles shipping and receiving administration in Tucson, Arizona for Coapt (EMG tools), a Hanger, Inc. company; the posting itself is a generic Hanger careers page with no role-specific duties or requirements.",
-  "text_hash": "830affa00544",
-  "extracted_at": "2026-12-23T10:14:10+00:00",
-  "model": "claude-haiku-5-5"
- },
- "coapt:page:b465caa34c36": {
-  "seniority": "unknown",
-  "employment_type": "unknown",
-  "work_mode": "unknown",
-  "degree_required": "unknown",
-  "degree_fields": [],
-  "min_years_experience": -1,
-  "required_skills": [
-   "Certified Prosthetist Orthotist (CPO) credential"
-  ],
-  "preferred_skills": [],
-  "domain": "clinical",
-  "visa_sponsorship": "not_stated",
-  "salary": "",
-  "summary": "Provide orthotic and prosthetic patient care in Katy, Texas as a Certified Prosthetist Orthotist; the posting gives no detailed duties beyond the generic Hanger clinician description of delivering O&P outcomes through patient-centered care.",
-  "text_hash": "a981dfc9eec4",
-  "extracted_at": "2026-12-23T10:14:12+00:00",
-  "model": "claude-haiku-5-5"
- },
  "beacon-biosignals:greenhouse:4560336009": {
   "seniority": "mid",
   "employment_type": "full-time",
@@ -20179,6 +20076,169 @@
   "summary": "Serve as the organizational backbone of Convergent Research's Science team, coordinating FRO Board and Investment Committee meetings, Board packets, peer review, open calls and residencies, workshops, and agreement paperwork.",
   "text_hash": "eb4065df2f22",
   "extracted_at": "2026-12-23T10:14:16+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "saluda-medical:bamboohr:966": {
+  "status": "no_text",
+  "extracted_at": "2026-12-24T10:32:04+00:00"
+ },
+ "neuralink:greenhouse:8242806003": {
+  "seniority": "mid",
+  "employment_type": "full-time",
+  "work_mode": "onsite",
+  "degree_required": "bachelor",
+  "degree_fields": [
+   "science",
+   "engineering"
+  ],
+  "min_years_experience": 3,
+  "required_skills": [
+   "Mechanical engineering",
+   "High-precision mechanism design",
+   "GD&T",
+   "Tolerance analysis",
+   "3D CAD",
+   "Concept-to-production product ownership",
+   "Engineering first principles"
+  ],
+  "preferred_skills": [
+   "Minimally invasive device design",
+   "ISO 10993",
+   "Biocompatible materials selection",
+   "ISO 13485",
+   "Design controls",
+   "Prototype-to-production scaling",
+   "Conventional machining",
+   "Rapid prototyping",
+   "Space-constrained multi-DoF actuated devices",
+   "First-in-human device experience"
+  ],
+  "domain": "hardware_engineering",
+  "visa_sponsorship": "not_stated",
+  "salary": "$148,000—$222,000 USD",
+  "summary": "Design, build, and test precision insertion mechanisms that deliver Neuralink's electrode threads deep into the brain, taking concepts through validation and production for human surgery.",
+  "text_hash": "1f08116cc464",
+  "extracted_at": "2026-12-24T10:32:07+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "kandu:greenhouse:4557345009": {
+  "seniority": "junior",
+  "employment_type": "part-time",
+  "work_mode": "remote",
+  "degree_required": "bachelor",
+  "degree_fields": [
+   "Nursing",
+   "Occupational Therapy",
+   "Physical Therapy",
+   "Related healthcare discipline"
+  ],
+  "min_years_experience": 2,
+  "required_skills": [
+   "OTR/L, PT/DPT, or COTA credential, or equivalent clinical experience",
+   "Healthcare setting experience (2-4 years)",
+   "Stakeholder communication across audiences",
+   "Health plan benefits and eligibility",
+   "Comfort with technology",
+   "Product education and in-service delivery",
+   "Reliable personal vehicle transportation",
+   "Presenting information succinctly"
+  ],
+  "preferred_skills": [
+   "Stroke survivor and family support (2-4 years)",
+   "Medical device, healthcare, or digital health sales (2-4 years)",
+   "EEG signal testing",
+   "Brain-computer interface technology"
+  ],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "$36-$38/Hour DOE",
+  "summary": "Part-time, St. Louis-area field clinical specialist who builds provider partnerships, delivers IpsiHand product education, runs EEG signal tests and in-person fittings, and provides local device intake support, with daily travel to partner sites and up to 10% overnight regional travel.",
+  "text_hash": "ea0ca762e527",
+  "extracted_at": "2026-12-24T10:32:12+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "kandu:greenhouse:4557342009": {
+  "seniority": "mid",
+  "employment_type": "part-time",
+  "work_mode": "hybrid",
+  "degree_required": "bachelor",
+  "degree_fields": [
+   "Occupational Therapy",
+   "Physical Therapy",
+   "Nursing",
+   "Related healthcare discipline"
+  ],
+  "min_years_experience": 2,
+  "required_skills": [
+   "OTR/L, PT/DPT, or COTA licensure, or bachelor's in nursing or related healthcare discipline (or equivalent clinical experience)",
+   "Healthcare setting experience",
+   "Stakeholder communication and product education",
+   "Health plan benefits and eligibility",
+   "Comfort with technology",
+   "Reliable personal vehicle transportation"
+  ],
+  "preferred_skills": [
+   "Stroke survivor care experience",
+   "Medical device, healthcare, or digital health sales experience",
+   "EEG signal testing"
+  ],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "$36-$38/Hour DOE",
+  "summary": "Serve as the local clinical field specialist in the New York City area, educating providers and patients on the IpsiHand BCI device, running EEG signal tests and fittings in person, and coordinating with hospitals and care teams.",
+  "text_hash": "d023f4df48b2",
+  "extracted_at": "2026-12-24T10:32:12+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:ca372961c48b": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "manufacturing_operations",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "The posting is a generic Hanger, Inc. careers page with no role-specific details; the title \"Orthotic & Prosthetic Technician\" (Norco, CA) suggests supporting O&P device fabrication, but no duties or requirements are stated.",
+  "text_hash": "708e75f130a6",
+  "extracted_at": "2026-12-24T10:32:12+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:321e7109012f": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Posting is a generic Hanger, Inc. careers page (not Coapt) that does not contain a specific description for the Clinical Assistant / Certified Orthotic Fitter role in Casa Grande, AZ, so the duties and requirements cannot be determined from it; the only clinical context is that Hanger Clinic roles involve patient-focused orthotic and prosthetic care.",
+  "text_hash": "202ad4d54afc",
+  "extracted_at": "2026-12-24T10:32:12+00:00",
+  "model": "claude-haiku-5-5"
+ },
+ "coapt:page:de4215ec866c": {
+  "seniority": "unknown",
+  "employment_type": "unknown",
+  "work_mode": "unknown",
+  "degree_required": "unknown",
+  "degree_fields": [],
+  "min_years_experience": -1,
+  "required_skills": [],
+  "preferred_skills": [],
+  "domain": "clinical",
+  "visa_sponsorship": "not_stated",
+  "salary": "",
+  "summary": "Per the title, this is a clinical role as a Certified Prosthetist Orthotist in Aurora, Colorado, but the posting contains no duties, requirements, or other details beyond generic Hanger careers-page text.",
+  "text_hash": "bc808005d23c",
+  "extracted_at": "2026-12-24T10:32:12+00:00",
   "model": "claude-haiku-5-5"
  }
 }
