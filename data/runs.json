@@ -1,73 +1,5 @@
 [
  {
-  "at": "2026-11-25T15:27:39+00:00",
-  "kind": "requirements",
-  "extracted": 32,
-  "no_text": 0,
-  "errors": 0,
-  "mode": "direct",
-  "usage": {
-   "backend": "cli",
-   "model": "haiku",
-   "calls": 32,
-   "refusals": 0,
-   "tokens": {
-    "input": 66,
-    "output": 30785,
-    "cache_read": 42047,
-    "cache_write": 154726
-   },
-   "batch_tokens": {
-    "input": 0,
-    "output": 0,
-    "cache_read": 0,
-    "cache_write": 0
-   },
-   "equivalent_api_cost_usd": 0.0352
-  }
- },
- {
-  "at": "2026-11-26T14:52:45+00:00",
-  "kind": "careers_llm",
-  "read": 31,
-  "unchanged": 135,
-  "errors": 5,
-  "switched_to_ats": 0,
-  "roles": 239,
-  "usage": {
-   "backend": "cli",
-   "model": "haiku",
-   "calls": 30,
-   "refusals": 0,
-   "tokens": {
-    "input": 60,
-    "output": 35701,
-    "cache_read": 28890,
-    "cache_write": 106082
-   },
-   "batch_tokens": {
-    "input": 0,
-    "output": 0,
-    "cache_read": 0,
-    "cache_write": 0
-   },
-   "equivalent_api_cost_usd": 0.0314
-  }
- },
- {
-  "at": "2026-11-26T14:56:39+00:00",
-  "kind": "careers",
-  "baseline": false,
-  "companies_checked": 212,
-  "companies_ok": 211,
-  "errors": {
-   "altoida": "RuntimeError: lever: HTTP 404"
-  },
-  "jobs_open": 938,
-  "jobs_new": 3,
-  "jobs_closed": 10
- },
- {
   "at": "2026-11-26T14:56:42+00:00",
   "kind": "requirements",
   "extracted": 3,
@@ -2102,6 +2034,75 @@
     "cache_write": 0
    },
    "equivalent_api_cost_usd": 0.0068
+  }
+ },
+ {
+  "at": "2026-12-25T10:39:55+00:00",
+  "kind": "careers_llm",
+  "read": 22,
+  "unchanged": 146,
+  "errors": 5,
+  "switched_to_ats": 0,
+  "roles": 69,
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 21,
+   "refusals": 0,
+   "tokens": {
+    "input": 42,
+    "output": 12680,
+    "cache_read": 18190,
+    "cache_write": 101404
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0268
+  }
+ },
+ {
+  "at": "2026-12-25T10:42:14+00:00",
+  "kind": "careers",
+  "baseline": false,
+  "companies_checked": 217,
+  "companies_ok": 215,
+  "errors": {
+   "sabi": "RuntimeError: ashby: HTTP 404",
+   "altoida": "RuntimeError: lever: HTTP 404"
+  },
+  "jobs_open": 772,
+  "jobs_new": 15,
+  "jobs_closed": 5
+ },
+ {
+  "at": "2026-12-25T10:42:17+00:00",
+  "kind": "requirements",
+  "extracted": 15,
+  "no_text": 0,
+  "errors": 0,
+  "mode": "direct",
+  "usage": {
+   "backend": "cli",
+   "model": "haiku",
+   "calls": 15,
+   "refusals": 0,
+   "tokens": {
+    "input": 30,
+    "output": 14644,
+    "cache_read": 15081,
+    "cache_write": 46500
+   },
+   "batch_tokens": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+   },
+   "equivalent_api_cost_usd": 0.0168
   }
  }
 ]

@@ -71,15 +71,15 @@
   "source_url": "https://blackrockneurotech.com/careers/"
  },
  "cahira-technologies": {
-  "hash": "3fc3948f36f28738",
-  "checked_at": "2026-12-24T10:31:33+00:00",
+  "hash": "1b9590e714d6e0f8",
+  "checked_at": "2026-12-25T10:41:58+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "4e66f08fd474fbb4",
-  "checked_at": "2026-12-24T10:31:30+00:00",
+  "hash": "034177a329dfb050",
+  "checked_at": "2026-12-25T10:41:55+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -98,8 +98,8 @@
   "source_url": "https://fluentbci.com/careers/"
  },
  "gestala": {
-  "hash": "124401ae75f769f5",
-  "checked_at": "2026-12-03T04:47:46+00:00",
+  "hash": "397a1dade1c15998",
+  "checked_at": "2026-12-25T10:42:00+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -143,14 +143,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "MRI Physicist",
-    "url": "https://www.gestala.com/joinus",
-    "location": "Chengdu",
-    "department": "Science",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Ultrasound Imaging Scientist",
     "url": "https://www.gestala.com/joinus",
     "location": "Chengdu",
@@ -176,6 +168,14 @@
    },
    {
     "title": "Non-Human Primate Scientist",
+    "url": "https://www.gestala.com/joinus",
+    "location": "Chengdu",
+    "department": "Science",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Protein Engineering Scientist",
     "url": "https://www.gestala.com/joinus",
     "location": "Chengdu",
     "department": "Science",
@@ -242,8 +242,8 @@
   "source_url": "https://en.neuroxess.com/join-us/"
  },
  "paradromics": {
-  "hash": "56b937e8c75f4bbf",
-  "checked_at": "2026-12-19T09:20:21+00:00",
+  "hash": "442cac2f9c64f283",
+  "checked_at": "2026-12-25T10:42:03+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -311,14 +311,6 @@
     "work_mode": "unknown"
    },
    {
-    "title": "Marketing & Communications Intern",
-    "url": "https://paradromics.com/careers/",
-    "location": "Austin, TX",
-    "department": "Marketing",
-    "employment_type": "Internship",
-    "work_mode": "unknown"
-   },
-   {
     "title": "Field Application Engineer",
     "url": "https://paradromics.com/careers/",
     "location": "Oakland, CA",
@@ -346,7 +338,7 @@
     "title": "Software Engineer",
     "url": "https://paradromics.com/careers/",
     "location": "Oakland, CA",
-    "department": "Engineering",
+    "department": "Data Acquisition Data Science Engineering",
     "employment_type": "",
     "work_mode": "unknown"
    }
@@ -361,8 +353,8 @@
   "source_url": "https://www.phosphoenix.nl/news-and-events/"
  },
  "precision-neuroscience": {
-  "hash": "048d5a6accde5bf3",
-  "checked_at": "2026-12-24T10:31:36+00:00",
+  "hash": "ab4bdf2a169475e1",
+  "checked_at": "2026-12-25T10:42:00+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -464,10 +456,11 @@
   "source_url": "https://science.xyz/careers/"
  },
  "stairmed": {
-  "hash": "c89fd4c80eb33762",
-  "checked_at": "2026-12-18T09:43:54+00:00",
-  "page_kind": "empty_page",
-  "jobs": []
+  "hash": "26e42d27b0dd2b56",
+  "checked_at": "2026-12-25T10:42:00+00:00",
+  "page_kind": "not_a_careers_page",
+  "jobs": [],
+  "source_url": "https://www.zhipin.com/"
  },
  "synchron": {
   "hash": "0529424cecaeb6bb",
@@ -668,8 +661,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "4ed7c363558e0035",
-  "checked_at": "2026-12-24T10:31:36+00:00",
+  "hash": "b9f8433e9a2d97df",
+  "checked_at": "2026-12-25T10:42:02+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -758,8 +751,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "4ac5a0b812073dca",
-  "checked_at": "2026-12-24T10:31:38+00:00",
+  "hash": "67c6d193ecc4f29a",
+  "checked_at": "2026-12-25T10:42:02+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -1329,15 +1322,15 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "f682bedbd67b1150",
-  "checked_at": "2026-12-24T10:31:40+00:00",
+  "hash": "b20e4822d5050882",
+  "checked_at": "2026-12-25T10:42:03+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
  },
  "cerebriu": {
-  "hash": "5551284db748bb3e",
-  "checked_at": "2026-12-23T10:13:29+00:00",
+  "hash": "1a1455eebf67e0db",
+  "checked_at": "2026-12-25T10:42:04+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1536,8 +1529,8 @@
   "source_url": "https://www.globusmedical.com/about/careers/"
  },
  "theta-neurotech": {
-  "hash": "5599694461988b92",
-  "checked_at": "2026-12-24T10:31:41+00:00",
+  "hash": "08ec9780c241f417",
+  "checked_at": "2026-12-25T10:42:04+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
@@ -1863,10 +1856,83 @@
   "source_url": "https://www.wellumio.com/careers"
  },
  "ampa-health": {
-  "hash": "760df2d6385fbd83",
-  "checked_at": "2026-12-23T10:13:31+00:00",
-  "page_kind": "no_open_roles",
-  "jobs": [],
+  "hash": "229279f934b9403e",
+  "checked_at": "2026-12-25T10:42:07+00:00",
+  "page_kind": "job_listings",
+  "jobs": [
+   {
+    "title": "Electrical Systems Engineer",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Palo Alto, CA",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Regulatory Affairs Specialist",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Remote (United States)",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "remote"
+   },
+   {
+    "title": "Sr. Prototype Engineer",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "San Diego, CA",
+    "department": "Engineering",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Client Support & Implementation Manager",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Remote (United States)",
+    "department": "Growth",
+    "employment_type": "",
+    "work_mode": "remote"
+   },
+   {
+    "title": "Events & Client Onboarding Coordinator",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Remote (United States)",
+    "department": "Growth",
+    "employment_type": "",
+    "work_mode": "remote"
+   },
+   {
+    "title": "Android Engineer (Android / Java / Kotlin)",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Remote (United States)",
+    "department": "Software Development",
+    "employment_type": "",
+    "work_mode": "remote"
+   },
+   {
+    "title": "Backend Engineer – APIs & Data Systems",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Palo Alto, CA",
+    "department": "Software Development",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Fullstack Software Engineer (Frontend Focused)",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Remote (United States)",
+    "department": "Software Development",
+    "employment_type": "",
+    "work_mode": "remote"
+   },
+   {
+    "title": "QA Automation Engineer",
+    "url": "https://www.ampahealth.com/careers",
+    "location": "Palo Alto, CA",
+    "department": "Software Development",
+    "employment_type": "",
+    "work_mode": "unknown"
+   }
+  ],
   "source_url": "https://www.ampahealth.com/careers"
  },
  "anuevo": {
@@ -1939,8 +2005,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "df857a8827f74802",
-  "checked_at": "2026-12-22T10:22:36+00:00",
+  "hash": "2aefe711b75646ac",
+  "checked_at": "2026-12-25T10:42:05+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -2040,8 +2106,8 @@
   "source_url": "https://cordancemedical.com/our-culture/"
  },
  "curonix": {
-  "hash": "234669c09d575811",
-  "checked_at": "2026-12-23T10:13:34+00:00",
+  "hash": "387fabc60a2c2de9",
+  "checked_at": "2026-12-25T10:42:06+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://curonix.com/"
@@ -2118,8 +2184,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "0ae3d48f32ba6e61",
-  "checked_at": "2026-12-24T10:31:41+00:00",
+  "hash": "9745b5b047e446a1",
+  "checked_at": "2026-12-25T10:42:07+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2374,8 +2440,8 @@
   "source_url": "https://neurovalens.com/careers/"
  },
  "newronika": {
-  "hash": "f7faaca384144122",
-  "checked_at": "2026-12-20T09:29:48+00:00",
+  "hash": "e6cdc8218bc43f97",
+  "checked_at": "2026-12-25T10:42:07+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2575,8 +2641,8 @@
   "source_url": "https://www.sana.io/careers"
  },
  "sanmai": {
-  "hash": "25c188807bd95ac4",
-  "checked_at": "2026-12-24T10:31:42+00:00",
+  "hash": "ffbd7e44f996e94c",
+  "checked_at": "2026-12-25T10:42:08+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.citratotohoki88.com/register/"
@@ -2621,8 +2687,8 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "b8d6aa6587f05fad",
-  "checked_at": "2026-12-24T10:31:48+00:00",
+  "hash": "fbd87a519ad01242",
+  "checked_at": "2026-12-25T10:42:14+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2725,7 +2791,7 @@
     "title": "Executive Assistant",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Sales",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2833,8 +2899,8 @@
   "source_url": "https://www.stimcardio.com/careers"
  },
  "surf-therapeutics": {
-  "hash": "eb6fdf8d4a3b1218",
-  "checked_at": "2026-12-23T10:13:43+00:00",
+  "hash": "b164c831a6e5e21d",
+  "checked_at": "2026-12-25T10:42:09+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/surf-therapeutics"
@@ -3017,30 +3083,30 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "a0a0357e2cec3ab2",
-  "checked_at": "2026-12-24T10:31:45+00:00",
+  "hash": "67d7ea62921c9055",
+  "checked_at": "2026-12-25T10:42:10+00:00",
   "page_kind": "job_listings",
   "jobs": [
+   {
+    "title": "Senior Manager, Finance",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "Austin, Texas, United States",
+    "department": "Finance | Accounting",
+    "employment_type": "Full-Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Physical Therapist",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "Charlotte, North Carolina, United States",
+    "department": "More Key Contributors",
+    "employment_type": "Full-Time",
+    "work_mode": "unknown"
+   },
    {
     "title": "Clinical Assistant / Certified Orthotic Fitter",
     "url": "https://careers.hanger.com/us/en",
     "location": "Casa Grande, Arizona, United States",
-    "department": "Clinicians | Clinical Extenders",
-    "employment_type": "Full-Time",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Orthotic & Prosthetic Technician",
-    "url": "https://careers.hanger.com/us/en",
-    "location": "Norco, California, United States",
-    "department": "Technicians | Fabrication Specialists",
-    "employment_type": "Full-Time",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Certified Prosthetist Orthotist",
-    "url": "https://careers.hanger.com/us/en",
-    "location": "Aurora, Colorado, United States",
     "department": "Clinicians | Clinical Extenders",
     "employment_type": "Full-Time",
     "work_mode": "unknown"
@@ -3493,8 +3559,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "cb33247543439f31",
-  "checked_at": "2026-12-24T10:31:44+00:00",
+  "hash": "623ee7f065288e5d",
+  "checked_at": "2026-12-25T10:42:09+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
@@ -3507,19 +3573,10 @@
   "source_url": "https://www.wearabledevices.co.il/about/careers"
  },
  "x-trodes": {
-  "hash": "c24e085198d02b2c",
-  "checked_at": "2026-11-22T13:12:51+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Clinical Application Specialist",
-    "url": "https://xtrodes.applytojob.com/apply",
-    "location": "Herzliya, Israel",
-    "department": "",
-    "employment_type": "",
-    "work_mode": "unknown"
-   }
-  ],
+  "hash": "78037e0132eafdea",
+  "checked_at": "2026-12-25T10:42:10+00:00",
+  "page_kind": "no_open_roles",
+  "jobs": [],
   "source_url": "https://xtrodes.applytojob.com/apply"
  },
  "mesotron": {
