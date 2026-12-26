@@ -71,15 +71,15 @@
   "source_url": "https://blackrockneurotech.com/careers/"
  },
  "cahira-technologies": {
-  "hash": "1b9590e714d6e0f8",
-  "checked_at": "2026-12-25T10:41:58+00:00",
+  "hash": "86ac20836fae6999",
+  "checked_at": "2026-12-26T10:09:05+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search?position=1&pageNum=0"
  },
  "cerebionics": {
-  "hash": "034177a329dfb050",
-  "checked_at": "2026-12-25T10:41:55+00:00",
+  "hash": "c241aa635ff6002c",
+  "checked_at": "2026-12-26T10:09:03+00:00",
   "page_kind": "empty_page",
   "jobs": []
  },
@@ -456,11 +456,10 @@
   "source_url": "https://science.xyz/careers/"
  },
  "stairmed": {
-  "hash": "26e42d27b0dd2b56",
-  "checked_at": "2026-12-25T10:42:00+00:00",
-  "page_kind": "not_a_careers_page",
-  "jobs": [],
-  "source_url": "https://www.zhipin.com/"
+  "hash": "c89fd4c80eb33762",
+  "checked_at": "2026-12-26T10:09:03+00:00",
+  "page_kind": "empty_page",
+  "jobs": []
  },
  "synchron": {
   "hash": "0529424cecaeb6bb",
@@ -569,59 +568,10 @@
   "source_url": "https://www.flexolinkai.com/pc/pc-en/index.html"
  },
  "i-braintech": {
-  "hash": "3c45b381e43cabe7",
-  "checked_at": "2026-12-24T10:31:37+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Web Developer (Full Stack)",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "software development",
-    "employment_type": "Full-time/ Project-based / Part-time",
-    "work_mode": "hybrid"
-   },
-   {
-    "title": "Backend Developer",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "software development",
-    "employment_type": "Full-time/ Project-based / Part-time",
-    "work_mode": "hybrid"
-   },
-   {
-    "title": "Unity Developer",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "software development",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Data Scientist",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "Data Science",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Product Manager",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "Product & Customer",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Technical Account Manager",
-    "url": "https://www.i-brain.tech/careers",
-    "location": "",
-    "department": "Product & Customer",
-    "employment_type": "",
-    "work_mode": "unknown"
-   }
-  ],
+  "hash": "225b7419ff7ac90d",
+  "checked_at": "2026-12-26T10:09:05+00:00",
+  "page_kind": "general_application_only",
+  "jobs": [],
   "source_url": "https://www.i-brain.tech/careers"
  },
  "lyeons-neurotech": {
@@ -661,8 +611,8 @@
   "source_url": "https://neurosity.co/jobs"
  },
  "neuvana": {
-  "hash": "b9f8433e9a2d97df",
-  "checked_at": "2026-12-25T10:42:02+00:00",
+  "hash": "1b26d3599f401eda",
+  "checked_at": "2026-12-26T10:09:05+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://neuvanalife.com/pages/careers"
@@ -751,8 +701,8 @@
   "jobs": []
  },
  "vielight": {
-  "hash": "67c6d193ecc4f29a",
-  "checked_at": "2026-12-25T10:42:02+00:00",
+  "hash": "7c7ea48eeb167d55",
+  "checked_at": "2026-12-26T10:09:05+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.cbsnews.com/sacramento/video/roseville-man-turns-to-red-light-therapy-after-grueling-football-career/"
@@ -1068,8 +1018,8 @@
   "source_url": "https://neurobell.com/careers/"
  },
  "neurocast": {
-  "hash": "dcf8e59c33f5a129",
-  "checked_at": "2026-12-21T10:47:44+00:00",
+  "hash": "1eb74fae26fe8b19",
+  "checked_at": "2026-12-26T10:09:07+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1115,8 +1065,8 @@
   "source_url": "https://neuroeventlabs.com/careers"
  },
  "neuronostics": {
-  "hash": "6645bf73eb0e8a4f",
-  "checked_at": "2026-12-24T10:31:39+00:00",
+  "hash": "84974b83bc80ef62",
+  "checked_at": "2026-12-26T10:09:06+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://www.neuronostics.com/careers/"
@@ -1322,15 +1272,15 @@
   "source_url": "https://www.cercamagnetics.com/careers"
  },
  "cercare-medical": {
-  "hash": "b20e4822d5050882",
-  "checked_at": "2026-12-25T10:42:03+00:00",
+  "hash": "ecb013fa5f614a05",
+  "checked_at": "2026-12-26T10:09:08+00:00",
   "page_kind": "no_open_roles",
   "jobs": [],
   "source_url": "https://cercare-medical.com/jobs/"
  },
  "cerebriu": {
-  "hash": "1a1455eebf67e0db",
-  "checked_at": "2026-12-25T10:42:04+00:00",
+  "hash": "5551284db748bb3e",
+  "checked_at": "2026-12-26T10:09:08+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -1529,8 +1479,8 @@
   "source_url": "https://www.globusmedical.com/about/careers/"
  },
  "theta-neurotech": {
-  "hash": "08ec9780c241f417",
-  "checked_at": "2026-12-25T10:42:04+00:00",
+  "hash": "86ac20836fae6999",
+  "checked_at": "2026-12-26T10:09:09+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/jobs/search/?position=1&pageNum=0"
@@ -1856,83 +1806,10 @@
   "source_url": "https://www.wellumio.com/careers"
  },
  "ampa-health": {
-  "hash": "229279f934b9403e",
-  "checked_at": "2026-12-25T10:42:07+00:00",
-  "page_kind": "job_listings",
-  "jobs": [
-   {
-    "title": "Electrical Systems Engineer",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Palo Alto, CA",
-    "department": "Engineering",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Regulatory Affairs Specialist",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Remote (United States)",
-    "department": "Engineering",
-    "employment_type": "",
-    "work_mode": "remote"
-   },
-   {
-    "title": "Sr. Prototype Engineer",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "San Diego, CA",
-    "department": "Engineering",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Client Support & Implementation Manager",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Remote (United States)",
-    "department": "Growth",
-    "employment_type": "",
-    "work_mode": "remote"
-   },
-   {
-    "title": "Events & Client Onboarding Coordinator",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Remote (United States)",
-    "department": "Growth",
-    "employment_type": "",
-    "work_mode": "remote"
-   },
-   {
-    "title": "Android Engineer (Android / Java / Kotlin)",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Remote (United States)",
-    "department": "Software Development",
-    "employment_type": "",
-    "work_mode": "remote"
-   },
-   {
-    "title": "Backend Engineer – APIs & Data Systems",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Palo Alto, CA",
-    "department": "Software Development",
-    "employment_type": "",
-    "work_mode": "unknown"
-   },
-   {
-    "title": "Fullstack Software Engineer (Frontend Focused)",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Remote (United States)",
-    "department": "Software Development",
-    "employment_type": "",
-    "work_mode": "remote"
-   },
-   {
-    "title": "QA Automation Engineer",
-    "url": "https://www.ampahealth.com/careers",
-    "location": "Palo Alto, CA",
-    "department": "Software Development",
-    "employment_type": "",
-    "work_mode": "unknown"
-   }
-  ],
+  "hash": "760df2d6385fbd83",
+  "checked_at": "2026-12-26T10:09:10+00:00",
+  "page_kind": "no_open_roles",
+  "jobs": [],
   "source_url": "https://www.ampahealth.com/careers"
  },
  "anuevo": {
@@ -2005,8 +1882,8 @@
   "source_url": "https://www.ceregate.com/career/"
  },
  "charco-neurotech": {
-  "hash": "2aefe711b75646ac",
-  "checked_at": "2026-12-25T10:42:05+00:00",
+  "hash": "2992e6edc1ec1344",
+  "checked_at": "2026-12-26T10:09:10+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://charconeurotech.com/about/"
@@ -2184,8 +2061,8 @@
   "source_url": "https://www.electrocore.com/careers/"
  },
  "grey-matter-neurosciences": {
-  "hash": "9745b5b047e446a1",
-  "checked_at": "2026-12-25T10:42:07+00:00",
+  "hash": "6e930a291b38c7b3",
+  "checked_at": "2026-12-26T10:09:10+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2440,8 +2317,8 @@
   "source_url": "https://neurovalens.com/careers/"
  },
  "newronika": {
-  "hash": "e6cdc8218bc43f97",
-  "checked_at": "2026-12-25T10:42:07+00:00",
+  "hash": "f7faaca384144122",
+  "checked_at": "2026-12-26T10:09:10+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -2687,15 +2564,15 @@
   "source_url": "https://www.sensars.com/careers"
  },
  "setpoint-medical": {
-  "hash": "fbd87a519ad01242",
-  "checked_at": "2026-12-25T10:42:14+00:00",
+  "hash": "cb5fe768328e0283",
+  "checked_at": "2026-12-26T10:09:18+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
     "title": "Technical Writer (Contract)",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Manufacturing Engineering and Operations",
     "employment_type": "Contract",
     "work_mode": "unknown"
    },
@@ -2711,7 +2588,7 @@
     "title": "Quality, Design Assurance Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Quality",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2719,7 +2596,7 @@
     "title": "Mechanical Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Engineering",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2727,7 +2604,7 @@
     "title": "Systems Engineering Internships/Co-Ops",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Engineering",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2735,7 +2612,7 @@
     "title": "Software/Firmware Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Engineering",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2743,7 +2620,7 @@
     "title": "Electrical Engineering Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Engineering",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2751,7 +2628,7 @@
     "title": "Operations Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Operations",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2759,7 +2636,7 @@
     "title": "Program Management Internship/Co-Op",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Program Management",
     "employment_type": "Internship/Co-Op",
     "work_mode": "unknown"
    },
@@ -2767,7 +2644,7 @@
     "title": "Sr. Manager, Program Management",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Program Management",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2775,7 +2652,7 @@
     "title": "Operations Analyst I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Operations",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2783,7 +2660,7 @@
     "title": "Clinical Manager, Post-Market Studies and Registries",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Clinical",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2799,7 +2676,7 @@
     "title": "Accounting Specialist (Hybrid Role in Valencia, CA)",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "Valencia, CA",
-    "department": "",
+    "department": "Finance",
     "employment_type": "",
     "work_mode": "hybrid"
    },
@@ -2807,7 +2684,7 @@
     "title": "Commercial Training Manager",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Commercial",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2815,7 +2692,7 @@
     "title": "Market Access Specialist (I - II)",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Market Access",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2823,7 +2700,7 @@
     "title": "Buyer I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Operations",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2831,7 +2708,7 @@
     "title": "Clinical Manager, Safety and Compliance",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Clinical",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2839,7 +2716,7 @@
     "title": "Customer Success Specialist I",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Customer Success",
     "employment_type": "",
     "work_mode": "unknown"
    },
@@ -2847,7 +2724,7 @@
     "title": "Vice President, Human Resources",
     "url": "https://setpointmedical.com/company/#careers",
     "location": "",
-    "department": "",
+    "department": "Human Resources",
     "employment_type": "",
     "work_mode": "unknown"
    }
@@ -2899,8 +2776,8 @@
   "source_url": "https://www.stimcardio.com/careers"
  },
  "surf-therapeutics": {
-  "hash": "b164c831a6e5e21d",
-  "checked_at": "2026-12-25T10:42:09+00:00",
+  "hash": "b902c3038d3f428e",
+  "checked_at": "2026-12-26T10:09:12+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.linkedin.com/company/surf-therapeutics"
@@ -3083,8 +2960,8 @@
   "source_url": "https://brainqtech.com/careers"
  },
  "coapt": {
-  "hash": "67d7ea62921c9055",
-  "checked_at": "2026-12-25T10:42:10+00:00",
+  "hash": "73b8f17529e4e9ea",
+  "checked_at": "2026-12-26T10:09:16+00:00",
   "page_kind": "job_listings",
   "jobs": [
    {
@@ -3109,6 +2986,30 @@
     "location": "Casa Grande, Arizona, United States",
     "department": "Clinicians | Clinical Extenders",
     "employment_type": "Full-Time",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Clinical Assistant",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "Houston, Texas",
+    "department": "Clinicians | Clinical Extenders",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Senior Account Executive (Healthcare) Bay Area",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "San Francisco, California",
+    "department": "Sales | Marketing | Communications",
+    "employment_type": "",
+    "work_mode": "unknown"
+   },
+   {
+    "title": "Patient Access Coordinator",
+    "url": "https://careers.hanger.com/us/en",
+    "location": "Mount Vernon, Illinois",
+    "department": "Medical Office Professionals",
+    "employment_type": "",
     "work_mode": "unknown"
    }
   ],
@@ -3559,8 +3460,8 @@
   "source_url": "https://therasonic.fr/fr/careers/"
  },
  "vonova": {
-  "hash": "623ee7f065288e5d",
-  "checked_at": "2026-12-25T10:42:09+00:00",
+  "hash": "567f69f5c7bdc025",
+  "checked_at": "2026-12-26T10:09:12+00:00",
   "page_kind": "not_a_careers_page",
   "jobs": [],
   "source_url": "https://www.youtube.com/watch?v=CfYh1rydP1w"
